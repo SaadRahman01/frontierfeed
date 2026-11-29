@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 02:11:21 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 10:33:16 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Show HN: Venndetta, daily Venn diagram puzzles about real-world data</title>
+<link>https://trost.co/venndetta/</link>
+<guid isPermaLink="false">frontierfeed:f6131bf07b67e378</guid>
+<pubDate>Sat, 28 Nov 2026 21:47:13 +0000</pubDate>
+<category>note</category>
+<description>52 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50682432</description>
+</item>
 <item>
 <title>Claude Code sabotage: preliminary benchmarking</title>
 <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
@@ -806,14 +814,6 @@
 <pubDate>Tue, 17 Nov 2026 10:20:40 +0000</pubDate>
 <category>claude-code</category>
 <description>85 points, 102 comments. Discussion: https://news.ycombinator.com/item?id=50529612</description>
-</item>
-<item>
-<title>Claude Mythos slashed software work to onboard AMD GPUs to around three days</title>
-<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat</link>
-<guid isPermaLink="false">frontierfeed:fc12a1a6d9d9b167</guid>
-<pubDate>Tue, 17 Nov 2026 01:35:16 +0000</pubDate>
-<category>note</category>
-<description>49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50526264</description>
 </item>
 </channel>
 </rss>
