@@ -22,6 +22,19 @@
       ]
     },
     {
+      "id": "frontierfeed:b1a075ca00346d5d",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
+      "content_text": "918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
+      "date_published": "2026-11-28T10:37:40+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:15258d03a7992a56",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
       "title": "v2.6.0",
@@ -1379,21 +1392,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:8aca54bd6b2fe7c7",
-      "url": "https://arxiv.org/abs/2611.22017v1",
-      "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-      "summary": "Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the…",
-      "content_text": "Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the…",
-      "date_published": "2026-11-17T00:12:40+00:00",
-      "tags": [
-        "research",
-        "info",
-        "research",
-        "paper",
-        "skills"
       ]
     }
   ]

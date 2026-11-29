@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 20:59:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 02:11:21 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -22,6 +22,14 @@
 <pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
 <category>claude-code</category>
 <description>818 points, 277 comments. Discussion: https://news.ycombinator.com/item?id=50676390</description>
+</item>
+<item>
+<title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
+<link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
+<guid isPermaLink="false">frontierfeed:b1a075ca00346d5d</guid>
+<pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
+<category>claude-code</category>
+<description>918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390</description>
 </item>
 <item>
 <title>How we built Claude Code auto mode: a safer way to skip permissions</title>
@@ -606,14 +614,6 @@
 <pubDate>Fri, 23 Oct 2026 17:02:49 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed * Pin the PR version a run checks out by @OctavianGuzu in https://github.com/anthropics/claude-code-action/pull/1915 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.259...v1.0.260</description>
-</item>
-<item>
-<title>v1.0.259</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.259</link>
-<guid isPermaLink="false">frontierfeed:436b37aeb7d8ec95</guid>
-<pubDate>Thu, 22 Oct 2026 22:27:34 +0000</pubDate>
-<category>claude-code</category>
-<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.258...v1.0.259</description>
 </item>
 </channel>
 </rss>

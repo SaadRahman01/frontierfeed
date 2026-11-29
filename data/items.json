@@ -16,6 +16,21 @@
       "uid": "0b3b3d534d00e3f7"
     },
     {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "hackernews",
+      "published": "2026-11-28T10:37:40+00:00",
+      "body": "918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
+      "summary": "918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
+      "version": "",
+      "category": "claude-code",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "b1a075ca00346d5d"
+    },
+    {
       "title": "v2.6.0",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
       "source": "github:modelcontextprotocol/servers",
@@ -4742,22 +4757,6 @@
         "community"
       ],
       "uid": "88c04042e4b53940"
-    },
-    {
-      "title": "v1.0.259",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.259",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-10-22T22:27:34+00:00",
-      "body": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.258...v1.0.259",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.258...v1.0.259",
-      "version": "1.0.259",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "436b37aeb7d8ec95"
     }
   ]
 }
