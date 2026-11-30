@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, breaking changes only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 01:58:11 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 11:45:02 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-breaking.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed — breaking changes</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>[breaking] Critical Model Lifecycle Dependency for Scientific Progress</title>
+<link>https://arxiv.org/abs/2611.37612v1</link>
+<guid isPermaLink="false">frontierfeed:96c0de216a840b5c</guid>
+<pubDate>Fri, 27 Nov 2026 15:33:05 +0000</pubDate>
+<category>research</category>
+<description>Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.</description>
+</item>
 <item>
 <title>[breaking] sdk-v1.13.0</title>
 <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0</link>

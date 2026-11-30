@@ -74,6 +74,20 @@
       ]
     },
     {
+      "id": "frontierfeed:96c0de216a840b5c",
+      "url": "https://arxiv.org/abs/2611.37612v1",
+      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
+      "summary": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.",
+      "content_text": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.",
+      "date_published": "2026-11-27T15:33:05+00:00",
+      "tags": [
+        "research",
+        "breaking",
+        "research",
+        "paper"
+      ]
+    },
+    {
       "id": "frontierfeed:15258d03a7992a56",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
       "title": "v2.6.0",
@@ -462,6 +476,19 @@
         "feature",
         "community",
         "mcp"
+      ]
+    },
+    {
+      "id": "frontierfeed:4913f61df55d664b",
+      "url": "https://news.ycombinator.com/item?id=50633601",
+      "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
+      "summary": "40 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50633601",
+      "content_text": "40 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50633601",
+      "date_published": "2026-11-24T19:51:01+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -1362,36 +1389,6 @@
         "note",
         "feature",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:8f4cd422574b63fc",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
-      "title": "v2.10.0",
-      "summary": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes for linked billing refusals * **api:** add the user_profile_billing_not_authorized error code * **api:**…",
-      "content_text": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes for linked billing refusals * **api:** add the user_profile_billing_not_authorized error code * **api:**…",
-      "date_published": "2026-11-17T18:28:13+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:166b912d5d48b8bd",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.10.0",
-      "title": "sdk-v1.10.0",
-      "summary": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes for linked billing refusals * **api:** add the user_profile_billing_not_authorized error code * **api:**…",
-      "content_text": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes for linked billing refusals * **api:** add the user_profile_billing_not_authorized error code * **api:**…",
-      "date_published": "2026-11-17T18:28:05+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
       ]
     }
   ]

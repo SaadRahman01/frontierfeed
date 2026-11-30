@@ -76,6 +76,22 @@
       "uid": "b1a075ca00346d5d"
     },
     {
+      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
+      "url": "https://arxiv.org/abs/2611.37612v1",
+      "source": "arxiv",
+      "published": "2026-11-27T15:33:05+00:00",
+      "body": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time. In this paper, we audit this dependence empirically across 74,029 published ACL Anthology papers (2018--2026), extracting every model each paper uses, together with the authors' affiliations and countries. Our results show that, since ChatGPT's release, nearly half of all papers run a closed model from OpenAI, Google, or Anthropic, with OpenAI models appearing in 95% of them. These instruments are already disappearing. Among closed model papers, 71.6% use at least one model version that has since been deprecated, and a third use one that has already been shut down, so their experiments can no longer be re-executed through any official interface. With no standard protocol for reporting model usage, only 14% of closed model mentions include an exact snapshot version, making the decay even harder to audit. Model usage also diffuses unevenly, stratified by institution, venue, geography, and wealth. We argue that reproducibility must become a reported property of every paper. To this end, we propose a model-usage checklist covering each model's exact version, access platform, lifecycle status, replicability-after-retirement plan, and cost, serving as a codebook for authors and reviewers of LLM-mediated science.",
+      "summary": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.",
+      "version": "",
+      "category": "research",
+      "impact": "breaking",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "96c0de216a840b5c"
+    },
+    {
       "title": "v2.6.0",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
       "source": "github:modelcontextprotocol/servers",
@@ -521,6 +537,21 @@
         "mcp"
       ],
       "uid": "bf9f3802e9d30b62"
+    },
+    {
+      "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
+      "url": "https://news.ycombinator.com/item?id=50633601",
+      "source": "hackernews",
+      "published": "2026-11-24T19:51:01+00:00",
+      "body": "40 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50633601",
+      "summary": "40 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50633601",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "4913f61df55d664b"
     },
     {
       "title": "OpenAI reveals they solved VP \u2260 VNP before Anthropic",
@@ -4722,39 +4753,6 @@
         "anthropic-sdk-typescript"
       ],
       "uid": "344e84b8ffc888b9"
-    },
-    {
-      "title": "vertex-sdk-v1.1.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T13:09:16+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads",
-      "summary": "### Features * **api:** add support for message threads",
-      "version": "ertex-sdk-v1.1.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "0828470285d0b159"
-    },
-    {
-      "title": "sdk-v1.2.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.2.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T13:09:13+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads\n* **api:** add usage and cost reports by dimension, mark older reports legacy\n\n\n### Bug Fixes\n\n* **tools:** copy the messages a tool runner is created with again\n* **tools:** restore what the tool runner does after setMessagesParams() or pushMessages() in the loop body\n\n\n### Chores\n\n* **docs:** clarify plugin content scan and validation descriptions\n* **docs:** clarify plugin served_version_pinned and updated_at\n* **docs:** fix usage and cost report examples and ending_at docs\n* **docs:** rate limit model lists vary by organization and workspace\n* **internal:** rename the version manifest to .version-manifest.json\n* **tests:** fix a retry count header test that could never fail",
-      "summary": "### Features * **api:** add support for message threads * **api:** add usage and cost reports by dimension, mark older reports legacy ### Bug Fixes * **tools:** copy the messages a tool runner is created with again * **tools:** restore what the tool runner does after setMessagesP\u2026",
-      "version": "sdk-v1.2.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
-      ],
-      "uid": "88e2c1d1c4ddc73e"
     }
   ]
 }
