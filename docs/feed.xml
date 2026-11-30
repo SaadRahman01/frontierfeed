@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 19:21:18 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 01:58:11 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
+<link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
+<guid isPermaLink="false">frontierfeed:6bf28bc7d07171df</guid>
+<pubDate>Sun, 29 Nov 2026 21:46:02 +0000</pubDate>
+<category>note</category>
+<description>279 points, 173 comments. Discussion: https://news.ycombinator.com/item?id=50692564</description>
+</item>
+<item>
+<title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
+<link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+<guid isPermaLink="false">frontierfeed:886cbae62b8bb7aa</guid>
+<pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
+<category>note</category>
+<description>202 points, 135 comments. Discussion: https://news.ycombinator.com/item?id=50691466</description>
+</item>
 <item>
 <title>Show HN: Venndetta, daily Venn diagram puzzles about real-world data</title>
 <link>https://trost.co/venndetta/</link>
@@ -798,22 +814,6 @@
 <pubDate>Tue, 17 Nov 2026 18:28:05 +0000</pubDate>
 <category>deprecation</category>
 <description>### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes for linked billing refusals * **api:** add the user_profile_billing_not_authorized error code * **api:**…</description>
-</item>
-<item>
-<title>Regulatory Capture by Anthropic Through METR</title>
-<link>https://nitter.cf/kevinnbass/status/2099621874279817638</link>
-<guid isPermaLink="false">frontierfeed:b685bce7cd294872</guid>
-<pubDate>Tue, 17 Nov 2026 12:21:57 +0000</pubDate>
-<category>note</category>
-<description>123 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50530450</description>
-</item>
-<item>
-<title>How the Claude Code team thinks about verification</title>
-<link>https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/</link>
-<guid isPermaLink="false">frontierfeed:8c4dfeaa7974dc3c</guid>
-<pubDate>Tue, 17 Nov 2026 10:20:40 +0000</pubDate>
-<category>claude-code</category>
-<description>85 points, 102 comments. Discussion: https://news.ycombinator.com/item?id=50529612</description>
 </item>
 </channel>
 </rss>
