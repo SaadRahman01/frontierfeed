@@ -9,6 +9,129 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:b26e018e0a8f8383",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.334",
+      "title": "@anthropic-ai/claude-code 2.1.334 published",
+      "summary": "Version 2.1.334 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.334 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-01T18:55:49.579000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:b842021eeeb95a0f",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
+      "title": "bedrock-sdk-v1.2.0",
+      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock",
+      "content_text": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock",
+      "date_published": "2026-12-01T16:39:23+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:e8353cffdcfbb05c",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
+      "title": "sdk-v1.16.0",
+      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `maxConcurrentCalls` to the session tool runner and the environment worker With a value above 1, or `null` for no limit, the calls of d…",
+      "content_text": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `maxConcurrentCalls` to the session tool runner and the environment worker With a value above 1, or `null` for no limit, the calls of d…",
+      "date_published": "2026-12-01T16:39:20+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:10f7fb0a68f5394e",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+      "title": "v2.16.0",
+      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker With a value above 1, or `None` for no limit, the calls of…",
+      "content_text": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker With a value above 1, or `None` for no limit, the calls of…",
+      "date_published": "2026-12-01T16:38:55+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-python",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:fee4f0b1cc08e3e3",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "summary": "399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345",
+      "content_text": "399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345",
+      "date_published": "2026-12-01T15:41:50+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:2938072ab03307c9",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "title": "Cryptopocalypse",
+      "summary": "363 points, 203 comments. Discussion: https://news.ycombinator.com/item?id=50716305",
+      "content_text": "363 points, 203 comments. Discussion: https://news.ycombinator.com/item?id=50716305",
+      "date_published": "2026-12-01T15:37:49+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:681e9cbd9e2f6517",
+      "url": "https://gomodel.enterpilot.io/",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "summary": "54 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50715415",
+      "content_text": "54 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50715415",
+      "date_published": "2026-12-01T14:24:52+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:e1c995752ef476d9",
+      "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+      "title": "Claude silently prevents security camera code from describing ethnicity, age",
+      "summary": "43 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=50710315",
+      "content_text": "43 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=50710315",
+      "date_published": "2026-12-01T03:16:40+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:97ae3fe3242b884e",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "title": "From one Claude Code session to a team of agents",
+      "summary": "59 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=50710011",
+      "content_text": "59 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=50710011",
+      "date_published": "2026-12-01T02:30:07+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:29f3838dda7bf28d",
       "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
       "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
@@ -58,6 +181,19 @@
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
       "summary": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
       "content_text": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
+      "date_published": "2026-11-30T22:55:32+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:f229180f3d80a9b1",
+      "url": "https://cirg.org/statements/1/",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "summary": "793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
+      "content_text": "793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
       "date_published": "2026-11-30T22:55:32+00:00",
       "tags": [
         "note",
@@ -139,6 +275,19 @@
         "anthropic-sdk-python",
         "sonnet",
         "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:5312215ba1631717",
+      "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+      "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+      "summary": "47 points, 16 comments. Discussion: https://news.ycombinator.com/item?id=50704827",
+      "content_text": "47 points, 16 comments. Discussion: https://news.ycombinator.com/item?id=50704827",
+      "date_published": "2026-11-30T19:30:21+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -1242,162 +1391,6 @@
         "note",
         "feature",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:163c27457bf43cbb",
-      "url": "https://arxiv.org/abs/2611.26216v1",
-      "title": "Frontier models need only one text to unmask its human or AI author",
-      "summary": "Given a single text and a simple zero-shot prompt (no web access, tools, candidate lists, or writing samples), frontier models can answer \"who wrote this?\" at three increasingly specific levels: (1) whether an AI or human wrote it, (2) if an AI, which lab, and (3) if a human, oft…",
-      "content_text": "Given a single text and a simple zero-shot prompt (no web access, tools, candidate lists, or writing samples), frontier models can answer \"who wrote this?\" at three increasingly specific levels: (1) whether an AI or human wrote it, (2) if an AI, which lab, and (3) if a human, oft…",
-      "date_published": "2026-11-19T14:56:21+00:00",
-      "tags": [
-        "research",
-        "info",
-        "research",
-        "paper",
-        "opus"
-      ]
-    },
-    {
-      "id": "frontierfeed:ca8c106177906541",
-      "url": "https://arxiv.org/abs/2611.26216v2",
-      "title": "Frontier models need only one text to unmask its human or AI author",
-      "summary": "Given a single text and a simple zero-shot prompt (no web access, tools, candidate lists, or writing samples), frontier models can answer \"who wrote this?\" at three increasingly specific levels: (1) whether an AI or human wrote it, (2) if an AI, which lab, and (3) if a human, oft…",
-      "content_text": "Given a single text and a simple zero-shot prompt (no web access, tools, candidate lists, or writing samples), frontier models can answer \"who wrote this?\" at three increasingly specific levels: (1) whether an AI or human wrote it, (2) if an AI, which lab, and (3) if a human, oft…",
-      "date_published": "2026-11-19T14:56:21+00:00",
-      "tags": [
-        "research",
-        "info",
-        "research",
-        "paper",
-        "opus"
-      ]
-    },
-    {
-      "id": "frontierfeed:557766939d369f17",
-      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "title": "2026 Usage Policy update",
-      "summary": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-      "content_text": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-      "date_published": "2026-11-19T03:35:31.720819+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:804e2c5ac69d9884",
-      "url": "https://www.anthropic.com/news/2026-us-midterms",
-      "title": "Preparing for the 2026 US midterms",
-      "summary": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-      "content_text": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-      "date_published": "2026-11-19T03:35:31.720773+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:67a4d3c1b57d9cd3",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-      "summary": "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.",
-      "content_text": "Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.",
-      "date_published": "2026-11-19T03:35:31.720761+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:86090baa782068b5",
-      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "title": "An update on independent evaluators",
-      "summary": "To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.",
-      "content_text": "To evaluate the safety of our systems, Anthropic is giving employee-like access to a team from METR, a nonprofit that evaluates frontier AI models, and we're in early discussions with several other organizations, including Hugging Face.",
-      "date_published": "2026-11-19T03:35:31.720749+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:2ebf6910c50c0e44",
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "title": "Investing in the public benefit",
-      "summary": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-      "content_text": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-      "date_published": "2026-11-19T03:35:31.720736+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:93679581bf89124f",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "title": "Anthropic prices initial public offering",
-      "summary": "Anthropic prices initial public offering",
-      "content_text": "Anthropic prices initial public offering",
-      "date_published": "2026-11-19T03:35:31.720574+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:744b17da4b140563",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.283",
-      "title": "v1.0.283",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.282...v1.0.283",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.282...v1.0.283",
-      "date_published": "2026-11-19T01:17:29+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:64cccaf746ccfcc7",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.328",
-      "title": "@anthropic-ai/claude-code 2.1.328 published",
-      "summary": "Version 2.1.328 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.328 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-11-18T23:09:39.159000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:36ec4a8b14bc4f6d",
-      "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
-      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
-      "summary": "How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.",
-      "content_text": "How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.",
-      "date_published": "2026-11-18T22:01:37.761057+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product"
       ]
     }
   ]
