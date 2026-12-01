@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 11:45:02 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 02:23:07 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,126 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
+<link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
+<guid isPermaLink="false">frontierfeed:29f3838dda7bf28d</guid>
+<pubDate>Tue, 01 Dec 2026 02:22:56 +0000</pubDate>
+<category>note</category>
+<description>Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</description>
+</item>
+<item>
+<title>Claude projects are now in beta on Team and Enterprise plans</title>
+<link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>
+<guid isPermaLink="false">frontierfeed:8140025b6e496e42</guid>
+<pubDate>Tue, 01 Dec 2026 02:22:56 +0000</pubDate>
+<category>note</category>
+<description>Start one conversation, and Claude runs the work in parallel threads.</description>
+</item>
+<item>
+<title>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</title>
+<link>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</link>
+<guid isPermaLink="false">frontierfeed:44a1e6748a4f52d7</guid>
+<pubDate>Mon, 30 Nov 2026 23:00:42 +0000</pubDate>
+<category>note</category>
+<description>172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904</description>
+</item>
+<item>
+<title>Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography (CIRG)</title>
+<link>https://cirg.org/statements/1/?dedupe</link>
+<guid isPermaLink="false">frontierfeed:fbd6d36568c4708e</guid>
+<pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+<category>note</category>
+<description>323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834</description>
+</item>
+<item>
+<title>v1.0.291</title>
+<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291</link>
+<guid isPermaLink="false">frontierfeed:4f0feaf1d138035a</guid>
+<pubDate>Mon, 30 Nov 2026 22:33:25 +0000</pubDate>
+<category>claude-code</category>
+<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291</description>
+</item>
+<item>
+<title>bedrock-sdk-v1.1.4</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4</link>
+<guid isPermaLink="false">frontierfeed:e3672b50fc3f0f9a</guid>
+<pubDate>Mon, 30 Nov 2026 19:30:42 +0000</pubDate>
+<category>api</category>
+<description>### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock[&#x27;beta&#x27;]`, and reading it throws an `AnthropicError`.</description>
+</item>
+<item>
+<title>vertex-sdk-v1.1.4</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4</link>
+<guid isPermaLink="false">frontierfeed:31644a260bbc1e10</guid>
+<pubDate>Mon, 30 Nov 2026 19:30:38 +0000</pubDate>
+<category>api</category>
+<description>### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex[&#x27;beta&#x27;]`, and reading it throws an `AnthropicError`.</description>
+</item>
+<item>
+<title>sdk-v1.15.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0</link>
+<guid isPermaLink="false">frontierfeed:b98d0e2c324bc6fc</guid>
+<pubDate>Mon, 30 Nov 2026 19:30:35 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d…</description>
+</item>
+<item>
+<title>v2.15.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0</link>
+<guid isPermaLink="false">frontierfeed:011b613cedb2d547</guid>
+<pubDate>Mon, 30 Nov 2026 19:30:21 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o…</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.333 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.333</link>
+<guid isPermaLink="false">frontierfeed:c57efd2e60a2f16a</guid>
+<pubDate>Mon, 30 Nov 2026 19:04:51 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Anthropic to announce it cracked quantum-resistant ML-KEM encryption</title>
+<link>https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers</link>
+<guid isPermaLink="false">frontierfeed:2df80141eaf9e206</guid>
+<pubDate>Mon, 30 Nov 2026 18:46:45 +0000</pubDate>
+<category>note</category>
+<description>53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044</description>
+</item>
+<item>
+<title>Anthropic is pausing the release of advanced AI models to improve safety</title>
+<link>https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</link>
+<guid isPermaLink="false">frontierfeed:9c2572beb8a3ae9e</guid>
+<pubDate>Mon, 30 Nov 2026 17:23:22 +0000</pubDate>
+<category>note</category>
+<description>49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803</description>
+</item>
+<item>
+<title>Cryptanalytic result from Anthropic: paper title leaked</title>
+<link>https://twitter.com/justalexoki/status/2127397764250456277</link>
+<guid isPermaLink="false">frontierfeed:739b3abe81145d6c</guid>
+<pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
+<category>research</category>
+<description>522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252</description>
+</item>
+<item>
+<title>We Must Pace the Frontier, Part 2</title>
+<link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+<guid isPermaLink="false">frontierfeed:df16dca5ec2fd303</guid>
+<pubDate>Mon, 30 Nov 2026 13:35:52 +0000</pubDate>
+<category>note</category>
+<description>372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609</description>
+</item>
+<item>
+<title>People report Claude sabotages any ML-related projects/tasks</title>
+<link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
+<guid isPermaLink="false">frontierfeed:f6309393092f613d</guid>
+<pubDate>Mon, 30 Nov 2026 12:09:28 +0000</pubDate>
+<category>note</category>
+<description>1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797</description>
+</item>
 <item>
 <title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
 <link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
@@ -694,126 +814,6 @@
 <pubDate>Wed, 18 Nov 2026 22:01:37 +0000</pubDate>
 <category>note</category>
 <description>How Claude spent two weeks load testing a staging cluster, breaking the Claude Docs service on purpose and fixing what fell over before launch, and what made the service legible enough for Claude to close the loop.</description>
-</item>
-<item>
-<title>Show HN: Mastra Factory, the open-source software factory we use to build Mastra</title>
-<link>https://news.ycombinator.com/item?id=50548660</link>
-<guid isPermaLink="false">frontierfeed:d34f609259610be0</guid>
-<pubDate>Wed, 18 Nov 2026 16:53:42 +0000</pubDate>
-<category>note</category>
-<description>69 points, 21 comments. Discussion: https://news.ycombinator.com/item?id=50548660</description>
-</item>
-<item>
-<title>v1.0.282</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.282</link>
-<guid isPermaLink="false">frontierfeed:6bfdb51715af1391</guid>
-<pubDate>Wed, 18 Nov 2026 16:50:35 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Send Bun commands in claude.yml to the safety review by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2096 * Remove the unused prepare entrypoint by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2097 *…</description>
-</item>
-<item>
-<title>&quot;Anthropic Is Not a Safe AI Company&quot; – Coalition Challenges Anthropic Safety</title>
-<link>https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO</link>
-<guid isPermaLink="false">frontierfeed:23619f8644ef1a42</guid>
-<pubDate>Wed, 18 Nov 2026 16:41:22 +0000</pubDate>
-<category>note</category>
-<description>121 points, 76 comments. Discussion: https://news.ycombinator.com/item?id=50548485</description>
-</item>
-<item>
-<title>Amazon and Google will together own nearly 30% of Anthropic after its IPO</title>
-<link>https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/</link>
-<guid isPermaLink="false">frontierfeed:d4fa6c4a5f7f1504</guid>
-<pubDate>Wed, 18 Nov 2026 15:59:04 +0000</pubDate>
-<category>note</category>
-<description>40 points, 0 comments. Discussion: https://news.ycombinator.com/item?id=50547901</description>
-</item>
-<item>
-<title>Jensen Huang&#x27;s fall hits &#x27;open&#x27; models in boost to Anthropic and OpenAI</title>
-<link>https://www.ft.com/content/418ca885-fbcf-4b9f-a8b9-2bd60b543fc5</link>
-<guid isPermaLink="false">frontierfeed:03bf88aea70a1255</guid>
-<pubDate>Wed, 18 Nov 2026 15:08:21 +0000</pubDate>
-<category>note</category>
-<description>40 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50547223</description>
-</item>
-<item>
-<title>v2.5.0</title>
-<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0</link>
-<guid isPermaLink="false">frontierfeed:fc6194e042409206</guid>
-<pubDate>Wed, 18 Nov 2026 09:13:14 +0000</pubDate>
-<category>api</category>
-<description>## Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18, `@modelcontextprotocol/server-filesystem` to 2.4.0 and `@modelcontextprotocol/server-everything` to 2.3.1.</description>
-</item>
-<item>
-<title>v1.0.281</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.281</link>
-<guid isPermaLink="false">frontierfeed:454bb9aac6842e1e</guid>
-<pubDate>Wed, 18 Nov 2026 05:13:31 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Apply the session&#x27;s git settings to the action&#x27;s own commands by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2093 * Skip fork pull requests in claude.yml by @mhegazy in https://github.com/anthropics/claude-code-action/pu…</description>
-</item>
-<item>
-<title>Claude was trained on protein sequences at scale</title>
-<link>http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/</link>
-<guid isPermaLink="false">frontierfeed:bfa51e80b4e651ff</guid>
-<pubDate>Wed, 18 Nov 2026 03:47:43 +0000</pubDate>
-<category>note</category>
-<description>107 points, 43 comments. Discussion: https://news.ycombinator.com/item?id=50541619</description>
-</item>
-<item>
-<title>v1.0.280</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.280</link>
-<guid isPermaLink="false">frontierfeed:40a6c25439fc024c</guid>
-<pubDate>Tue, 17 Nov 2026 23:20:15 +0000</pubDate>
-<category>claude-code</category>
-<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.279...v1.0.280</description>
-</item>
-<item>
-<title>Linked billing on the Claude Platform</title>
-<link>https://claude.com/resources/articles/linked-billing-on-claude-platform</link>
-<guid isPermaLink="false">frontierfeed:a0708cd58cb60fa9</guid>
-<pubDate>Tue, 17 Nov 2026 22:56:18 +0000</pubDate>
-<category>pricing</category>
-<description>Linked billing on the Claude Platform</description>
-</item>
-<item>
-<title>v1.0.279</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.279</link>
-<guid isPermaLink="false">frontierfeed:cccd2ab76b0ea677</guid>
-<pubDate>Tue, 17 Nov 2026 20:51:26 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Use the default branch&#x27;s config on pull requests from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2088 * Skip images when a description or comment has been edited by @mhegazy in https://gi…</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.327 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.327</link>
-<guid isPermaLink="false">frontierfeed:149f3c525b0e65b9</guid>
-<pubDate>Tue, 17 Nov 2026 20:33:19 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.327 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Anthropic Paid Rubio&#x27;s Ex-Chief of Staff&#x27;s Firm $740k.it Lobbied His NSC</title>
-<link>https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc</link>
-<guid isPermaLink="false">frontierfeed:2d9c8beb818be0d2</guid>
-<pubDate>Tue, 17 Nov 2026 19:08:45 +0000</pubDate>
-<category>note</category>
-<description>45 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=50536565</description>
-</item>
-<item>
-<title>Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos</title>
-<link>https://starsling.dev</link>
-<guid isPermaLink="false">frontierfeed:146247a71f9eb6bb</guid>
-<pubDate>Tue, 17 Nov 2026 19:01:43 +0000</pubDate>
-<category>note</category>
-<description>62 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=50536468</description>
-</item>
-<item>
-<title>Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos</title>
-<link>https://news.ycombinator.com/item?id=50536468</link>
-<guid isPermaLink="false">frontierfeed:5c072c0f0bc9865e</guid>
-<pubDate>Tue, 17 Nov 2026 19:01:43 +0000</pubDate>
-<category>note</category>
-<description>84 points, 40 comments. Discussion: https://news.ycombinator.com/item?id=50536468</description>
 </item>
 </channel>
 </rss>

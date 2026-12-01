@@ -1,9 +1,251 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-11-30T11:45:02.405322+00:00",
+  "generated": "2026-12-01T02:23:07.195935+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "claude-blog",
+      "published": "2026-12-01T02:22:56.006203+00:00",
+      "body": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "opus",
+        "sonnet"
+      ],
+      "uid": "29f3838dda7bf28d"
+    },
+    {
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source": "claude-blog",
+      "published": "2026-12-01T02:22:56.006169+00:00",
+      "body": "Start one conversation, and Claude runs the work in parallel threads.",
+      "summary": "Start one conversation, and Claude runs the work in parallel threads.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product",
+        "enterprise"
+      ],
+      "uid": "8140025b6e496e42"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "hackernews",
+      "published": "2026-11-30T23:00:42+00:00",
+      "body": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
+      "summary": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "44a1e6748a4f52d7"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "hackernews",
+      "published": "2026-11-30T22:55:32+00:00",
+      "body": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
+      "summary": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "fbd6d36568c4708e"
+    },
+    {
+      "title": "v1.0.291",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291",
+      "source": "github:anthropics/claude-code-action",
+      "published": "2026-11-30T22:33:25+00:00",
+      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.291 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291\n",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291",
+      "version": "1.0.291",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "claude-code-action"
+      ],
+      "uid": "4f0feaf1d138035a"
+    },
+    {
+      "title": "bedrock-sdk-v1.1.4",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-11-30T19:30:42+00:00",
+      "body": "### Bug Fixes\n\n* **bedrock:** refuse the Admin API with a clear error\n\n  `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
+      "summary": "### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
+      "version": "bedrock-sdk-v1.1.4",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise"
+      ],
+      "uid": "e3672b50fc3f0f9a"
+    },
+    {
+      "title": "vertex-sdk-v1.1.4",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-11-30T19:30:38+00:00",
+      "body": "### Bug Fixes\n\n* **vertex:** refuse the Admin API with a clear error\n\n  `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
+      "summary": "### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
+      "version": "ertex-sdk-v1.1.4",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise"
+      ],
+      "uid": "31644a260bbc1e10"
+    },
+    {
+      "title": "sdk-v1.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-11-30T19:30:35+00:00",
+      "body": "### Features\n\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n\n\n### Chores\n\n* **api:** remove retired Claude Sonnet 4.5 models\n* **docs:** clarify which speed needs the fast mode beta header\n* **docs:** explain the compliance review policy category values",
+      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d\u2026",
+      "version": "sdk-v1.15.0",
+      "category": "deprecation",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet",
+        "enterprise"
+      ],
+      "uid": "b98d0e2c324bc6fc"
+    },
+    {
+      "title": "v2.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-11-30T19:30:21+00:00",
+      "body": "### Features\n\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n\n\n### Bug Fixes\n\n* **client:** tighten argument checks in structured output helpers\n* **credentials:** refresh after a 401 even if a hook changes the Authorization header\n\n  A 401 now also drops the cached token when `max_retries=0`, so the next call refreshes it.\n\n* **credentials:** stop processes sharing one login from refreshing each other's tokens in a loop\n\n\n### Chores\n\n* **api:** remove retired Claude Sonnet 4.5 models\n* **docs:** clarify which speed needs the fast mode beta header\n* **docs:** explain the compliance review policy category values",
+      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o\u2026",
+      "version": "2.15.0",
+      "category": "deprecation",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "sonnet",
+        "enterprise"
+      ],
+      "uid": "011b613cedb2d547"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.333 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.333",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-11-30T19:04:51.467000+00:00",
+      "body": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.333",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "c57efd2e60a2f16a"
+    },
+    {
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "hackernews",
+      "published": "2026-11-30T18:46:45+00:00",
+      "body": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
+      "summary": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "2df80141eaf9e206"
+    },
+    {
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "source": "hackernews",
+      "published": "2026-11-30T17:23:22+00:00",
+      "body": "49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803",
+      "summary": "49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "9c2572beb8a3ae9e"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "hackernews",
+      "published": "2026-11-30T15:41:36+00:00",
+      "body": "522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
+      "summary": "522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "739b3abe81145d6c"
+    },
+    {
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "hackernews",
+      "published": "2026-11-30T13:35:52+00:00",
+      "body": "372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609",
+      "summary": "372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "df16dca5ec2fd303"
+    },
+    {
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "source": "hackernews",
+      "published": "2026-11-30T12:09:28+00:00",
+      "body": "1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797",
+      "summary": "1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f6309393092f613d"
+    },
     {
       "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
       "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
@@ -4511,252 +4753,6 @@
         "claude-code-action"
       ],
       "uid": "601452757f9889bf"
-    },
-    {
-      "title": "v1.0.261",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.261",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-10-23T23:48:45+00:00",
-      "body": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.260...v1.0.261",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.260...v1.0.261",
-      "version": "1.0.261",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "b1069b0805180bb8"
-    },
-    {
-      "title": "google-cloud-sdk-v1.1.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.1",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T23:23:48+00:00",
-      "body": "### Bug Fixes\n\n* **google-cloud:** send user profile routes to the organization endpoint\n\n\n### Chores\n\n* **internal:** stop expecting the beta query param in tests\n\n\n### Documentation\n\n* **google-cloud:** update the product name in the package description\n* **google-cloud:** update the product name",
-      "summary": "### Bug Fixes * **google-cloud:** send user profile routes to the organization endpoint ### Chores * **internal:** stop expecting the beta query param in tests ### Documentation * **google-cloud:** update the product name in the package description * **google-cloud:** update the\u2026",
-      "version": "google-cloud-sdk-v1.1.1",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "1d96ed831c5fb0c3"
-    },
-    {
-      "title": "aws-sdk-v1.1.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.1.1",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T23:23:45+00:00",
-      "body": "### Chores\n\n* **internal:** stop expecting the beta query param in tests",
-      "summary": "### Chores * **internal:** stop expecting the beta query param in tests",
-      "version": "aws-sdk-v1.1.1",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "2e5116e471533e76"
-    },
-    {
-      "title": "sdk-v1.3.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.3.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T23:23:43+00:00",
-      "body": "### Features\n\n* **api:** add Claude Tag endpoints for Claude Enterprise organizations\n\n\n### Bug Fixes\n\n* **client:** link the long-request error messages to the SDK documentation\n\n\n### Chores\n\n* **client:** stop sending query params hardcoded in endpoint paths\n* **docs:** improve the descriptions of the code execution tool and its encrypted results\n* **docs:** reword work queue, skill and external key descriptions\n* **docs:** update descriptions of the per-user usage and cost reports\n* **internal:** carry endpoint path query params to the request layer\n* **internal:** check the repository by owner and public name in workflows\n* **internal:** read the beta route qualifier instead of the beta=true query\n* **internal:** remove preview build upload from CI\n* **internal:** stop expecting the beta query param in tests\n\n\n### Documentation\n\n* update the README and the example request",
-      "summary": "### Features * **api:** add Claude Tag endpoints for Claude Enterprise organizations ### Bug Fixes * **client:** link the long-request error messages to the SDK documentation ### Chores * **client:** stop sending query params hardcoded in endpoint paths * **docs:** improve the de\u2026",
-      "version": "sdk-v1.3.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise",
-        "skills"
-      ],
-      "uid": "7ee447e88fbd5244"
-    },
-    {
-      "title": "v2.3.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-10-23T23:18:22+00:00",
-      "body": "### Features\n\n* **api:** add Claude Tag endpoints for Claude Enterprise organizations\n\n\n### Bug Fixes\n\n* **google-cloud:** send user profiles requests to the organization endpoint\n\n\n### Chores\n\n* **client:** stop sending query params hardcoded in endpoint paths\n* **docs:** improve the descriptions of the code execution tool and its encrypted results\n* **docs:** reword work queue, skill and external key descriptions\n* **docs:** update descriptions of the per-user usage and cost reports\n* **internal:** carry endpoint path query params to the request layer\n* **internal:** check the repository by owner and public name in workflows\n* **internal:** read the beta route qualifier instead of the beta=true query\n* **internal:** remove preview build upload from CI\n* **internal:** stop sending the beta query param from parse and stream\n\n\n### Documentation\n\n* **mcp:** remove the stray `await` from the async `tool_runner` examples\n* **google-cloud:** update the product name\n* **client:** link the Bedrock and Vertex raw response docstrings to the SDK documentation\n* update the README and the example request",
-      "summary": "### Features * **api:** add Claude Tag endpoints for Claude Enterprise organizations ### Bug Fixes * **google-cloud:** send user profiles requests to the organization endpoint ### Chores * **client:** stop sending query params hardcoded in endpoint paths * **docs:** improve the d\u2026",
-      "version": "2.3.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "mcp",
-        "enterprise",
-        "skills"
-      ],
-      "uid": "d1dce59fe776bc82"
-    },
-    {
-      "title": "Claude Duet Safety, Privacy, and Security",
-      "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
-      "source": "claude-blog",
-      "published": "2026-10-23T22:15:42.224895+00:00",
-      "body": "Claude Duet is a proactive agent that works for you, even while you\u2019re away. It builds on two layers of protection: safety training in the Claude model itself and the safeguards that exist in products like Claude Code and Claude Managed Agents. On top of those, we added new protections for working across your accounts and acting on your behalf.",
-      "summary": "Claude Duet is a proactive agent that works for you, even while you\u2019re away. It builds on two layers of protection: safety training in the Claude model itself and the safeguards that exist in products like Claude Code and Claude Managed Agents.",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "2492d72f3e7135b4"
-    },
-    {
-      "title": "Claude Cowork and chat come together for Enterprise",
-      "url": "https://claude.com/resources/articles/unified-claude-enterprise",
-      "source": "claude-blog",
-      "published": "2026-10-23T22:15:42.224843+00:00",
-      "body": "Claude Cowork and chat come together for Enterprise",
-      "summary": "Claude Cowork and chat come together for Enterprise",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "enterprise"
-      ],
-      "uid": "f5692ec0caafec4e"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.310 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.310",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-10-23T21:20:46.540000+00:00",
-      "body": "Version 2.1.310 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.310 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.310",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "131cae9d86f222f5"
-    },
-    {
-      "title": "Show HN: Corgi, a helpful {agent, terminal} multiplexer",
-      "url": "https://corgi.computer/",
-      "source": "hackernews",
-      "published": "2026-10-23T19:46:38+00:00",
-      "body": "65 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50214373",
-      "summary": "65 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50214373",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "074fe5a3007e9040"
-    },
-    {
-      "title": "v1.0.260",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.260",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-10-23T17:02:49+00:00",
-      "body": "## What's Changed\n* Pin the PR version a run checks out by @OctavianGuzu in https://github.com/anthropics/claude-code-action/pull/1915\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.259...v1.0.260",
-      "summary": "## What's Changed * Pin the PR version a run checks out by @OctavianGuzu in https://github.com/anthropics/claude-code-action/pull/1915 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.259...v1.0.260",
-      "version": "1.0.260",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "6cdaddf3a55924e5"
-    },
-    {
-      "title": "v2.2.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.2.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-10-23T13:10:10+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads\n* **api:** add usage and cost reports by dimension, mark older reports legacy\n\n\n### Bug Fixes\n\n* **client:** stop suggesting math.inf in the max_retries error message\n* **tools:** leave the tool runner's history to the caller after `append_messages()`, and keep the current reply out of the `set_messages_params()` callback\n* **tools:** keep running the tool runner's function tools when `set_messages_params()` gives `tools` as definitions, and stop running one it takes out of `tools`\n* **tools:** give the `set_messages_params()` callback of a tool runner its `tools` as definitions again\n* **tools:** keep a tool runner's `betas`, `user_profile_id` and `workspace_id` when `set_messages_params()` leaves them out\n\n\n### Chores\n\n* **deps:** bump certifi in the dev lockfile\n* **docs:** clarify plugin content scan and validation descriptions\n* **docs:** clarify plugin served_version_pinned and updated_at\n* **docs:** fix usage and cost report examples and ending_at docs\n* **docs:** rate limit model lists vary by organization and workspace",
-      "summary": "### Features * **api:** add support for message threads * **api:** add usage and cost reports by dimension, mark older reports legacy ### Bug Fixes * **client:** stop suggesting math.inf in the max_retries error message * **tools:** leave the tool runner's history to the caller a\u2026",
-      "version": "2.2.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ],
-      "uid": "71c3b2960baa0b32"
-    },
-    {
-      "title": "google-cloud-sdk-v1.1.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T13:09:27+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads",
-      "summary": "### Features * **api:** add support for message threads",
-      "version": "google-cloud-sdk-v1.1.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "ee840c96b6b8066c"
-    },
-    {
-      "title": "aws-sdk-v1.1.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.1.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T13:09:24+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads",
-      "summary": "### Features * **api:** add support for message threads",
-      "version": "aws-sdk-v1.1.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "bdf8827a85702216"
-    },
-    {
-      "title": "foundry-sdk-v1.1.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.1.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T13:09:22+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads",
-      "summary": "### Features * **api:** add support for message threads",
-      "version": "foundry-sdk-v1.1.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "4b04362e2b05acdf"
-    },
-    {
-      "title": "bedrock-sdk-v1.1.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-10-23T13:09:19+00:00",
-      "body": "### Features\n\n* **api:** add support for message threads",
-      "summary": "### Features * **api:** add support for message threads",
-      "version": "bedrock-sdk-v1.1.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "344e84b8ffc888b9"
     }
   ]
 }

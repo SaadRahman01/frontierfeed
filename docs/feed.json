@@ -9,6 +9,218 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:29f3838dda7bf28d",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "content_text": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "date_published": "2026-12-01T02:22:56.006203+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product",
+        "opus",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:8140025b6e496e42",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "summary": "Start one conversation, and Claude runs the work in parallel threads.",
+      "content_text": "Start one conversation, and Claude runs the work in parallel threads.",
+      "date_published": "2026-12-01T02:22:56.006169+00:00",
+      "tags": [
+        "note",
+        "feature",
+        "official",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:44a1e6748a4f52d7",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "summary": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
+      "content_text": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
+      "date_published": "2026-11-30T23:00:42+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:fbd6d36568c4708e",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "summary": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
+      "content_text": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
+      "date_published": "2026-11-30T22:55:32+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:4f0feaf1d138035a",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291",
+      "title": "v1.0.291",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291",
+      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291",
+      "date_published": "2026-11-30T22:33:25+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
+      "id": "frontierfeed:e3672b50fc3f0f9a",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
+      "title": "bedrock-sdk-v1.1.4",
+      "summary": "### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
+      "content_text": "### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
+      "date_published": "2026-11-30T19:30:42+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:31644a260bbc1e10",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
+      "title": "vertex-sdk-v1.1.4",
+      "summary": "### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
+      "content_text": "### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
+      "date_published": "2026-11-30T19:30:38+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:b98d0e2c324bc6fc",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
+      "title": "sdk-v1.15.0",
+      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d…",
+      "content_text": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d…",
+      "date_published": "2026-11-30T19:30:35+00:00",
+      "tags": [
+        "deprecation",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:011b613cedb2d547",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "title": "v2.15.0",
+      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o…",
+      "content_text": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o…",
+      "date_published": "2026-11-30T19:30:21+00:00",
+      "tags": [
+        "deprecation",
+        "feature",
+        "release",
+        "anthropic-sdk-python",
+        "sonnet",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:c57efd2e60a2f16a",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.333",
+      "title": "@anthropic-ai/claude-code 2.1.333 published",
+      "summary": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-11-30T19:04:51.467000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:2df80141eaf9e206",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "summary": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
+      "content_text": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
+      "date_published": "2026-11-30T18:46:45+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:9c2572beb8a3ae9e",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "summary": "49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803",
+      "content_text": "49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803",
+      "date_published": "2026-11-30T17:23:22+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:739b3abe81145d6c",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
+      "content_text": "522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
+      "date_published": "2026-11-30T15:41:36+00:00",
+      "tags": [
+        "research",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:df16dca5ec2fd303",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "We Must Pace the Frontier, Part 2",
+      "summary": "372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609",
+      "content_text": "372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609",
+      "date_published": "2026-11-30T13:35:52+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:f6309393092f613d",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "summary": "1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797",
+      "content_text": "1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797",
+      "date_published": "2026-11-30T12:09:28+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:6bf28bc7d07171df",
       "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
       "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
@@ -1186,209 +1398,6 @@
         "feature",
         "official",
         "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:d34f609259610be0",
-      "url": "https://news.ycombinator.com/item?id=50548660",
-      "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-      "summary": "69 points, 21 comments. Discussion: https://news.ycombinator.com/item?id=50548660",
-      "content_text": "69 points, 21 comments. Discussion: https://news.ycombinator.com/item?id=50548660",
-      "date_published": "2026-11-18T16:53:42+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:6bfdb51715af1391",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.282",
-      "title": "v1.0.282",
-      "summary": "## What's Changed ### Other changes * Send Bun commands in claude.yml to the safety review by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2096 * Remove the unused prepare entrypoint by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2097 *…",
-      "content_text": "## What's Changed ### Other changes * Send Bun commands in claude.yml to the safety review by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2096 * Remove the unused prepare entrypoint by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2097 *…",
-      "date_published": "2026-11-18T16:50:35+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:23619f8644ef1a42",
-      "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-      "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
-      "summary": "121 points, 76 comments. Discussion: https://news.ycombinator.com/item?id=50548485",
-      "content_text": "121 points, 76 comments. Discussion: https://news.ycombinator.com/item?id=50548485",
-      "date_published": "2026-11-18T16:41:22+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:d4fa6c4a5f7f1504",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "summary": "40 points, 0 comments. Discussion: https://news.ycombinator.com/item?id=50547901",
-      "content_text": "40 points, 0 comments. Discussion: https://news.ycombinator.com/item?id=50547901",
-      "date_published": "2026-11-18T15:59:04+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:03bf88aea70a1255",
-      "url": "https://www.ft.com/content/418ca885-fbcf-4b9f-a8b9-2bd60b543fc5",
-      "title": "Jensen Huang's fall hits 'open' models in boost to Anthropic and OpenAI",
-      "summary": "40 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50547223",
-      "content_text": "40 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50547223",
-      "date_published": "2026-11-18T15:08:21+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:fc6194e042409206",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
-      "title": "v2.5.0",
-      "summary": "## Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18, `@modelcontextprotocol/server-filesystem` to 2.4.0 and `@modelcontextprotocol/server-everything` to 2.3.1.",
-      "content_text": "## Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18, `@modelcontextprotocol/server-filesystem` to 2.4.0 and `@modelcontextprotocol/server-everything` to 2.3.1.",
-      "date_published": "2026-11-18T09:13:14+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "servers",
-        "mcp"
-      ]
-    },
-    {
-      "id": "frontierfeed:454bb9aac6842e1e",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.281",
-      "title": "v1.0.281",
-      "summary": "## What's Changed ### Other changes * Apply the session's git settings to the action's own commands by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2093 * Skip fork pull requests in claude.yml by @mhegazy in https://github.com/anthropics/claude-code-action/pu…",
-      "content_text": "## What's Changed ### Other changes * Apply the session's git settings to the action's own commands by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2093 * Skip fork pull requests in claude.yml by @mhegazy in https://github.com/anthropics/claude-code-action/pu…",
-      "date_published": "2026-11-18T05:13:31+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:bfa51e80b4e651ff",
-      "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
-      "title": "Claude was trained on protein sequences at scale",
-      "summary": "107 points, 43 comments. Discussion: https://news.ycombinator.com/item?id=50541619",
-      "content_text": "107 points, 43 comments. Discussion: https://news.ycombinator.com/item?id=50541619",
-      "date_published": "2026-11-18T03:47:43+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:40a6c25439fc024c",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.280",
-      "title": "v1.0.280",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.279...v1.0.280",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.279...v1.0.280",
-      "date_published": "2026-11-17T23:20:15+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:a0708cd58cb60fa9",
-      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-      "title": "Linked billing on the Claude Platform",
-      "summary": "Linked billing on the Claude Platform",
-      "content_text": "Linked billing on the Claude Platform",
-      "date_published": "2026-11-17T22:56:18.937413+00:00",
-      "tags": [
-        "pricing",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:cccd2ab76b0ea677",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.279",
-      "title": "v1.0.279",
-      "summary": "## What's Changed ### Other changes * Use the default branch's config on pull requests from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2088 * Skip images when a description or comment has been edited by @mhegazy in https://gi…",
-      "content_text": "## What's Changed ### Other changes * Use the default branch's config on pull requests from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2088 * Skip images when a description or comment has been edited by @mhegazy in https://gi…",
-      "date_published": "2026-11-17T20:51:26+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:149f3c525b0e65b9",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.327",
-      "title": "@anthropic-ai/claude-code 2.1.327 published",
-      "summary": "Version 2.1.327 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.327 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-11-17T20:33:19.976000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:2d9c8beb818be0d2",
-      "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
-      "title": "Anthropic Paid Rubio's Ex-Chief of Staff's Firm $740k.it Lobbied His NSC",
-      "summary": "45 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=50536565",
-      "content_text": "45 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=50536565",
-      "date_published": "2026-11-17T19:08:45+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:146247a71f9eb6bb",
-      "url": "https://starsling.dev",
-      "title": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos",
-      "summary": "62 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=50536468",
-      "content_text": "62 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=50536468",
-      "date_published": "2026-11-17T19:01:43+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:5c072c0f0bc9865e",
-      "url": "https://news.ycombinator.com/item?id=50536468",
-      "title": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos",
-      "summary": "84 points, 40 comments. Discussion: https://news.ycombinator.com/item?id=50536468",
-      "content_text": "84 points, 40 comments. Discussion: https://news.ycombinator.com/item?id=50536468",
-      "date_published": "2026-11-17T19:01:43+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "community"
       ]
     }
   ]
