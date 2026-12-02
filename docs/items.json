@@ -1,9 +1,73 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-01T21:20:16.221091+00:00",
+  "generated": "2026-12-02T17:29:55.289122+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "source": "claude-blog",
+      "published": "2026-12-02T17:29:43.886413+00:00",
+      "body": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+      "summary": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "b2a22fa95bff869a"
+    },
+    {
+      "title": "New ways to build with Claude on AWS",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "source": "claude-blog",
+      "published": "2026-12-02T17:29:43.886392+00:00",
+      "body": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+      "summary": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "c379bb282bf5cb38"
+    },
+    {
+      "title": "Run Claude on premises via AWS AI Factories",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "source": "claude-blog",
+      "published": "2026-12-02T17:29:43.886353+00:00",
+      "body": "Access Claude\u2019s family of models in your own data center, on infrastructure built and operated by AWS.",
+      "summary": "Access Claude\u2019s family of models in your own data center, on infrastructure built and operated by AWS.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "213d04d6d643568a"
+    },
+    {
+      "title": "v1.0.292",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292",
+      "source": "github:anthropics/claude-code-action",
+      "published": "2026-12-01T22:20:02+00:00",
+      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.292 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.291...v1.0.292\n",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.291...v1.0.292",
+      "version": "1.0.292",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "claude-code-action"
+      ],
+      "uid": "7dba3fc8907570d3"
+    },
     {
       "title": "@anthropic-ai/claude-code 2.1.334 published",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.334",
@@ -386,6 +450,21 @@
         "community"
       ],
       "uid": "739b3abe81145d6c"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "source": "hackernews",
+      "published": "2026-11-30T15:41:36+00:00",
+      "body": "559 points, 775 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
+      "summary": "559 points, 775 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "57643b9b7815b718"
     },
     {
       "title": "We Must Pace the Frontier, Part 2",
@@ -4672,85 +4751,6 @@
         "news"
       ],
       "uid": "dce6c34913ef5473"
-    },
-    {
-      "title": "v1.0.264",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.264",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-10-27T20:28:03+00:00",
-      "body": "## What's Changed\n* docs: use claude-plugins-official in plugin examples by @mhegazy in https://github.com/anthropics/claude-code-action/pull/1932\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.263...v1.0.264",
-      "summary": "## What's Changed * docs: use claude-plugins-official in plugin examples by @mhegazy in https://github.com/anthropics/claude-code-action/pull/1932 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.263...v1.0.264",
-      "version": "1.0.264",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action",
-        "skills"
-      ],
-      "uid": "2b3d084fb4bace01"
-    },
-    {
-      "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
-      "url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
-      "source": "claude-blog",
-      "published": "2026-10-27T19:27:11.981411+00:00",
-      "body": "Best practices for managing costs and measuring return on investment for Claude Code on Google Cloud.",
-      "summary": "Best practices for managing costs and measuring return on investment for Claude Code on Google Cloud.",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "64e8068220de2328"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.312 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.312",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-10-27T18:36:10.160000+00:00",
-      "body": "Version 2.1.312 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.312 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.312",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "1f810d3c7f9f04f4"
-    },
-    {
-      "title": "Anthropic trained Claude on illegally obtained Stanford professors' books",
-      "url": "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/",
-      "source": "hackernews",
-      "published": "2026-10-27T15:28:26+00:00",
-      "body": "229 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50260814",
-      "summary": "229 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50260814",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ef1e2758b703a64f"
-    },
-    {
-      "title": "Is my data used for model training?",
-      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
-      "source": "hackernews",
-      "published": "2026-10-27T13:56:15+00:00",
-      "body": "192 points, 81 comments. Discussion: https://news.ycombinator.com/item?id=50259406",
-      "summary": "192 points, 81 comments. Discussion: https://news.ycombinator.com/item?id=50259406",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "8157ae7960d31ae7"
     }
   ]
 }

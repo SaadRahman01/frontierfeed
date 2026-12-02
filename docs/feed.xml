@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 21:20:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 17:29:55 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,38 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+<link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+<guid isPermaLink="false">frontierfeed:b2a22fa95bff869a</guid>
+<pubDate>Wed, 02 Dec 2026 17:29:43 +0000</pubDate>
+<category>note</category>
+<description>Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.</description>
+</item>
+<item>
+<title>New ways to build with Claude on AWS</title>
+<link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+<guid isPermaLink="false">frontierfeed:c379bb282bf5cb38</guid>
+<pubDate>Wed, 02 Dec 2026 17:29:43 +0000</pubDate>
+<category>note</category>
+<description>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.</description>
+</item>
+<item>
+<title>Run Claude on premises via AWS AI Factories</title>
+<link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
+<guid isPermaLink="false">frontierfeed:213d04d6d643568a</guid>
+<pubDate>Wed, 02 Dec 2026 17:29:43 +0000</pubDate>
+<category>note</category>
+<description>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.</description>
+</item>
+<item>
+<title>v1.0.292</title>
+<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292</link>
+<guid isPermaLink="false">frontierfeed:7dba3fc8907570d3</guid>
+<pubDate>Tue, 01 Dec 2026 22:20:02 +0000</pubDate>
+<category>claude-code</category>
+<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.291...v1.0.292</description>
+</item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.334 published</title>
 <link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.334</link>
@@ -206,6 +238,14 @@
 <pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
 <category>research</category>
 <description>522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252</description>
+</item>
+<item>
+<title>Cryptanalytic result from Anthropic: paper title leaked</title>
+<link>https://scottaaronson.blog/?p=10405</link>
+<guid isPermaLink="false">frontierfeed:57643b9b7815b718</guid>
+<pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
+<category>research</category>
+<description>559 points, 775 comments. Discussion: https://news.ycombinator.com/item?id=50701252</description>
 </item>
 <item>
 <title>We Must Pace the Frontier, Part 2</title>
@@ -774,46 +814,6 @@
 <pubDate>Thu, 19 Nov 2026 18:42:13 +0000</pubDate>
 <category>note</category>
 <description>42 points, 21 comments. Discussion: https://news.ycombinator.com/item?id=50564282</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.329 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.329</link>
-<guid isPermaLink="false">frontierfeed:a98ce7ccab0f8114</guid>
-<pubDate>Thu, 19 Nov 2026 18:40:25 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.329 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Claude solves two open problems in the physics of black holes</title>
-<link>https://www.anthropic.com/research/claude-black-hole-physics</link>
-<guid isPermaLink="false">frontierfeed:66909ed7802c0b1e</guid>
-<pubDate>Thu, 19 Nov 2026 17:30:44 +0000</pubDate>
-<category>note</category>
-<description>297 points, 126 comments. Discussion: https://news.ycombinator.com/item?id=50563148</description>
-</item>
-<item>
-<title>Anthropic hits $2T in Nasdaq debut</title>
-<link>https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/</link>
-<guid isPermaLink="false">frontierfeed:fd4e8b45e04be068</guid>
-<pubDate>Thu, 19 Nov 2026 17:02:40 +0000</pubDate>
-<category>note</category>
-<description>695 points, 1246 comments. Discussion: https://news.ycombinator.com/item?id=50562754</description>
-</item>
-<item>
-<title>Anthropic’s Nasdaq debut</title>
-<link>https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/</link>
-<guid isPermaLink="false">frontierfeed:b0611b40f58fb52a</guid>
-<pubDate>Thu, 19 Nov 2026 17:02:40 +0000</pubDate>
-<category>note</category>
-<description>973 points, 1899 comments. Discussion: https://news.ycombinator.com/item?id=50562754</description>
-</item>
-<item>
-<title>Launch HN: Onlook (YC W25) – An open-source developer tool for designers</title>
-<link>https://github.com/onlook-dev/onlook/</link>
-<guid isPermaLink="false">frontierfeed:d4a1702dd635e21e</guid>
-<pubDate>Thu, 19 Nov 2026 16:34:04 +0000</pubDate>
-<category>note</category>
-<description>69 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50562320</description>
 </item>
 </channel>
 </rss>
