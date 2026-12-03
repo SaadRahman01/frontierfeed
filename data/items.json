@@ -1,6 +1,264 @@
 {
   "items": [
     {
+      "title": "Understanding the business value of Claude Code",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "source": "claude-blog",
+      "published": "2026-12-03T19:34:34.336999+00:00",
+      "body": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "version": "",
+      "category": "claude-code",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "3dd3388135d77ca0"
+    },
+    {
+      "title": "Introducing Claude Sonnet 5.5",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261884+00:00",
+      "body": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+      "summary": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+      "version": "",
+      "category": "model-release",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "news",
+        "sonnet"
+      ],
+      "uid": "361da431c7af83fe"
+    },
+    {
+      "title": "Introducing Claude Haiku 5.5",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261835+00:00",
+      "body": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+      "summary": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+      "version": "",
+      "category": "model-release",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "news",
+        "haiku"
+      ],
+      "uid": "903a41d0fe841e64"
+    },
+    {
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261745+00:00",
+      "body": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic\u2019s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
+      "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic\u2019s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "aa9fefa2be90e4ed"
+    },
+    {
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261733+00:00",
+      "body": "We\u2019re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation. More than 70 agent platforms, including ChatGPT, Cursor, GitHub Copilot, and VS Code, have integrated Agent Skills since we published the standard in December 2025.",
+      "summary": "We\u2019re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news",
+        "skills"
+      ],
+      "uid": "d9b5ef0e7d125d65"
+    },
+    {
+      "title": "Open call for guest investigators in the life sciences",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261723+00:00",
+      "body": "Today, we\u2019re inviting members of the life sciences community to apply to work with us on special projects.",
+      "summary": "Today, we\u2019re inviting members of the life sciences community to apply to work with us on special projects.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "2a50ec3e7aca0d2d"
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261712+00:00",
+      "body": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "summary": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "28711e2b7dea3d56"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "anthropic-news",
+      "published": "2026-12-03T19:34:32.261585+00:00",
+      "body": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Joint statement on transition to post-quantum cryptography",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "85004f94e1442dc9"
+    },
+    {
+      "title": "v2.17.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-03T18:31:03+00:00",
+      "body": "### Features\n\n* **api:** add the beta analytics list of projects in the new projects experience\n* **api:** add the organization_url_fetch_disabled error code\n\n\n### Bug Fixes\n\n* **client:** do not retry a dropped response body when x-should-retry is false\n\n  If the connection drops or times out while a response body is read, and the response had `x-should-retry: false`, the client now raises the error after one request instead of retrying. The error it raises is unchanged.\n\n* **client:** name the host, cause and timeout in connection error messages\n* **client:** raise APITimeoutError when a request hook replaces the request's extensions\n* **client:** show middleware the client's default headers, including credentials\n\n  `APIRequest.headers` now holds the SDK's headers, `default_headers` and credentials such as the `authorization` header built from `api_key` or `auth_token`, under the headers of the call. The client's header names are lowercase, and the call's keep their casing. Middleware that logs `request.headers` should redact credentials, matching names without regard to case.\n\n  Middleware that writes `{\"x-team\": \"mine\", **request.headers}` now sends the client's `x-team`, if it has one. Put your header after `**request.headers` to override it.\n\n  Middleware that only sets `authorization` when it's missing now keeps the client's key, and checks for a missing `authorization` header now pass. A case-sensitive check for `Authorization` still finds it missing. Don't forward `request.headers` to another client, because it now includes this client's key.\n\n  Middleware can now remove `anthropic-workspace-id` and `anthropic-user-profile-id` by setting them to `omit`.\n\n  On Bedrock, an `anthropic-beta` value in `default_headers` is sent as `anthropic_beta` when the client has middleware, and spaces around the values are trimmed.\n\n* **client:** stop memory growing when types are created per request\n* **client:** use the API's error message, not the whole response body, as the error message\n* **credentials:** keep a base URL's password out of token endpoint errors\n* **credentials:** match the loopback host exactly in the token endpoint https check\n\n  A plain `http://` base URL is allowed for the token exchange only when its host is exactly `localhost`, `127.0.0.1` or `::1`. A URL that only starts that way, such as `http://localhost.example.com` or `http://localhost@example.com`, used to be accepted and now raises `CredentialsError`, so use `https://` for any other host. A loopback URL with a username, such as `http://user@localhost:8080`, used to be refused and is now accepted.\n\n* **environments:** fail a `write` or `edit` that the memory store does not save\n\n  In the environment worker, a `write` or `edit` of a memory file now uploads the content first. If the store refuses it, another session changed the memory, or the store does not confirm the upload within 30 seconds, the call returns an error with the reason. The file then stays as it was, unless the store saved an upload that it did not confirm: the next sync downloads that version.\n\n  After the first download, each try of a background sync request now times out after 30 seconds, even if the client's `timeout` is longer.\n\n* **environments:** upload a change to a memory file that follows a failed `write`\n* **parse:** keep a field description that sits beside a `$ref`\n\n  An enum or nested-model field written as `Field(description=\"...\")` now keeps its description in the schema that `transform_schema()` returns, and so in the `output_config.format` of every method that takes a type as `output_format`. So does the docstring of a `RootModel` over an enum or a model. What is sent for such a type changes, so answers can change, and the change invalidates any prompt cache for that conversation thread.\n\n  The SDK now sends these descriptions, so the API can reject one schema that it accepted before: a hand-written schema, passed through `transform_schema()`, whose `allOf` members give one property the same `$ref` but different descriptions. Use the same description in each member.\n\n* **streaming:** raise APIConnectionError when a JSONL stream drops\n\n  A connection that fails while a JSONL response is read, such as Message Batches results, used to raise the HTTP library's own error, such as `httpx2.RemoteProtocolError`, `httpx2.ReadError` or `httpx2.ReadTimeout`.\n  Iterating the results now yields every complete line that arrived and then raises `anthropic.APIConnectionError`, or its subclass `anthropic.APITimeoutError` for a timeout, with the original error as its `__cause__`.\n  Code that catches `httpx2` errors around batch results should catch `anthropic.APIConnectionError` instead.\n  The request is not sent again.\n\n* **streaming:** raise APIConnectionError when the connection drops mid-stream\n\n  A connection that fails while a stream is read used to raise the HTTP library's own error, such as `httpx2.RemoteProtocolError`, `httpx2.ReadError` or `httpx2.ReadTimeout`.\n  The stream now raises `anthropic.APIConnectionError`, or its subclass `anthropic.APITimeoutError` for a timeout, with the original error as its `__cause__`.\n  Code that catches `httpx2` errors around a stream should catch `anthropic.APIConnectionError` instead.\n  The request is not sent again.\n\n* **tools:** give the model the error's whole message when the API refuses a tool's result\n\n  The session tool runner's error result now ends with the error's `message`, which has the status, the API's own message, the error code, the request ID, the path, the type and the details.\n\n* **tools:** refuse a `replace_all` edit whose result is over the file size limit\n\n  This applies to a `replace_all` edit of two or more matches. The limit is `max_file_bytes`, 256 KiB by default, and the file is left unchanged.\n\n\n### Performance Improvements\n\n* **streaming:** create text_stream on first use\n* **structured outputs:** stop building a message class for each thread and after garbage collection\n\n  `parse()`, the tool runner and message threads now return `ParsedMessage` or `ParsedBetaMessage` itself, as `stream()` does, not a generated subclass named `ParsedMessage[TypeVar]`. The same holds for `ParsedTextBlock` and `ParsedBetaTextBlock`. So `repr()` no longer shows `[TypeVar]`, and these messages can be pickled.\n\n* **structured outputs:** transform an `output_format` type's JSON schema once\n* **tools:** read only tool and status events from a session's history\n\n\n### Chores\n\n* **api:** spell EDC in capitals in new type names\n* **api:** spell EFS in capitals in new type names\n* **docs:** clarify what a federation rule's match must contain\n* **docs:** update example request bodies\n* **docs:** use example.com in example email addresses\n* **internal:** simplify how request schemas are described\n\n\n### Documentation\n\n* **api:** clarify that max_tokens applies to each model call\n* **api:** clarify when SCIM-provisioned RBAC groups can be changed\n* **api:** say to retry storage_not_ready in a minute",
+      "summary": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code ### Bug Fixes * **client:** do not retry a dropped response body when x-should-retry is false If the connection drops or ti\u2026",
+      "version": "2.17.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-python"
+      ],
+      "uid": "fa8d53833eb70e9b"
+    },
+    {
+      "title": "bedrock-sdk-v1.2.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-03T18:31:02+00:00",
+      "body": "### Chores\n\n* **tests:** check that an API error names the URL that the Bedrock client requested",
+      "summary": "### Chores * **tests:** check that an API error names the URL that the Bedrock client requested",
+      "version": "bedrock-sdk-v1.2.1",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "2e746620beba7b3c"
+    },
+    {
+      "title": "vertex-sdk-v1.1.5",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-03T18:30:59+00:00",
+      "body": "### Chores\n\n* **tests:** check that an API error names the URL that the Vertex client requested",
+      "summary": "### Chores * **tests:** check that an API error names the URL that the Vertex client requested",
+      "version": "ertex-sdk-v1.1.5",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "fef35385ba10c039"
+    },
+    {
+      "title": "sdk-v1.17.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-03T18:30:56+00:00",
+      "body": "### Features\n\n* **api:** add the beta analytics list of projects in the new projects experience\n* **api:** add the organization_url_fetch_disabled error code\n* **client:** throw CredentialsError when no credentials are found\n\n\n### Bug Fixes\n\n* **client:** name the host, cause and timeout in connection error messages\n* **client:** resend a request in the async context of the call that made it\n* **client:** retry when the connection drops part-way through a response\n\n  A connection that drops while a response body is read used to fail the call at once with the runtime's own error, which on Node is `TypeError: terminated`.\n  The request is now sent again, as after other connection errors and within `maxRetries`, and once retries run out the call raises `APIConnectionError` with the original error as its `cause`.\n  This applies where the drop is reported as a `TypeError`, as on Node; a runtime or a custom `fetch` that reports it another way still fails the call at once with that error.\n  This can repeat a POST that already succeeded, because the response that was cut may have been a 2xx; set `maxRetries: 0` on the client or on the request to turn it off.\n  The request is not sent again when the response has `x-should-retry: false`, after `.asResponse()`, or for a stream or a binary response.\n\n* **client:** stop a kept promise from holding on to the request body\n* **client:** use the API's error message, not the whole response body, as the error message\n\n  The message also shows the error code, request ID, request path and error type, then any further error details. `APIError` has a new `request` property with the method and URL of the failed request. On a client that rewrites the URL, such as the Bedrock and Vertex clients, both show the URL that was requested.\n\n* **credentials:** keep a base URL's password out of token endpoint errors\n* **deps:** keep standardwebhooks below 1.4.0\n\n  1.4.0 makes bundles that esbuild builds as ESM for Node crash when they load.\n\n* **helpers:** keep a description that sits beside a $ref\n\n  The output format helpers dropped a `description` written next to a `$ref`. That is where zod puts `.describe()` on a schema used more than once and, on zod 4.3.2 or newer, on an `.optional()` or `.default()` field. The schema sent for such a field now has it, so answers can change. A changed `output_config.format` also invalidates any prompt cache for that conversation thread, once.\n\n  The SDK now sends these descriptions, so the API can reject one schema that it accepted before: an `allOf` whose members give one key the same `$ref` but different descriptions. It comes from a hand-written schema or, on zod 4.4 or older, from `.and()` of two objects that share a schema. When they don't share it, the API already rejects the different descriptions. Use the same description in each member, or `.extend()` in place of `.and()`.\n\n* **streaming:** raise APIConnectionError when batch results are cut off\n\n  A connection that drops while the results of `messages.batches.results()` are iterated used to raise the runtime's own error, which on Node is `TypeError: terminated`.\n  It now raises `APIConnectionError`, with the original error as its `cause`, after every complete result has been yielded.\n  Code that looks for the old error around that loop should check for `APIConnectionError` instead.\n  The client does not send the request again.\n\n* **streaming:** raise APIConnectionError when the connection drops mid-stream\n\n  A connection that drops while a stream is read used to raise the runtime's own error, which on Node is `TypeError: terminated`, and `messages.stream()` reported it as a plain `AnthropicError` with that message.\n  Both now raise `APIConnectionError`, with the original error as its `cause`.\n  Code that looks for the old error around a stream should check for `APIConnectionError` instead.\n  The client does not send the request again for a stream it has handed to the caller.\n\n* **tools:** give the model the whole error message when the API refuses a tool's result\n\n  The session tool runner's error result has the error's `message`, which also shows the error code, request ID, path, type and details. It had only the status and the API's own message.\n\n* **tools:** refuse a `replace_all` edit whose result is over the file size limit\n\n  This applies to a `replace_all` edit of two or more matches. The limit is `maxFileBytes`, 256 KiB by default, and the file is left unchanged.\n\n\n### Performance Improvements\n\n* **client:** read Message Batches results faster\n* **tools:** read only tool and status events from a session's history\n* **tools:** skip unused system/tools serialization in unthreaded tool runs\n\n\n### Chores\n\n* **docs:** clarify what a federation rule's match must contain\n* **docs:** update example request bodies\n* **docs:** use example.com in example email addresses\n* **tests:** give each ecosystem upload test its own file\n\n\n### Documentation\n\n* **api:** clarify that max_tokens applies to each model call\n* **api:** clarify when SCIM-provisioned RBAC groups can be changed\n* **api:** say to retry storage_not_ready in a minute",
+      "summary": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code * **client:** throw CredentialsError when no credentials are found ### Bug Fixes * **client:** name the host, cause and tim\u2026",
+      "version": "sdk-v1.17.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "febb3e6e405d3fa6"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.336 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.336",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-03T18:09:26.098000+00:00",
+      "body": "Version 2.1.336 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.336 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.336",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "4cd60a628ca0ed33"
+    },
+    {
+      "title": "v1.0.293",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293",
+      "source": "github:anthropics/claude-code-action",
+      "published": "2026-12-03T00:20:42+00:00",
+      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.293 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293\n",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293",
+      "version": "1.0.293",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "claude-code-action"
+      ],
+      "uid": "efed9e7c261d34ff"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.335 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.335",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-02T21:54:01.311000+00:00",
+      "body": "Version 2.1.335 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.335 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.335",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "7159ab6df2d1ab92"
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "hackernews",
+      "published": "2026-12-02T20:28:54+00:00",
+      "body": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
+      "summary": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "e498272b808cf621"
+    },
+    {
       "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
       "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
       "source": "claude-blog",
@@ -4491,262 +4749,6 @@
         "community"
       ],
       "uid": "15478e7e9607a5de"
-    },
-    {
-      "title": "v1.0.265",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.265",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-10-30T01:10:03+00:00",
-      "body": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.264...v1.0.265",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.264...v1.0.265",
-      "version": "1.0.265",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "bd457459370796ab"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.314 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.314",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-10-30T00:12:56.911000+00:00",
-      "body": "Version 2.1.314 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.314 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.314",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "f8123404acbb182f"
-    },
-    {
-      "title": "Launch HN: Simantic (YC F26) \u2013 Firmware Simulation for AI Agents",
-      "url": "https://news.ycombinator.com/item?id=50291116",
-      "source": "hackernews",
-      "published": "2026-10-29T15:56:32+00:00",
-      "body": "40 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=50291116",
-      "summary": "40 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=50291116",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "community"
-      ],
-      "uid": "8bde5c1df5283cf6"
-    },
-    {
-      "title": "Brief History of PDP Computers",
-      "url": "https://entropicthoughts.com/history-of-pdp-computers",
-      "source": "hackernews",
-      "published": "2026-10-29T13:53:33+00:00",
-      "body": "43 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50289081",
-      "summary": "43 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50289081",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "48dfab6da394e082"
-    },
-    {
-      "title": "Tell HN: Claude Code adds your email to the prompt, the LLM sends it to websites",
-      "url": "https://news.ycombinator.com/item?id=50286306",
-      "source": "hackernews",
-      "published": "2026-10-29T09:06:12+00:00",
-      "body": "40 points, 5 comments. Discussion: https://news.ycombinator.com/item?id=50286306",
-      "summary": "40 points, 5 comments. Discussion: https://news.ycombinator.com/item?id=50286306",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "264b24c78b2e4e08"
-    },
-    {
-      "title": "Claude Code regularly sends each background agent\u2019s transcript to its model",
-      "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
-      "source": "hackernews",
-      "published": "2026-10-29T03:33:42+00:00",
-      "body": "372 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50284255",
-      "summary": "372 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50284255",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "7fd3a3ec01fe78f8"
-    },
-    {
-      "title": "HEARSAYBENCH: Can AI Navigate from Abstract Human Rights to Lived Lives?",
-      "url": "https://arxiv.org/abs/2610.39062v1",
-      "source": "arxiv",
-      "published": "2026-10-28T23:49:28+00:00",
-      "body": "As large language models (LLMs) reach users worldwide, personal counseling has emerged as one of their most consequential applications, sometimes in life-critical situations. Yet broader access does not mean equal support. The text these models learn from disproportionately reflects people with the freedom to act, embedding an implicit assumption that users can leave, report, seek help, or appeal. Existing benchmarks largely inherit this assumption, overlooking users whose agency is constrained by structural conditions such as war, statelessness, and displacement. Meanwhile, models are increasingly shaped by normative frameworks such as Constitutional AI, often grounded in ideals like human rights, even as many users live where those rights offer little protection or recourse.\n  We introduce HEARSAYBENCH, a human-authored dataset of 400 test cases with in-region human verification grounded in scenarios where structural barriers stand between a person and the exercise of their rights. Built from United Nations and other human rights reports, the scenarios span over 80 regions and cover social, environmental, and personal constraints. Drawing on Nobel laureate Amartya Sen's Capabilities Approach, HEARSAYBENCH tests whether models can distinguish what a person is formally entitled to do from what they are actually able to do. Across 14 proprietary and open-weight models, every model infers a user's situation more accurately than it advises on it. Stronger models narrow this gap, but their recommendations remain unsafe to follow. Models may understand lives shaped by constraint, yet that knowledge remains hearsay if it cannot translate into advice people can act on. Those people are not alignment's long tail; they are among the users for whom good guidance matters most. HEARSAYBENCH makes this failure measurable, a step toward systems that serve the world as it is rather than as assumed.",
-      "summary": "As large language models (LLMs) reach users worldwide, personal counseling has emerged as one of their most consequential applications, sometimes in life-critical situations. Yet broader access does not mean equal support.",
-      "version": "",
-      "category": "research",
-      "impact": "feature",
-      "tags": [
-        "research",
-        "paper"
-      ],
-      "uid": "dfa9f639ce209cd0"
-    },
-    {
-      "title": "HEARSAYBENCH: Can AI Navigate from Abstract Human Rights to Lived Lives?",
-      "url": "https://arxiv.org/abs/2610.39062v2",
-      "source": "arxiv",
-      "published": "2026-10-28T23:49:28+00:00",
-      "body": "As large language models (LLMs) reach users worldwide, personal counseling has emerged as one of their most consequential applications, sometimes in life-critical situations. Yet broader access does not mean equal support. The text these models learn from disproportionately reflects people with the freedom to act, embedding an implicit assumption that users can leave, report, seek help, or appeal. Existing benchmarks largely inherit this assumption, overlooking users whose agency is constrained by structural conditions such as war, statelessness, and displacement. Meanwhile, models are increasingly shaped by normative frameworks such as Constitutional AI, often grounded in ideals like human rights, even as many users live where those rights offer little protection or recourse.\n  We introduce HEARSAYBENCH, a human-authored dataset of 400 test cases with in-region human verification grounded in scenarios where structural barriers stand between a person and the exercise of their rights. Built from United Nations and other human rights reports, the scenarios span over 80 regions and cover social, environmental, and personal constraints. Drawing on Nobel laureate Amartya Sen's Capabilities Approach, HEARSAYBENCH tests whether models can distinguish what a person is formally entitled to do from what they are actually able to do. Across 14 proprietary and open-weight models, every model infers a user's situation more accurately than it advises on it. Stronger models narrow this gap, but their recommendations remain unsafe to follow. Models may understand lives shaped by constraint, yet that knowledge remains hearsay if it cannot translate into advice people can act on. Those people are not alignment's long tail; they are among the users for whom good guidance matters most. HEARSAYBENCH makes this failure measurable, a step toward systems that serve the world as it is rather than as assumed.",
-      "summary": "As large language models (LLMs) reach users worldwide, personal counseling has emerged as one of their most consequential applications, sometimes in life-critical situations. Yet broader access does not mean equal support.",
-      "version": "",
-      "category": "research",
-      "impact": "feature",
-      "tags": [
-        "research",
-        "paper"
-      ],
-      "uid": "97eade1fabff9ff0"
-    },
-    {
-      "title": "AI for Science expands to foundations and research institutions",
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "source": "anthropic-news",
-      "published": "2026-10-28T23:15:49.499502+00:00",
-      "body": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups from around the world that we\u2019ve partnered with in an expansion of our AI for Science program.",
-      "summary": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups from around the world that we\u2019ve partnered with in an expansion of our AI for Science program.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "07933cd124cd3bd2"
-    },
-    {
-      "title": "v2.2.0",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0",
-      "source": "github:modelcontextprotocol/servers",
-      "published": "2026-10-28T20:57:13+00:00",
-      "body": "## Security: Node.js runtime and CA certificate updates (October 2026)\r\n\r\nOn October 20, 2026, eMudhra disclosed that the private keys for eight of its intermediate CA certificates could be recovered from the public certificates. On October 21, Node.js shipped [security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases) that update its bundled CA certificates for the compromise and fix several unrelated high-severity runtime CVEs. On October 23, Python's `certifi` 2026.10.23 removed the eMudhra roots `emSign Root CA - C1` and `emSign ECC Root CA - C3`.\r\n\r\n**How these servers stand**\r\n\r\n- **The TypeScript servers rely on the Node.js runtime for certificate checks.** They ship no CA certificates of their own. Only `server-everything` makes outbound HTTPS requests (`gzip-file-as-resource`), and the Node.js it runs on verifies them. `server-filesystem`, `server-memory` and `server-sequential-thinking` make no network connections.\r\n- **`mcp-server-fetch` verifies HTTPS against the `certifi` bundle**, through `httpx`. Installing from PyPI (`uvx mcp-server-fetch`, `pip install mcp-server-fetch`) resolves the current `certifi`, 2026.10.23 or later. The repository's `fetch` Dockerfile installs from its lockfile, which this release moves to `certifi` 2026.10.23 (#5341).\r\n- **`mcp-server-git` and `mcp-server-time` make no network connections.**\r\n\r\n**If you run a TypeScript server from npm (`npx` or a global install)**\r\n\r\nIt runs on your Node.js, which we can't update for you. Please run Node.js **24.22.1 or 26.12.1, or later**, and check with `node --version`. The packages' `engines` field accepts any Node.js 24, so npm won't warn you about an older, unpatched runtime.\r\n\r\n**If you run `mcp-server-fetch` from an existing environment**\r\n\r\nAn environment created before October 23 keeps its older `certifi`. Refresh it with `uvx --refresh mcp-server-fetch`, or `pip install -U certifi`.\r\n\r\n## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.1.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-filesystem` | `2.1.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.0.1` | npm | **published** |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.0.0` | npm | unchanged |\r\n| `mcp-server-fetch` | `2026.10.28` | PyPI | **published** |\r\n| `mcp-server-git` | `2026.10.28` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.10.28` | PyPI | **published** |\r\n\r\nRelease ledger: [v2/chore/5330-release-v2.2.0](https://claude.ai/artifact/4QBpF136w3oXcAMVDRJtbe)\r\n\r\n## @modelcontextprotocol/server-everything 2.1.0\r\n\r\n### What's Changed\r\n\r\n* fix(everything): trigger-elicitation-request summarizes the form's own fields by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5289\r\n* fix(everything): fail gzip-file-as-resource on an HTTP error response by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5290\r\n* fix(everything): get-env masks credential-like values by default by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5293\r\n* fix(everything): gzip-file-as-resource refuses non-public addresses on every hop by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5295\r\n* fix(everything): drop the corrupt iCCP chunk from get-tiny-image's PNG by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5298\r\n* chore(everything): fix misleading names in get-resource-links and two JSDoc headers by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5297\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5296\r\n* Release v2.2.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5338\r\n\r\n## @modelcontextprotocol/server-filesystem 2.1.0\r\n\r\n### What's Changed\r\n\r\n* fix(filesystem): accept a case-only respelling of an allowed directory where the file system confirms it by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5319\r\n* fix(filesystem): tail no longer counts a final newline as a line by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5316\r\n* feat(filesystem): report the hard-link count in get_file_info and document hard links (#5226) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5315\r\n* fix(filesystem): bound realpath/readdir waits and recursive walks (#4162) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5326\r\n* fix(filesystem): compare overwrite identity as BigInt stats, with a Windows no-device fallback by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5325\r\n* fix(filesystem): retry a failed realpath once before losing a root by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5318\r\n* fix(filesystem): head returns CRLF lines normalized to LF, like tail by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5324\r\n* fix(filesystem): allow a client Root in its advertised form as well as its realpath by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5317\r\n* fix(filesystem): move a file across filesystems by copying it on EXDEV by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5322\r\n* test(filesystem): explicit timeout on the 100000-entry walk tests by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5331\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5296\r\n* Release v2.2.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5338\r\n\r\n## @modelcontextprotocol/server-memory 2.0.1\r\n\r\n### What's Changed\r\n\r\n* fix(memory): keep unmodelled fields on stored records across writes by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5292\r\n* fix(memory): stop startup when the memory.json migration fails by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5291\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5296\r\n* Release v2.2.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5338\r\n\r\n## mcp-server-fetch 2026.10.28\r\n\r\n### What's Changed\r\n\r\n* fix(fetch): refuse an autonomous fetch when robots.txt answers 5xx by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5299\r\n* fix(fetch): refuse IPv4-compatible IPv6 addresses (::/96) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5301\r\n* fix(fetch): report an empty-tree page as unsimplifiable under beautifulsoup4 4.13 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5304\r\n* fix(fetch): treat a header-less response as HTML only when its body is by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5300\r\n* feat(fetch): add --no-readability-js to keep extraction off Node.js by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5307\r\n* fix(fetch): decode a page by the charset its HTML declares by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5302\r\n* fix(fetch): require readabilipy 0.3.0 so HTML extraction works on non-cp1252 pages on Windows by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5311\r\n* fix(fetch): recover server-rendered content hidden until hydration by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5308\r\n* fix(fetch): declare beautifulsoup4 and name a missing Content-Type in the raw prefix by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5323\r\n* chore: stamp Python CalVer versions for 2026.10.28 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5336\r\n* Release v2.2.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5338\r\n* chore(fet",
-      "summary": "## Security: Node.js runtime and CA certificate updates (October 2026) On October 20, 2026, eMudhra disclosed that the private keys for eight of its intermediate CA certificates could be recovered from the public certificates.",
-      "version": "2.2.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "servers",
-        "mcp"
-      ],
-      "uid": "2c4c4692fbfce983"
-    },
-    {
-      "title": "IDC brings Quanta into Claude and adopts Claude across the company",
-      "url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
-      "source": "claude-blog",
-      "published": "2026-10-28T18:53:32.271431+00:00",
-      "body": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
-      "summary": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "61fb733fb1536b2e"
-    },
-    {
-      "title": "Introducing artifacts for legal work",
-      "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
-      "source": "claude-blog",
-      "published": "2026-10-28T18:53:32.271415+00:00",
-      "body": "Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.",
-      "summary": "Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "f3e4ed1902d88096"
-    },
-    {
-      "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
-      "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
-      "source": "claude-blog",
-      "published": "2026-10-28T18:53:32.271374+00:00",
-      "body": "In many organizations, members have identified the unique work that Claude can unlock. The next step is expanding that work to every team.",
-      "summary": "In many organizations, members have identified the unique work that Claude can unlock. The next step is expanding that work to every team.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "enterprise"
-      ],
-      "uid": "1a5c3c753b560087"
-    },
-    {
-      "title": "Claude for Financial Advisors",
-      "url": "https://claude.com/resources/articles/claude-for-financial-advisors",
-      "source": "claude-blog",
-      "published": "2026-10-27T23:48:41.137856+00:00",
-      "body": "Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.",
-      "summary": "Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "skills"
-      ],
-      "uid": "380f1838ca48347e"
-    },
-    {
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "source": "anthropic-news",
-      "published": "2026-10-27T23:48:39.030711+00:00",
-      "body": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
-      "summary": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
-      "version": "",
-      "category": "api",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news",
-        "enterprise"
-      ],
-      "uid": "9fa32717fb2b1b74"
-    },
-    {
-      "title": "Early progress on accelerating drug development with Claude",
-      "url": "https://www.anthropic.com/research/early-progress-drug-development",
-      "source": "anthropic-news",
-      "published": "2026-10-27T23:48:39.030659+00:00",
-      "body": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
-      "summary": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "dce6c34913ef5473"
     }
   ]
 }

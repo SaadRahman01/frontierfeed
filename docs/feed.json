@@ -9,6 +9,232 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:3dd3388135d77ca0",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "title": "Understanding the business value of Claude Code",
+      "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "content_text": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "date_published": "2026-12-03T19:34:34.336999+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:361da431c7af83fe",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "title": "Introducing Claude Sonnet 5.5",
+      "summary": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+      "content_text": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+      "date_published": "2026-12-03T19:34:32.261884+00:00",
+      "tags": [
+        "model-release",
+        "feature",
+        "official",
+        "news",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:903a41d0fe841e64",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "title": "Introducing Claude Haiku 5.5",
+      "summary": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+      "content_text": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+      "date_published": "2026-12-03T19:34:32.261835+00:00",
+      "tags": [
+        "model-release",
+        "feature",
+        "official",
+        "news",
+        "haiku"
+      ]
+    },
+    {
+      "id": "frontierfeed:aa9fefa2be90e4ed",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
+      "content_text": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
+      "date_published": "2026-12-03T19:34:32.261745+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:d9b5ef0e7d125d65",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "summary": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation.",
+      "content_text": "We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation.",
+      "date_published": "2026-12-03T19:34:32.261733+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:2a50ec3e7aca0d2d",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "title": "Open call for guest investigators in the life sciences",
+      "summary": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+      "content_text": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+      "date_published": "2026-12-03T19:34:32.261723+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:28711e2b7dea3d56",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "summary": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "content_text": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "date_published": "2026-12-03T19:34:32.261712+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:85004f94e1442dc9",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Joint statement on transition to post-quantum cryptography",
+      "content_text": "Joint statement on transition to post-quantum cryptography",
+      "date_published": "2026-12-03T19:34:32.261585+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:fa8d53833eb70e9b",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "title": "v2.17.0",
+      "summary": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code ### Bug Fixes * **client:** do not retry a dropped response body when x-should-retry is false If the connection drops or ti…",
+      "content_text": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code ### Bug Fixes * **client:** do not retry a dropped response body when x-should-retry is false If the connection drops or ti…",
+      "date_published": "2026-12-03T18:31:03+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-python"
+      ]
+    },
+    {
+      "id": "frontierfeed:2e746620beba7b3c",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
+      "title": "bedrock-sdk-v1.2.1",
+      "summary": "### Chores * **tests:** check that an API error names the URL that the Bedrock client requested",
+      "content_text": "### Chores * **tests:** check that an API error names the URL that the Bedrock client requested",
+      "date_published": "2026-12-03T18:31:02+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:fef35385ba10c039",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
+      "title": "vertex-sdk-v1.1.5",
+      "summary": "### Chores * **tests:** check that an API error names the URL that the Vertex client requested",
+      "content_text": "### Chores * **tests:** check that an API error names the URL that the Vertex client requested",
+      "date_published": "2026-12-03T18:30:59+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:febb3e6e405d3fa6",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+      "title": "sdk-v1.17.0",
+      "summary": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code * **client:** throw CredentialsError when no credentials are found ### Bug Fixes * **client:** name the host, cause and tim…",
+      "content_text": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code * **client:** throw CredentialsError when no credentials are found ### Bug Fixes * **client:** name the host, cause and tim…",
+      "date_published": "2026-12-03T18:30:56+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:4cd60a628ca0ed33",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.336",
+      "title": "@anthropic-ai/claude-code 2.1.336 published",
+      "summary": "Version 2.1.336 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.336 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-03T18:09:26.098000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:efed9e7c261d34ff",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293",
+      "title": "v1.0.293",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293",
+      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293",
+      "date_published": "2026-12-03T00:20:42+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
+      "id": "frontierfeed:7159ab6df2d1ab92",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.335",
+      "title": "@anthropic-ai/claude-code 2.1.335 published",
+      "summary": "Version 2.1.335 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.335 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-02T21:54:01.311000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:e498272b808cf621",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "summary": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
+      "content_text": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
+      "date_published": "2026-12-02T20:28:54+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:b2a22fa95bff869a",
       "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
       "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
@@ -1172,228 +1398,6 @@
         "fix",
         "release",
         "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:bf6a31f1905ec4d2",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.285",
-      "title": "v1.0.285",
-      "summary": "## What's Changed ### Other changes * Use the base branch's version of files that the workflow's inputs name by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2099 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.284...v1.0.285",
-      "content_text": "## What's Changed ### Other changes * Use the base branch's version of files that the workflow's inputs name by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2099 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.284...v1.0.285",
-      "date_published": "2026-11-20T22:39:22+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:d19443e81721c680",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-      "summary": "43 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50582280",
-      "content_text": "43 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50582280",
-      "date_published": "2026-11-20T21:18:46+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:0b8c1f899aea05bb",
-      "url": "https://www.anthropic.com/news/distillation-defenses",
-      "title": "Strengthening our defenses against distillation attacks",
-      "summary": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
-      "content_text": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
-      "date_published": "2026-11-20T21:12:12.666310+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:2bcd14773fb26a1c",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional…",
-      "content_text": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional…",
-      "date_published": "2026-11-20T21:12:12.666088+00:00",
-      "tags": [
-        "pricing",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:dd728fa4be194582",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.330",
-      "title": "@anthropic-ai/claude-code 2.1.330 published",
-      "summary": "Version 2.1.330 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.330 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-11-20T19:16:01.070000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:2014a7807a117204",
-      "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-      "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-      "summary": "162 points, 145 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "content_text": "162 points, 145 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "date_published": "2026-11-20T17:44:01+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:d908ad2e7ba342be",
-      "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-      "title": "Markets plunge: Nasdaq erases 2026 gains, S&P, Dow in corrections",
-      "summary": "191 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "content_text": "191 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "date_published": "2026-11-20T17:44:01+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:84f0086b562d39eb",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.3",
-      "title": "bedrock-sdk-v1.1.3",
-      "summary": "### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given to `AnthropicBedrock` was not applied.",
-      "content_text": "### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given to `AnthropicBedrock` was not applied.",
-      "date_published": "2026-11-20T16:03:53+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:7c7527338fd2039c",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.12.0",
-      "title": "sdk-v1.12.0",
-      "summary": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **client:** merge ANTHROPIC_CUSTOM_HEADERS with Headers or pairs in defaultHeaders ### Chores * **docs:** clarify billing_policy in batches and two billing errors",
-      "content_text": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **client:** merge ANTHROPIC_CUSTOM_HEADERS with Headers or pairs in defaultHeaders ### Chores * **docs:** clarify billing_policy in batches and two billing errors",
-      "date_published": "2026-11-20T16:03:51+00:00",
-      "tags": [
-        "pricing",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:12bfb6bebdba0d34",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-      "title": "v2.12.0",
-      "summary": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given t…",
-      "content_text": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given t…",
-      "date_published": "2026-11-20T15:56:21+00:00",
-      "tags": [
-        "pricing",
-        "feature",
-        "release",
-        "anthropic-sdk-python"
-      ]
-    },
-    {
-      "id": "frontierfeed:54da4c7fd0e5bdfc",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "title": "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-      "summary": "183 points, 218 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "content_text": "183 points, 218 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "date_published": "2026-11-20T13:29:59+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:7110a2bdb8001eaf",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "summary": "328 points, 606 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "content_text": "328 points, 606 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "date_published": "2026-11-20T13:29:59+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:5bbeaabd98813676",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284",
-      "title": "v1.0.284",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.283...v1.0.284",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.283...v1.0.284",
-      "date_published": "2026-11-19T22:17:34+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:fc0304fce21bacd9",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.11.0",
-      "title": "sdk-v1.11.0",
-      "summary": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Performance Improvements * **client:** speed up streaming of large events ### Chores * **docs:** explain how the input-toke…",
-      "content_text": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Performance Improvements * **client:** speed up streaming of large events ### Chores * **docs:** explain how the input-toke…",
-      "date_published": "2026-11-19T19:23:16+00:00",
-      "tags": [
-        "pricing",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:b34e4eef21003ef3",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-      "title": "v2.11.0",
-      "summary": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Bug Fixes * **client:** encode spaces in query strings as %20 The AWS SigV4 signature of a request now matches its query st…",
-      "content_text": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Bug Fixes * **client:** encode spaces in query strings as %20 The AWS SigV4 signature of a request now matches its query st…",
-      "date_published": "2026-11-19T19:14:21+00:00",
-      "tags": [
-        "pricing",
-        "feature",
-        "release",
-        "anthropic-sdk-python",
-        "enterprise",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:86fa65b17ec1fd4d",
-      "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
-      "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
-      "summary": "42 points, 21 comments. Discussion: https://news.ycombinator.com/item?id=50564282",
-      "content_text": "42 points, 21 comments. Discussion: https://news.ycombinator.com/item?id=50564282",
-      "date_published": "2026-11-19T18:42:13+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
       ]
     }
   ]

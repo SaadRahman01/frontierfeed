@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, model releases only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 17:29:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 19:34:44 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-releases.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed — model releases</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Introducing Claude Sonnet 5.5</title>
+<link>https://www.anthropic.com/claude-sonnet-5-5</link>
+<guid isPermaLink="false">frontierfeed:361da431c7af83fe</guid>
+<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
+<category>model-release</category>
+<description>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.</description>
+</item>
+<item>
+<title>Introducing Claude Haiku 5.5</title>
+<link>https://www.anthropic.com/claude-haiku-5-5</link>
+<guid isPermaLink="false">frontierfeed:903a41d0fe841e64</guid>
+<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
+<category>model-release</category>
+<description>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</description>
+</item>
 <item>
 <title>Introducing Claude Ship</title>
 <link>https://claude.com/resources/articles/introducing-claude-ship</link>
@@ -94,14 +110,6 @@
 <pubDate>Mon, 02 Nov 2026 16:25:33 +0000</pubDate>
 <category>model-release</category>
 <description>82 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50339224</description>
-</item>
-<item>
-<title>Introducing artifacts for legal work</title>
-<link>https://claude.com/resources/articles/introducing-artifacts-for-legal-work</link>
-<guid isPermaLink="false">frontierfeed:f3e4ed1902d88096</guid>
-<pubDate>Wed, 28 Oct 2026 18:53:32 +0000</pubDate>
-<category>launch</category>
-<description>Claude for Legal now includes ready-to-use artifacts for legal work that teams can adapt with their own data and connectors, and share across the business.</description>
 </item>
 </channel>
 </rss>
