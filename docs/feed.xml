@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 19:34:44 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 10:17:18 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>v1.0.294</title>
+<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294</link>
+<guid isPermaLink="false">frontierfeed:aa80548cd40cf749</guid>
+<pubDate>Thu, 03 Dec 2026 20:18:28 +0000</pubDate>
+<category>claude-code</category>
+<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.293...v1.0.294</description>
+</item>
 <item>
 <title>Understanding the business value of Claude Code</title>
 <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
@@ -118,6 +126,14 @@
 <pubDate>Thu, 03 Dec 2026 18:09:26 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.336 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</title>
+<link>https://arxiv.org/abs/2612.05675v1</link>
+<guid isPermaLink="false">frontierfeed:23c150b86c1f20d2</guid>
+<pubDate>Thu, 03 Dec 2026 13:26:12 +0000</pubDate>
+<category>research</category>
+<description>Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.</description>
 </item>
 <item>
 <title>v1.0.293</title>
@@ -798,22 +814,6 @@
 <pubDate>Mon, 23 Nov 2026 18:34:26 +0000</pubDate>
 <category>deprecation</category>
 <description>### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **client:** build the right class for tool results with unknown valu…</description>
-</item>
-<item>
-<title>87% of the Anthropic power will come from gas and 11% from coal in 2028</title>
-<link>https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/</link>
-<guid isPermaLink="false">frontierfeed:b2049b805fd2e7dd</guid>
-<pubDate>Sun, 22 Nov 2026 08:57:34 +0000</pubDate>
-<category>note</category>
-<description>367 points, 458 comments. Discussion: https://news.ycombinator.com/item?id=50597612</description>
-</item>
-<item>
-<title>v1.0.286</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286</link>
-<guid isPermaLink="false">frontierfeed:0813249cdbef9c04</guid>
-<pubDate>Fri, 20 Nov 2026 22:41:08 +0000</pubDate>
-<category>claude-code</category>
-<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.285...v1.0.286</description>
 </item>
 </channel>
 </rss>

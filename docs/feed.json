@@ -9,6 +9,20 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:aa80548cd40cf749",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294",
+      "title": "v1.0.294",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.293...v1.0.294",
+      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.293...v1.0.294",
+      "date_published": "2026-12-03T20:18:28+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
       "id": "frontierfeed:3dd3388135d77ca0",
       "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
       "title": "Understanding the business value of Claude Code",
@@ -191,6 +205,20 @@
         "fix",
         "release",
         "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:23c150b86c1f20d2",
+      "url": "https://arxiv.org/abs/2612.05675v1",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
+      "content_text": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.",
+      "date_published": "2026-12-03T13:26:12+00:00",
+      "tags": [
+        "research",
+        "feature",
+        "research",
+        "paper"
       ]
     },
     {
@@ -1371,33 +1399,6 @@
         "opus",
         "enterprise",
         "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:b2049b805fd2e7dd",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "summary": "367 points, 458 comments. Discussion: https://news.ycombinator.com/item?id=50597612",
-      "content_text": "367 points, 458 comments. Discussion: https://news.ycombinator.com/item?id=50597612",
-      "date_published": "2026-11-22T08:57:34+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:0813249cdbef9c04",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286",
-      "title": "v1.0.286",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.285...v1.0.286",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.285...v1.0.286",
-      "date_published": "2026-11-20T22:41:08+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
       ]
     }
   ]
