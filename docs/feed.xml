@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:17:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 19:15:17 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,30 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Containing AI agents with honeytokens</title>
+<link>https://www.anthropic.com/research/honeytokens</link>
+<guid isPermaLink="false">frontierfeed:0193e35332ba5f83</guid>
+<pubDate>Fri, 04 Dec 2026 19:15:03 +0000</pubDate>
+<category>note</category>
+<description>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</description>
+</item>
+<item>
+<title>Claude still falls for old jailbreak exploits</title>
+<link>https://spectrum.ieee.org/anthropic-ipo-security</link>
+<guid isPermaLink="false">frontierfeed:8634dac868fce64c</guid>
+<pubDate>Fri, 04 Dec 2026 18:03:19 +0000</pubDate>
+<category>note</category>
+<description>85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.337 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.337</link>
+<guid isPermaLink="false">frontierfeed:633642917339f265</guid>
+<pubDate>Fri, 04 Dec 2026 17:10:04 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
 <item>
 <title>v1.0.294</title>
 <link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294</link>
@@ -790,30 +814,6 @@
 <pubDate>Mon, 23 Nov 2026 21:37:51 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed ### Other changes * Stop the session and revoke the app token when a run is cancelled by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2112 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.286...v1.0.287</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.331 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.331</link>
-<guid isPermaLink="false">frontierfeed:667b670a64da3ac8</guid>
-<pubDate>Mon, 23 Nov 2026 18:36:26 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.331 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>[breaking] sdk-v1.13.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0</link>
-<guid isPermaLink="false">frontierfeed:2401efdaa348adb3</guid>
-<pubDate>Mon, 23 Nov 2026 18:35:09 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **api:** type beta batch request params as message create params ###…</description>
-</item>
-<item>
-<title>[breaking] v2.13.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0</link>
-<guid isPermaLink="false">frontierfeed:e7ae0cfc81589651</guid>
-<pubDate>Mon, 23 Nov 2026 18:34:26 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **client:** build the right class for tool results with unknown valu…</description>
 </item>
 </channel>
 </rss>

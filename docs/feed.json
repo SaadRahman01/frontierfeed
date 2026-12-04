@@ -9,6 +9,47 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:0193e35332ba5f83",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "title": "Containing AI agents with honeytokens",
+      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "content_text": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "date_published": "2026-12-04T19:15:03.610292+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:8634dac868fce64c",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475",
+      "content_text": "85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475",
+      "date_published": "2026-12-04T18:03:19+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:633642917339f265",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.337",
+      "title": "@anthropic-ai/claude-code 2.1.337 published",
+      "summary": "Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-04T17:10:04.750000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
       "id": "frontierfeed:aa80548cd40cf749",
       "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294",
       "title": "v1.0.294",
@@ -1351,54 +1392,6 @@
         "fix",
         "release",
         "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:667b670a64da3ac8",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.331",
-      "title": "@anthropic-ai/claude-code 2.1.331 published",
-      "summary": "Version 2.1.331 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.331 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-11-23T18:36:26.468000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:2401efdaa348adb3",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0",
-      "title": "sdk-v1.13.0",
-      "summary": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **api:** type beta batch request params as message create params ###…",
-      "content_text": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **api:** type beta batch request params as message create params ###…",
-      "date_published": "2026-11-23T18:35:09+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "opus",
-        "enterprise",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:e7ae0cfc81589651",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "title": "v2.13.0",
-      "summary": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **client:** build the right class for tool results with unknown valu…",
-      "content_text": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **client:** build the right class for tool results with unknown valu…",
-      "date_published": "2026-11-23T18:34:26+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
-        "opus",
-        "enterprise",
-        "skills"
       ]
     }
   ]

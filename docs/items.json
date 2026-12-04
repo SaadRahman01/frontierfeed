@@ -1,9 +1,56 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-04T10:17:18.600879+00:00",
+  "generated": "2026-12-04T19:15:17.889041+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Containing AI agents with honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "source": "claude-blog",
+      "published": "2026-12-04T19:15:03.610292+00:00",
+      "body": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "0193e35332ba5f83"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "hackernews",
+      "published": "2026-12-04T18:03:19+00:00",
+      "body": "85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475",
+      "summary": "85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "8634dac868fce64c"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.337 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.337",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-04T17:10:04.750000+00:00",
+      "body": "Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.337",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "633642917339f265"
+    },
     {
       "title": "v1.0.294",
       "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294",
@@ -4710,51 +4757,6 @@
         "npm"
       ],
       "uid": "1e4a17441c5841f0"
-    },
-    {
-      "title": "Anthropic may not secure investment-grade rating after IPO, Blackstone says",
-      "url": "https://www.ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f",
-      "source": "hackernews",
-      "published": "2026-10-30T17:27:25+00:00",
-      "body": "183 points, 128 comments. Discussion: https://news.ycombinator.com/item?id=50307219",
-      "summary": "183 points, 128 comments. Discussion: https://news.ycombinator.com/item?id=50307219",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "cae8382b1b1a762c"
-    },
-    {
-      "title": "Anthropic Cracking Down on Video Game Rewrites",
-      "url": "https://twitter.com/chasmmmmmmmmmmm/status/2116062991686721968",
-      "source": "hackernews",
-      "published": "2026-10-30T14:22:52+00:00",
-      "body": "62 points, 60 comments. Discussion: https://news.ycombinator.com/item?id=50304358",
-      "summary": "62 points, 60 comments. Discussion: https://news.ycombinator.com/item?id=50304358",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "0c0b093c1eb6e49b"
-    },
-    {
-      "title": "Backdoors in official Claude Code extensions",
-      "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
-      "source": "hackernews",
-      "published": "2026-10-30T11:05:53+00:00",
-      "body": "641 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50302334",
-      "summary": "641 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50302334",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "2739f7818e473c47"
     }
   ]
 }
