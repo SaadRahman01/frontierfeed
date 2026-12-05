@@ -1,6 +1,101 @@
 {
   "items": [
     {
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "source": "anthropic-news",
+      "published": "2026-12-05T19:20:26.358029+00:00",
+      "body": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+      "summary": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+      "version": "",
+      "category": "api",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news",
+        "enterprise"
+      ],
+      "uid": "9fa32717fb2b1b74"
+    },
+    {
+      "title": "Early progress on accelerating drug development with Claude",
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "source": "anthropic-news",
+      "published": "2026-12-05T19:20:26.358017+00:00",
+      "body": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+      "summary": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "dce6c34913ef5473"
+    },
+    {
+      "title": "AI for Science expands to foundations and research institutions",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "source": "anthropic-news",
+      "published": "2026-12-05T19:20:26.358005+00:00",
+      "body": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups around the world that we\u2019ve partnered with in an expansion of our AI for Science program.",
+      "summary": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups around the world that we\u2019ve partnered with in an expansion of our AI for Science program.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "07933cd124cd3bd2"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "anthropic-news",
+      "published": "2026-12-05T19:20:26.357900+00:00",
+      "body": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "83713c686cfbd0a7"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source": "hackernews",
+      "published": "2026-12-05T17:24:50+00:00",
+      "body": "87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658",
+      "summary": "87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "cdce9bc75ad3c88a"
+    },
+    {
+      "title": "Nepotism at Anthropic",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "source": "hackernews",
+      "published": "2026-12-05T15:16:06+00:00",
+      "body": "43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350",
+      "summary": "43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "7aaa0bdce2816026"
+    },
+    {
       "title": "v2.7.0",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
       "source": "github:modelcontextprotocol/servers",
@@ -4663,96 +4758,6 @@
         "skills"
       ],
       "uid": "14a57581a45bbe2f"
-    },
-    {
-      "title": "Show HN: BBRouter \u2013 Ben Eater's 8-bit computer, simulated on 3D breadboards",
-      "url": "https://bbrouter.com/bbrouter/ben-eater-sap-1",
-      "source": "hackernews",
-      "published": "2026-11-01T00:10:30+00:00",
-      "body": "43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50321522",
-      "summary": "43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50321522",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ef077cc39c0849f0"
-    },
-    {
-      "title": "Anthropic takes steps to block Claude from reverse-engineering video games",
-      "url": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
-      "source": "hackernews",
-      "published": "2026-10-31T21:07:58+00:00",
-      "body": "67 points, 47 comments. Discussion: https://news.ycombinator.com/item?id=50320255",
-      "summary": "67 points, 47 comments. Discussion: https://news.ycombinator.com/item?id=50320255",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "60cb2377bb5cda92"
-    },
-    {
-      "title": "Anthropic blocks users for anything touching training larger models",
-      "url": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
-      "source": "hackernews",
-      "published": "2026-10-31T19:39:19+00:00",
-      "body": "87 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50319358",
-      "summary": "87 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50319358",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "3adde024795e45ed"
-    },
-    {
-      "title": "AI startup hacks Anthropic, gains access to employee details, internal messages",
-      "url": "https://www.indiatoday.in/technology/news/story/ai-startup-hacks-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages-3025452-2026-10-26",
-      "source": "hackernews",
-      "published": "2026-10-31T13:25:10+00:00",
-      "body": "74 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50315990",
-      "summary": "74 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50315990",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "8619266fe964118b"
-    },
-    {
-      "title": "Anthropic's Claude AI blocks video game cloning and reverse-engineering",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-model-is-now-blocking-attempts-at-video-game-recreation-and-cloning-users-also-claim-non-malicious-generic-reverse-engineering-tasks-are-blocked",
-      "source": "hackernews",
-      "published": "2026-10-31T13:25:00+00:00",
-      "body": "43 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50315987",
-      "summary": "43 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50315987",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "0a4cdc3d03bc5d27"
-    },
-    {
-      "title": "Why Anthropic's filing crushed tech stocks",
-      "url": "https://www.thebignewsletter.com/p/why-anthropics-filing-crushed-tech",
-      "source": "hackernews",
-      "published": "2026-10-31T12:32:10+00:00",
-      "body": "49 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50315574",
-      "summary": "49 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50315574",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "00a7c670b7e88ecf"
     }
   ]
 }

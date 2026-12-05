@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 10:50:24 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 19:20:42 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,54 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Expanding our partnership with GSA to bring Claude to all levels of government</title>
+<link>https://www.anthropic.com/news/expanding-partnership-gsa</link>
+<guid isPermaLink="false">frontierfeed:9fa32717fb2b1b74</guid>
+<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
+<category>api</category>
+<description>We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.</description>
+</item>
+<item>
+<title>Early progress on accelerating drug development with Claude</title>
+<link>https://www.anthropic.com/research/early-progress-drug-development</link>
+<guid isPermaLink="false">frontierfeed:dce6c34913ef5473</guid>
+<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
+<category>note</category>
+<description>We&#x27;re at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</description>
+</item>
+<item>
+<title>AI for Science expands to foundations and research institutions</title>
+<link>https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</link>
+<guid isPermaLink="false">frontierfeed:07933cd124cd3bd2</guid>
+<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
+<category>note</category>
+<description>We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.</description>
+</item>
+<item>
+<title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+<guid isPermaLink="false">frontierfeed:83713c686cfbd0a7</guid>
+<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
+<category>note</category>
+<description>We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards.</description>
+</item>
+<item>
+<title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+<link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+<guid isPermaLink="false">frontierfeed:cdce9bc75ad3c88a</guid>
+<pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
+<category>note</category>
+<description>87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658</description>
+</item>
+<item>
+<title>Nepotism at Anthropic</title>
+<link>https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/</link>
+<guid isPermaLink="false">frontierfeed:7aaa0bdce2816026</guid>
+<pubDate>Sat, 05 Dec 2026 15:16:06 +0000</pubDate>
+<category>note</category>
+<description>43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350</description>
+</item>
 <item>
 <title>v2.7.0</title>
 <link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0</link>
@@ -766,54 +814,6 @@
 <pubDate>Tue, 24 Nov 2026 16:45:44 +0000</pubDate>
 <category>note</category>
 <description>175 points, 133 comments. Discussion: https://news.ycombinator.com/item?id=50630809</description>
-</item>
-<item>
-<title>Anthropic is below its IPO price</title>
-<link>https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa</link>
-<guid isPermaLink="false">frontierfeed:a9b7a78b7470dd31</guid>
-<pubDate>Tue, 24 Nov 2026 14:41:15 +0000</pubDate>
-<category>pricing</category>
-<description>128 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50628932</description>
-</item>
-<item>
-<title>Anthropic breaks below $83 IPO price</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading</link>
-<guid isPermaLink="false">frontierfeed:0e0d05eb4d4e2fe4</guid>
-<pubDate>Tue, 24 Nov 2026 13:23:47 +0000</pubDate>
-<category>pricing</category>
-<description>243 points, 502 comments. Discussion: https://news.ycombinator.com/item?id=50627836</description>
-</item>
-<item>
-<title>The enterprise guide to securing coding agents</title>
-<link>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</link>
-<guid isPermaLink="false">frontierfeed:202967d65324dd59</guid>
-<pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
-<category>claude-code</category>
-<description>How security and technical leaders can understand and bound risk as they scale Claude Code</description>
-</item>
-<item>
-<title>Introducing Claude Ship</title>
-<link>https://claude.com/resources/articles/introducing-claude-ship</link>
-<guid isPermaLink="false">frontierfeed:2717f1f7d57918c2</guid>
-<pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
-<category>launch</category>
-<description>Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team&#x27;s policy allows.</description>
-</item>
-<item>
-<title>KPMG&#x27;s Todd Lohr on AI when your data is also your clients&#x27; data</title>
-<link>https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data</link>
-<guid isPermaLink="false">frontierfeed:534b289b50acf676</guid>
-<pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
-<category>note</category>
-<description>Todd Lohr, KPMG US Vice Chair and Head of Client Technology &amp; Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients&#x27; most sensitive data.</description>
-</item>
-<item>
-<title>Zero data retention with Enterprise Frontier Safeguards is now in beta</title>
-<link>https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards</link>
-<guid isPermaLink="false">frontierfeed:e77a2924dba1fef7</guid>
-<pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
-<category>note</category>
-<description>Zero data retention with Enterprise Frontier Safeguards is now in beta</description>
 </item>
 </channel>
 </rss>

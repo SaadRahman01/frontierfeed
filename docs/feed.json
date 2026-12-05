@@ -9,6 +9,89 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:9fa32717fb2b1b74",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "summary": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+      "content_text": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+      "date_published": "2026-12-05T19:20:26.358029+00:00",
+      "tags": [
+        "api",
+        "info",
+        "official",
+        "news",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:dce6c34913ef5473",
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "title": "Early progress on accelerating drug development with Claude",
+      "summary": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+      "content_text": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+      "date_published": "2026-12-05T19:20:26.358017+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:07933cd124cd3bd2",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "title": "AI for Science expands to foundations and research institutions",
+      "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
+      "content_text": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
+      "date_published": "2026-12-05T19:20:26.358005+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:83713c686cfbd0a7",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "content_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "date_published": "2026-12-05T19:20:26.357900+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:cdce9bc75ad3c88a",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658",
+      "content_text": "87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658",
+      "date_published": "2026-12-05T17:24:50+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:7aaa0bdce2816026",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "title": "Nepotism at Anthropic",
+      "summary": "43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350",
+      "content_text": "43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350",
+      "date_published": "2026-12-05T15:16:06+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:01249ae8b3152de4",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
       "title": "v2.7.0",
@@ -1308,90 +1391,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:a9b7a78b7470dd31",
-      "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-      "title": "Anthropic is below its IPO price",
-      "summary": "128 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50628932",
-      "content_text": "128 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50628932",
-      "date_published": "2026-11-24T14:41:15+00:00",
-      "tags": [
-        "pricing",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:0e0d05eb4d4e2fe4",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-      "title": "Anthropic breaks below $83 IPO price",
-      "summary": "243 points, 502 comments. Discussion: https://news.ycombinator.com/item?id=50627836",
-      "content_text": "243 points, 502 comments. Discussion: https://news.ycombinator.com/item?id=50627836",
-      "date_published": "2026-11-24T13:23:47+00:00",
-      "tags": [
-        "pricing",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:202967d65324dd59",
-      "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-      "title": "The enterprise guide to securing coding agents",
-      "summary": "How security and technical leaders can understand and bound risk as they scale Claude Code",
-      "content_text": "How security and technical leaders can understand and bound risk as they scale Claude Code",
-      "date_published": "2026-11-24T00:58:00.486446+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "official",
-        "product",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:2717f1f7d57918c2",
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "title": "Introducing Claude Ship",
-      "summary": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-      "content_text": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-      "date_published": "2026-11-24T00:58:00.486421+00:00",
-      "tags": [
-        "launch",
-        "feature",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:534b289b50acf676",
-      "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "summary": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "content_text": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "date_published": "2026-11-24T00:58:00.486393+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:e77a2924dba1fef7",
-      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "summary": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "content_text": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "date_published": "2026-11-24T00:58:00.486345+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product",
-        "enterprise"
       ]
     }
   ]
