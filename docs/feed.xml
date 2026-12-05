@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 19:15:17 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:54:57 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Measuring model capabilities for pacing the frontier</title>
+<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+<guid isPermaLink="false">frontierfeed:1476af2aa72c8f8c</guid>
+<pubDate>Fri, 04 Dec 2026 19:32:35 +0000</pubDate>
+<category>note</category>
+<description>140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700</description>
+</item>
+<item>
+<title>v1.0.295</title>
+<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295</link>
+<guid isPermaLink="false">frontierfeed:15cdcff12567b852</guid>
+<pubDate>Fri, 04 Dec 2026 19:28:05 +0000</pubDate>
+<category>claude-code</category>
+<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295</description>
+</item>
 <item>
 <title>Containing AI agents with honeytokens</title>
 <link>https://www.anthropic.com/research/honeytokens</link>
@@ -798,22 +814,6 @@
 <pubDate>Mon, 23 Nov 2026 23:05:51 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed ### ⚠️ Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288</description>
-</item>
-<item>
-<title>VP ≠ VNP over Every Field</title>
-<link>https://github.com/anthropics/formal-math/tree/main/vp-vnp</link>
-<guid isPermaLink="false">frontierfeed:9039b5b22ab92ea1</guid>
-<pubDate>Mon, 23 Nov 2026 22:09:10 +0000</pubDate>
-<category>note</category>
-<description>206 points, 175 comments. Discussion: https://news.ycombinator.com/item?id=50620102</description>
-</item>
-<item>
-<title>v1.0.287</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287</link>
-<guid isPermaLink="false">frontierfeed:5e8ae529f0f056f3</guid>
-<pubDate>Mon, 23 Nov 2026 21:37:51 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Stop the session and revoke the app token when a run is cancelled by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2112 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.286...v1.0.287</description>
 </item>
 </channel>
 </rss>

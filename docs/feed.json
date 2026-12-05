@@ -9,6 +9,33 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:1476af2aa72c8f8c",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700",
+      "content_text": "140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700",
+      "date_published": "2026-12-04T19:32:35+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:15cdcff12567b852",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295",
+      "title": "v1.0.295",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295",
+      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295",
+      "date_published": "2026-12-04T19:28:05+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
       "id": "frontierfeed:0193e35332ba5f83",
       "url": "https://www.anthropic.com/research/honeytokens",
       "title": "Containing AI agents with honeytokens",
@@ -1360,33 +1387,6 @@
       "summary": "## What's Changed ### ⚠️ Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288",
       "content_text": "## What's Changed ### ⚠️ Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288",
       "date_published": "2026-11-23T23:05:51+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:9039b5b22ab92ea1",
-      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-      "title": "VP ≠ VNP over Every Field",
-      "summary": "206 points, 175 comments. Discussion: https://news.ycombinator.com/item?id=50620102",
-      "content_text": "206 points, 175 comments. Discussion: https://news.ycombinator.com/item?id=50620102",
-      "date_published": "2026-11-23T22:09:10+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:5e8ae529f0f056f3",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287",
-      "title": "v1.0.287",
-      "summary": "## What's Changed ### Other changes * Stop the session and revoke the app token when a run is cancelled by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2112 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.286...v1.0.287",
-      "content_text": "## What's Changed ### Other changes * Stop the session and revoke the app token when a run is cancelled by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2112 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.286...v1.0.287",
-      "date_published": "2026-11-23T21:37:51+00:00",
       "tags": [
         "claude-code",
         "fix",

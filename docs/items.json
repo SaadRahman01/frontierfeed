@@ -1,9 +1,40 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-04T19:15:17.889041+00:00",
+  "generated": "2026-12-05T01:54:57.794138+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "hackernews",
+      "published": "2026-12-04T19:32:35+00:00",
+      "body": "140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700",
+      "summary": "140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "1476af2aa72c8f8c"
+    },
+    {
+      "title": "v1.0.295",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295",
+      "source": "github:anthropics/claude-code-action",
+      "published": "2026-12-04T19:28:05+00:00",
+      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.295 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295\n",
+      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295",
+      "version": "1.0.295",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "claude-code-action"
+      ],
+      "uid": "15cdcff12567b852"
+    },
     {
       "title": "Containing AI agents with honeytokens",
       "url": "https://www.anthropic.com/research/honeytokens",
@@ -4726,37 +4757,6 @@
         "npm"
       ],
       "uid": "6fa563b2c4fa3593"
-    },
-    {
-      "title": "Anthropic to receive high 'junk' rating from credit agencies following IPO",
-      "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
-      "source": "hackernews",
-      "published": "2026-10-30T23:08:12+00:00",
-      "body": "45 points, 24 comments. Discussion: https://news.ycombinator.com/item?id=50311311",
-      "summary": "45 points, 24 comments. Discussion: https://news.ycombinator.com/item?id=50311311",
-      "version": "",
-      "category": "pricing",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "78445fc6ba447779"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.315 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.315",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-10-30T21:05:24.080000+00:00",
-      "body": "Version 2.1.315 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.315 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.315",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "1e4a17441c5841f0"
     }
   ]
 }
