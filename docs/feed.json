@@ -9,6 +9,21 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:01249ae8b3152de4",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+      "title": "v2.7.0",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** | | `@modelcontextprotocol/server-mem…",
+      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** | | `@modelcontextprotocol/server-mem…",
+      "date_published": "2026-12-05T09:05:24+00:00",
+      "tags": [
+        "pricing",
+        "feature",
+        "release",
+        "servers",
+        "mcp"
+      ]
+    },
+    {
       "id": "frontierfeed:1476af2aa72c8f8c",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "title": "Measuring model capabilities for pacing the frontier",
@@ -324,6 +339,19 @@
       "summary": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
       "content_text": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
       "date_published": "2026-12-02T20:28:54+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:43e735c932e2b0b7",
+      "url": "https://news.ycombinator.com/item?id=50734479",
+      "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+      "summary": "40 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50734479",
+      "content_text": "40 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50734479",
+      "date_published": "2026-12-02T19:26:07+00:00",
       "tags": [
         "note",
         "info",
@@ -1364,34 +1392,6 @@
         "official",
         "product",
         "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:757e5d0f05e45c19",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289",
-      "title": "v1.0.289",
-      "summary": "## What's Changed ### Other changes * Log text as plain text, and post buffered comments in the run step by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2122 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.288...v1.0.289",
-      "content_text": "## What's Changed ### Other changes * Log text as plain text, and post buffered comments in the run step by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2122 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.288...v1.0.289",
-      "date_published": "2026-11-23T23:54:14+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:134f7872d61f0588",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288",
-      "title": "v1.0.288 (breaking changes)",
-      "summary": "## What's Changed ### ⚠️ Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288",
-      "content_text": "## What's Changed ### ⚠️ Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288",
-      "date_published": "2026-11-23T23:05:51+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
       ]
     }
   ]

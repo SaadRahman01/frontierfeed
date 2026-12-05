@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 01:54:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 10:50:24 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>v2.7.0</title>
+<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0</link>
+<guid isPermaLink="false">frontierfeed:01249ae8b3152de4</guid>
+<pubDate>Sat, 05 Dec 2026 09:05:24 +0000</pubDate>
+<category>pricing</category>
+<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** | | `@modelcontextprotocol/server-mem…</description>
+</item>
 <item>
 <title>Measuring model capabilities for pacing the frontier</title>
 <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
@@ -198,6 +206,14 @@
 <pubDate>Wed, 02 Dec 2026 20:28:54 +0000</pubDate>
 <category>note</category>
 <description>837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572</description>
+</item>
+<item>
+<title>Ask HN: Should kids today learn programming or jump to directing agents</title>
+<link>https://news.ycombinator.com/item?id=50734479</link>
+<guid isPermaLink="false">frontierfeed:43e735c932e2b0b7</guid>
+<pubDate>Wed, 02 Dec 2026 19:26:07 +0000</pubDate>
+<category>note</category>
+<description>40 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50734479</description>
 </item>
 <item>
 <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
@@ -798,22 +814,6 @@
 <pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
 <category>note</category>
 <description>Zero data retention with Enterprise Frontier Safeguards is now in beta</description>
-</item>
-<item>
-<title>v1.0.289</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289</link>
-<guid isPermaLink="false">frontierfeed:757e5d0f05e45c19</guid>
-<pubDate>Mon, 23 Nov 2026 23:54:14 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Log text as plain text, and post buffered comments in the run step by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2122 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.288...v1.0.289</description>
-</item>
-<item>
-<title>v1.0.288 (breaking changes)</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288</link>
-<guid isPermaLink="false">frontierfeed:134f7872d61f0588</guid>
-<pubDate>Mon, 23 Nov 2026 23:05:51 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### ⚠️ Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288</description>
 </item>
 </channel>
 </rss>
