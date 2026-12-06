@@ -9,6 +9,33 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:5884c0afe2e19087",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296",
+      "title": "v1.0.296",
+      "summary": "## What's Changed ### Other changes * Update dependencies with published advisories by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2131 * Restore config with the base branch's .gitattributes by @mhegazy in https://github.com/anthropics/claude-code-action/pul…",
+      "content_text": "## What's Changed ### Other changes * Update dependencies with published advisories by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2131 * Restore config with the base branch's .gitattributes by @mhegazy in https://github.com/anthropics/claude-code-action/pul…",
+      "date_published": "2026-12-05T23:25:30+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
+      "id": "frontierfeed:7f0f4d3fd0ae8577",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": "274 points, 183 comments. Discussion: https://news.ycombinator.com/item?id=50777628",
+      "content_text": "274 points, 183 comments. Discussion: https://news.ycombinator.com/item?id=50777628",
+      "date_published": "2026-12-05T20:43:01+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:9fa32717fb2b1b74",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
@@ -1361,32 +1388,6 @@
       "summary": "81 points, 85 comments. Discussion: https://news.ycombinator.com/item?id=50632756",
       "content_text": "81 points, 85 comments. Discussion: https://news.ycombinator.com/item?id=50632756",
       "date_published": "2026-11-24T18:55:12+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:97a926fabaa135b2",
-      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-      "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
-      "summary": "182 points, 97 comments. Discussion: https://news.ycombinator.com/item?id=50631210",
-      "content_text": "182 points, 97 comments. Discussion: https://news.ycombinator.com/item?id=50631210",
-      "date_published": "2026-11-24T17:10:45+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:6bdae556686c5fa8",
-      "url": "https://news.ycombinator.com/item?id=50630809",
-      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-      "summary": "175 points, 133 comments. Discussion: https://news.ycombinator.com/item?id=50630809",
-      "content_text": "175 points, 133 comments. Discussion: https://news.ycombinator.com/item?id=50630809",
-      "date_published": "2026-11-24T16:45:44+00:00",
       "tags": [
         "note",
         "info",
