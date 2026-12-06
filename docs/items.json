@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-06T01:45:15.819615+00:00",
+  "generated": "2026-12-06T10:30:00.054865+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "hackernews",
+      "published": "2026-12-06T00:06:27+00:00",
+      "body": "81 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50779417",
+      "summary": "81 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50779417",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "39934d3c255e424a"
+    },
     {
       "title": "v1.0.296",
       "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296",
@@ -4745,21 +4760,6 @@
         "community"
       ],
       "uid": "b59b65e9d0eb2109"
-    },
-    {
-      "title": "Show HN: HackerBooks \u2013 HackerTube, but for books mentioned on HN",
-      "url": "https://hackerbooks.org",
-      "source": "hackernews",
-      "published": "2026-11-01T15:58:28+00:00",
-      "body": "590 points, 140 comments. Discussion: https://news.ycombinator.com/item?id=50326821",
-      "summary": "590 points, 140 comments. Discussion: https://news.ycombinator.com/item?id=50326821",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ec6ebb23581c4b23"
     }
   ]
 }
