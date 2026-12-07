@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-06T19:20:47.942303+00:00",
+  "generated": "2026-12-07T01:55:31.358888+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hackernews",
+      "published": "2026-12-06T22:53:09+00:00",
+      "body": "130 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50788769",
+      "summary": "130 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50788769",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "eda87a47c4b8474a"
+    },
     {
       "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
       "url": "https://ghollbeck.github.io/claude-coke-blog/",
@@ -239,6 +254,21 @@
         "npm"
       ],
       "uid": "633642917339f265"
+    },
+    {
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "source": "hackernews",
+      "published": "2026-12-04T11:26:34+00:00",
+      "body": "54 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50759372",
+      "summary": "54 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50759372",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "cfbc0e32ffd4a1cd"
     },
     {
       "title": "v1.0.294",
@@ -4730,36 +4760,6 @@
         "community"
       ],
       "uid": "52b8e838720bbe75"
-    },
-    {
-      "title": "Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1",
-      "url": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
-      "source": "hackernews",
-      "published": "2026-11-02T14:38:45+00:00",
-      "body": "197 points, 209 comments. Discussion: https://news.ycombinator.com/item?id=50337439",
-      "summary": "197 points, 209 comments. Discussion: https://news.ycombinator.com/item?id=50337439",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "9d29973ea47446f5"
-    },
-    {
-      "title": "Show HN: HackerBooks \u2013 HackerTube, but for books recommended on HN",
-      "url": "https://hackerbooks.org",
-      "source": "hackernews",
-      "published": "2026-11-01T15:58:28+00:00",
-      "body": "98 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50326821",
-      "summary": "98 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50326821",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "b59b65e9d0eb2109"
     }
   ]
 }
