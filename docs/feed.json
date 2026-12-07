@@ -468,6 +468,19 @@
       ]
     },
     {
+      "id": "frontierfeed:f4ef303f240ff9fd",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "title": "Killed Any Mutants Lately?",
+      "summary": "40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888",
+      "content_text": "40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888",
+      "date_published": "2026-12-02T21:54:41+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:7159ab6df2d1ab92",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.335",
       "title": "@anthropic-ai/claude-code 2.1.335 published",
@@ -1377,20 +1390,6 @@
         "feature",
         "release",
         "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:f61597ce8eca778e",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
-      "title": "v2.14.0",
-      "summary": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Bug Fixes * **client:** honor proxy and trust_env when proxy…",
-      "content_text": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Bug Fixes * **client:** honor proxy and trust_env when proxy…",
-      "date_published": "2026-11-24T21:00:57+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-python"
       ]
     }
   ]

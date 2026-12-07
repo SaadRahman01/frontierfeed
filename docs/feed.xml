@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 01:55:31 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 11:41:46 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -278,6 +278,14 @@
 <pubDate>Thu, 03 Dec 2026 00:20:42 +0000</pubDate>
 <category>claude-code</category>
 <description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293</description>
+</item>
+<item>
+<title>Killed Any Mutants Lately?</title>
+<link>https://entropicthoughts.com/killed-any-mutants-recently</link>
+<guid isPermaLink="false">frontierfeed:f4ef303f240ff9fd</guid>
+<pubDate>Wed, 02 Dec 2026 21:54:41 +0000</pubDate>
+<category>note</category>
+<description>40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888</description>
 </item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.335 published</title>
@@ -806,14 +814,6 @@
 <pubDate>Tue, 24 Nov 2026 21:01:02 +0000</pubDate>
 <category>api</category>
 <description>### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Chores * **docs:** name both causes of the tool use limit er…</description>
-</item>
-<item>
-<title>v2.14.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0</link>
-<guid isPermaLink="false">frontierfeed:f61597ce8eca778e</guid>
-<pubDate>Tue, 24 Nov 2026 21:00:57 +0000</pubDate>
-<category>api</category>
-<description>### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Bug Fixes * **client:** honor proxy and trust_env when proxy…</description>
 </item>
 </channel>
 </rss>

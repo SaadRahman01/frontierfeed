@@ -1,7 +1,7 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-07T01:55:31.358888+00:00",
+  "generated": "2026-12-07T11:41:46.483926+00:00",
   "count": 300,
   "items": [
     {
@@ -528,6 +528,21 @@
         "claude-code-action"
       ],
       "uid": "efed9e7c261d34ff"
+    },
+    {
+      "title": "Killed Any Mutants Lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "source": "hackernews",
+      "published": "2026-12-02T21:54:41+00:00",
+      "body": "40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888",
+      "summary": "40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f4ef303f240ff9fd"
     },
     {
       "title": "@anthropic-ai/claude-code 2.1.335 published",
@@ -4745,21 +4760,6 @@
         "opus"
       ],
       "uid": "0ff0a108a33cd83a"
-    },
-    {
-      "title": "Jobless tech workers are being left out of San Francisco's AI boom",
-      "url": "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
-      "source": "hackernews",
-      "published": "2026-11-02T14:40:05+00:00",
-      "body": "85 points, 98 comments. Discussion: https://news.ycombinator.com/item?id=50337454",
-      "summary": "85 points, 98 comments. Discussion: https://news.ycombinator.com/item?id=50337454",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "52b8e838720bbe75"
     }
   ]
 }
