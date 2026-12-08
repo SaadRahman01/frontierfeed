@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, breaking changes only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:41:46 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 02:11:57 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-breaking.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed — breaking changes</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>[breaking] sdk-v1.18.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0</link>
+<guid isPermaLink="false">frontierfeed:2b0c2eae4cd733ff</guid>
+<pubDate>Mon, 07 Dec 2026 18:38:07 +0000</pubDate>
+<category>claude-code</category>
+<description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
+</item>
+<item>
+<title>[breaking] v2.18.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0</link>
+<guid isPermaLink="false">frontierfeed:9611b235e664756a</guid>
+<pubDate>Mon, 07 Dec 2026 18:36:26 +0000</pubDate>
+<category>claude-code</category>
+<description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
+</item>
 <item>
 <title>[breaking] Critical Model Lifecycle Dependency for Scientific Progress</title>
 <link>https://arxiv.org/abs/2611.37612v1</link>

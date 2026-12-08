@@ -9,6 +9,78 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:5105c3ac5cc13833",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "content_text": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "date_published": "2026-12-08T02:11:46.570492+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:fd1a9b1a37cba56e",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339",
+      "title": "@anthropic-ai/claude-code 2.1.339 published",
+      "summary": "Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-07T19:41:41.406000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:1dc513e6546967a7",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+      "title": "google-cloud-sdk-v1.1.5",
+      "summary": "### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.",
+      "content_text": "### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.",
+      "date_published": "2026-12-07T18:38:11+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:2b0c2eae4cd733ff",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "title": "sdk-v1.18.0",
+      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
+      "content_text": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
+      "date_published": "2026-12-07T18:38:07+00:00",
+      "tags": [
+        "claude-code",
+        "breaking",
+        "release",
+        "anthropic-sdk-typescript",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:9611b235e664756a",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "title": "v2.18.0",
+      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
+      "content_text": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
+      "date_published": "2026-12-07T18:36:26+00:00",
+      "tags": [
+        "claude-code",
+        "breaking",
+        "release",
+        "anthropic-sdk-python",
+        "skills"
+      ]
+    },
+    {
       "id": "frontierfeed:eda87a47c4b8474a",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
@@ -1319,77 +1391,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:0d47ad7b8edae23b",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.332",
-      "title": "@anthropic-ai/claude-code 2.1.332 published",
-      "summary": "Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-11-24T22:06:38.097000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:933b5f68450ff617",
-      "url": "https://claude.com/resources/articles/install-as-app",
-      "title": "Turn artifacts into Mac and Windows apps",
-      "summary": "Open the artifacts you use every day like any other app, and let them do more on your computer",
-      "content_text": "Open the artifacts you use every day like any other app, and let them do more on your computer",
-      "date_published": "2026-11-24T21:18:31.150724+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:6d648d256eabe58c",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "summary": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "content_text": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "date_published": "2026-11-24T21:18:31.150666+00:00",
-      "tags": [
-        "api",
-        "info",
-        "official",
-        "product",
-        "mcp",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:d68ca01781be9187",
-      "url": "https://www.anthropic.com/research/working-with-ai",
-      "title": "Working with AI",
-      "summary": "65 points, 66 comments. Discussion: https://news.ycombinator.com/item?id=50634734",
-      "content_text": "65 points, 66 comments. Discussion: https://news.ycombinator.com/item?id=50634734",
-      "date_published": "2026-11-24T21:07:38+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:f720bd97668c34ec",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0",
-      "title": "sdk-v1.14.0",
-      "summary": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Chores * **docs:** name both causes of the tool use limit er…",
-      "content_text": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Chores * **docs:** name both causes of the tool use limit er…",
-      "date_published": "2026-11-24T21:01:02+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
       ]
     }
   ]

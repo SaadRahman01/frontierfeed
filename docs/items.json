@@ -1,9 +1,91 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-07T11:41:46.483926+00:00",
+  "generated": "2026-12-08T02:11:57.665894+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "source": "claude-blog",
+      "published": "2026-12-08T02:11:46.570492+00:00",
+      "body": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "5105c3ac5cc13833"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.339 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-07T19:41:41.406000+00:00",
+      "body": "Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.339",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "fd1a9b1a37cba56e"
+    },
+    {
+      "title": "google-cloud-sdk-v1.1.5",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-07T18:38:11+00:00",
+      "body": "### Bug Fixes\n\n* **client:** raise APIConnectionError when a Google token request loses its connection\n\n  A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.\n  It now raises `APIConnectionError`, with that error as its `cause`.\n  A token request that Google refuses still raises `GaxiosError`.",
+      "summary": "### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.",
+      "version": "google-cloud-sdk-v1.1.5",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "1dc513e6546967a7"
+    },
+    {
+      "title": "sdk-v1.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-07T18:38:07+00:00",
+      "body": "### Features\n\n* **api:** add plugin_id to organization skills analytics\n* **api:** add policy attestations and eligibility lists to beta user profiles\n\n  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method.\n\n  Added: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing.\n\n  Removed: trust_grants and its type, external_id and external_user_onboarded_at. Use programs, external_user_details.reference_id and external_user_details.onboarded_at.\n\n  To read or write policy_attestations, pass the beta value platform-efs-attestation-2026-11-05. Each value is an object, or null to withdraw it. The eligibility list methods send that beta value themselves. Passing user-profiles-2026-08-18 or user-profiles-2026-09-04 returns that older format, which these types do not describe.\n\n* **api:** add storage_capacity_reached error code on workspaces\n* **api:** add typed errors for the eligibility list methods\n* **api:** add user_profile_ids filter to list workspaces\n\n\n### Bug Fixes\n\n* **client:** finish a call whose middleware stops reading a parsed stream early\n* **client:** hide sensitive values when a response is printed\n\n  A response property that the API marks as sensitive now prints `REDACTED` in `console.log` and `util.inspect`. Reading it still returns its value.\n\n* **client:** let middleware retry after a timeout, and stop retrying errors that middleware or `prepareRequest` throws\n* **client:** raise APIConnectionError when a connection drops on Cloudflare Workers or Bun 1.3\n\n  On these runtimes, a connection that dropped part-way through a response raised the runtime's own error, and the request was not retried.\n  It now raises `APIConnectionError`, with the original error as its `cause`, and is retried as on other runtimes.\n  On every runtime, `Stream.fromReadableStream()` now raises it too when the stream that it reads is cut off.\n  `APIConnectionError` is also an `APIError`. Code that reconnects unless the error is an `APIError` should check for `APIConnectionError` first.\n\n* **client:** raise APIConnectionError when a token request loses its connection\n\n  A request for an access token, for workload identity federation or a saved login, used to raise `WorkloadIdentityError` when it couldn't reach the token endpoint, and the runtime's own error, which on Node is `TypeError: terminated`, when the connection dropped part-way through the response.\n  It now raises `APIConnectionError`, with the original error as its `cause`.\n  The `cause` is left out if the request never got a response and the base URL holds an `@`, because the error can quote the URL and its password.\n  Code that catches `WorkloadIdentityError` to handle a failed connection should check for `APIConnectionError` instead.\n  A token request that the token endpoint refuses still raises `WorkloadIdentityError`.\n\n* **client:** trace when the application has another version of `@opentelemetry/api`\n\n  If two versions of `@opentelemetry/api` are installed, for example 1.9 for your OpenTelemetry packages and 1.10 for the SDK, the SDK could create no spans and send no trace context headers. It now uses the tracer provider, context manager and propagator that your application registered, so those spans and headers start after upgrading. To disable them, pass `openTelemetry: false` to the client or set `ANTHROPIC_OPEN_TELEMETRY=false`.\n\n* **environments:** fail a `write` or `edit` that the memory store does not save\n\n  In the environment worker, a `write` or `edit` of a memory file now uploads the content first. If the store refuses it, another session changed the memory, or the store does not confirm the upload within 30 seconds, the call returns an error with the reason. The change is then not made to the file. After a conflict, the worker downloads the other session's version at once. If the store saved an upload that it did not confirm, the next sync downloads that version.\n\n  The call also fails for the store's `.anthropic-memory-store` file under any spelling of its name, a path with a backslash, and a folder that lost that file. A memory whose name is another spelling of `.anthropic-memory-store` no longer syncs. A memory file written by `write` or `edit` is readable only by its owner.\n\n  After the first download, each try of a background sync request now times out after 30 seconds, even if the client's `timeout` is longer.\n\n* **environments:** protect memory folders and read-only directories from paths with another spelling\n\n  Some disks find a file under several spellings of its name. The macOS default ignores letter case, for example. A `write` or `edit` now fails for a path that the disk puts in a memory folder or in one of `readOnlyRoots` under another spelling. While one of those folders cannot be looked up, every `write` and `edit` fails. On a disk that ignores letter case, a write to `NOTE.md` updates the memory `note.md`.\n\n  On an HFS+ disk, the lookup of `rg` and the `downloadDir` check of `BetaNodeFilePolicy` now also recognize a directory by a name that differs only in characters that the disk ignores.\n\n* **environments:** report memory files that are not saved after `bash`\n\n  After a `bash` command, the environment worker uploads the memory files that changed and waits at most 5 seconds for that. The result of the call then ends with a list of the memory files that are not saved, with the reason for each. A file is listed again only if it or its reason changes.\n\n  An uploaded memory file now keeps its byte-order mark.\n\n* **pagination:** auto-paging continues past an empty page while last_id is set\n* **streaming:** stop an aborted stream from hanging on Node 22\n* **tools:** raise APIConnectionError when a skill download loses its connection\n\n  A connection that drops while `extractSkillArchive()` reads the download used to raise the runtime's own error, which on Node is `TypeError: terminated`.\n  It now raises `APIConnectionError`, with the original error as its `cause`.\n  Code that looks for the old error around that call should check for `APIConnectionError` instead.\n  `setupSkills()` still logs the failure and goes on to the next skill.\n\n* **tools:** return images and PDFs from the agent toolset read tool as content blocks\n\n  The `read` tool used to return a PNG, JPEG, GIF, WebP or PDF file as garbled text. It now returns an `image` or `document` block, and takes the media type from the file's first bytes, so a text file named `.png` is still read as text. Two new options on `AgentToolContext` cap the size of these files: `maxImageBase64Bytes` (5 MiB by default) and `maxPdfBytes` (20 MiB by default).\n\n  `read` and `edit` now refuse text that isn't valid UTF-8. `read` used to return it with the invalid bytes replaced, and `edit` used to save the file that way. Both check the whole file, except that a `read` with `view_range` of a file over the size cap checks only the selected lines.\n\n\n### Chores\n\n* **docs:** clarify that a service account's roles limit its org:admin token\n* **docs:** clarify when a user profile can be deleted\n* **docs:** correct the availability note on the project usage endpoint\n* **docs:** reword Claude Code managed settings descriptions\n* **docs:** update telemetry destination descriptions\n* **internal:** print an edited copy of a response with its own values\n* **tests:** use the API examples' values for maps of any values in generated tests\n\n\n### Documentation\n\n* **api:** say which user a compliance review item's actor names\n\n\n### Refactors\n\n* **client:** generate the middleware code",
+      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc\u2026",
+      "version": "sdk-v1.18.0",
+      "category": "claude-code",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "skills"
+      ],
+      "uid": "2b0c2eae4cd733ff"
+    },
+    {
+      "title": "v2.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-07T18:36:26+00:00",
+      "body": "### Features\n\n* **api:** add plugin_id to organization skills analytics\n* **api:** add policy attestations and eligibility lists to beta user profiles\n\n  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method.\n\n  Added: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing.\n\n  Removed: trust_grants and its type, external_id and external_user_onboarded_at. Use programs, external_user_details.reference_id and external_user_details.onboarded_at.\n\n  To read or write policy_attestations, pass the beta value platform-efs-attestation-2026-11-05. Each value is an object, or null to withdraw it. The eligibility list methods send that beta value themselves. Passing user-profiles-2026-08-18 or user-profiles-2026-09-04 returns that older format, which these types do not describe.\n\n* **api:** add storage_capacity_reached error code on workspaces\n* **api:** add typed errors for the eligibility list methods\n* **api:** add user_profile_ids filter to list workspaces\n* **middleware:** add `APIRequest.path`\n\n\n### Bug Fixes\n\n* **bedrock,vertex:** re-derive base_url when with_options changes region\n* **client:** don't repeat renamed properties in repr() and to_json()\n\n  A response property whose Python name differs from its API name, such as `from_`, is no longer also kept under its API name among the model's extra properties.\n\n* **client:** fix stream and parse crashes on pydantic v1\n* **client:** hide auth headers in debug logs\n* **client:** hide sensitive values in repr()\n\n  A property that the API marks as sensitive now prints `REDACTED` when you print a model. Read its value from the attribute.\n\n* **client:** pick the variant by its discriminator for union responses\n* **client:** raise API errors for raw responses when the client has middleware\n* **client:** raise APIConnectionError when a connection drops while a response is read\n\n  A connection that fails while the body of a `.with_streaming_response` or raw response is read used to raise the HTTP library's own error, such as `httpx2.ReadError`.\n  It now raises `anthropic.APIConnectionError`, or its subclass `anthropic.APITimeoutError` for a timeout, with the original error as its `__cause__`. Both are also an `anthropic.APIError`.\n  Code that catches `httpx2` errors around these reads should catch `anthropic.APIConnectionError` instead.\n  If the connection drops while an error response's body is read, the client now raises the error for its status code.\n  An error that your own code raises while a stream is read, such as in a wrapper around the response's body, is no longer turned into `APIConnectionError`.\n\n* **client:** raise APIConnectionError when a token request loses its connection\n\n  A connection that fails while the SDK gets a token or credentials now raises `APIConnectionError`, with the original error as its cause, and the request is retried as after any other connection error. This covers Google Cloud and Vertex, AWS and Bedrock, workload identity federation and saved logins.\n\n  Code that catches a `google-auth` or `botocore` error for a lost connection should catch `APIConnectionError` instead. `except WorkloadIdentityError` still catches what it caught before.\n\n* **environments:** protect memory folders and read-only directories from paths with another spelling\n\n  On a disk that ignores letter case, the macOS default, a `write` to another spelling of a memory folder's `.anthropic-memory-store` file replaced it and stopped the memory sync. It now returns an error, as does a `write` or `edit` that spells the path of a memory folder, or of a directory in `read_only_roots`, in another way. A memory whose name is another spelling of `.anthropic-memory-store` is no longer synced.\n\n  If the disk fails to look up a memory folder or a directory in `read_only_roots`, for example because of its permissions, every `write` and `edit` now returns an error that names it.\n\n  `BetaLocalFilePolicy` now also refuses a `download_dir` that differs from a path in an upload root only in characters that HFS+, an older macOS file system, ignores.\n\n* **environments:** report memory files that are not saved after `bash`\n\n  After a `bash` command, the environment worker uploads the memory files that changed and waits at most 5 seconds for that. The result of the call then ends with a list of the memory files that are not saved, with the reason for each. A file is listed again only if it or its reason changes.\n\n* **fallbacks:** fold compaction_delta into the replayed compaction block\n* **pagination:** auto-paging continues past an empty page while last_id is set\n* **tools:** detect image and PDF files by content in the agent toolset `read` tool\n\n  This applies to a file named `.png`, `.jpg`, `.jpeg`, `.gif`, `.webp` or `.pdf`. If its first bytes are another of those formats, the block gets that format's media type. If they are none of those formats, `read` treats the file as text: it returns valid UTF-8, and gives the model an error for anything else, such as a truncated image, where it used to return a block.\n\n\n### Performance Improvements\n\n* **streaming:** free a finished stream that has an OpenTelemetry span without waiting for the collector\n\n\n### Chores\n\n* **deps:** bump anyio in the dev lockfile\n* **docs:** clarify that a service account's roles limit its org:admin token\n* **docs:** clarify when a user profile can be deleted\n* **docs:** correct the availability note on the project usage endpoint\n* **docs:** reword Claude Code managed settings descriptions\n* **docs:** update telemetry destination descriptions\n* **internal:** add tests for client middleware\n* **internal:** fix misc type errors\n* **internal:** let any error be marked as not to retry\n* **internal:** remove stale TODO comments\n* **internal:** simplify how the aiohttp client class is defined\n* **internal:** use Debian 13 in the dev container\n* **tests:** simplify a type in the request preparation tests\n* **tests:** use the API examples' values for maps of any values in generated tests\n\n\n### Documentation\n\n* **api:** say which user a compliance review item's actor names",
+      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc\u2026",
+      "version": "2.18.0",
+      "category": "claude-code",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "skills"
+      ],
+      "uid": "9611b235e664756a"
+    },
     {
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
@@ -4678,88 +4760,6 @@
         "anthropic-sdk-typescript"
       ],
       "uid": "2a921e5bf9078f9c"
-    },
-    {
-      "title": "sdk-v1.4.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.4.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-02T19:17:13+00:00",
-      "body": "### Features\n\n* **api:** add GA methods for analytics, spend limits and RBAC\n* **api:** add named beta types for unified metrics and RBAC delete responses\n* **api:** add shared analytics order and increase request actor types\n* **api:** add tool_use_limit_reached_error and compaction_limit_reached_error session error types\n* **api:** add types for analytics group_by and spend limit period filters\n* **api:** add user_profile_id to External Keys and Workspaces\n\n\n### Bug Fixes\n\n* **api:** make spend_limit nullable in the spend limit increase request approve response\n* **api:** require always-sent analytics fields and drop the unused project product field\n\n\n### Chores\n\n* **ci:** install only the headless Chromium shell in the browser ecosystem tests\n* **ci:** remove unused build upload steps\n* **docs:** clarify the Slack channel id description\n* **docs:** clarify what disabling the Compliance API stops\n* **docs:** clarify what the capability_access_all role action grants\n* **docs:** link Dreams model fields to the supported models section\n* **docs:** update example user ID in Admin API examples\n* **internal:** add a section for each repository's own review rules\n* **internal:** plainer wording in worker comments\n* **internal:** type-check the published declarations of every subpackage\n\n### Documentation\n\n* add a description to the AnthropicBeta type\n* **examples:** keep the message threads example valid on Sonnet 5.5\n* **examples:** use current model IDs\n* **readme:** point to the docs site for documentation",
-      "summary": "### Features * **api:** add GA methods for analytics, spend limits and RBAC * **api:** add named beta types for unified metrics and RBAC delete responses * **api:** add shared analytics order and increase request actor types * **api:** add tool_use_limit_reached_error and compact\u2026",
-      "version": "sdk-v1.4.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "sonnet",
-        "enterprise"
-      ],
-      "uid": "9284e4b9edd91e44"
-    },
-    {
-      "title": "v2.4.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.4.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-02T19:07:19+00:00",
-      "body": "### Features\n\n* **api:** add GA methods for analytics, spend limits and RBAC\n* **api:** add named beta types for unified metrics and RBAC delete responses\n* **api:** add shared analytics order and increase request actor types\n* **api:** add tool_use_limit_reached_error and compaction_limit_reached_error session error types\n* **api:** add types for analytics group_by and spend limit period filters\n* **api:** add user_profile_id to External Keys and Workspaces\n\n\n### Bug Fixes\n\n* **api:** make spend_limit nullable in the spend limit increase request approve response\n* **api:** require always-sent analytics fields and drop the unused project product field\n* **client:** let pydantic validate params types that accept omit\n\n\n### Chores\n\n* **ci:** remove unused build upload steps\n* **docs:** clarify the Slack channel id description\n* **docs:** clarify what disabling the Compliance API stops\n* **docs:** clarify what the capability_access_all role action grants\n* **docs:** link Dreams model fields to the supported models section\n* **docs:** update example user ID in Admin API examples\n* **internal:** add a section for each repository's own review rules\n* **internal:** plainer wording in worker comments\n\n### Documentation\n\n* **client:** add missing await to the async parse() docstring example\n* **examples:** keep the message threads example valid on Sonnet 5.5\n* **examples:** use current model IDs\n* **readme:** point to the docs site for documentation\n* link to the SDK documentation instead of removed README sections",
-      "summary": "### Features * **api:** add GA methods for analytics, spend limits and RBAC * **api:** add named beta types for unified metrics and RBAC delete responses * **api:** add shared analytics order and increase request actor types * **api:** add tool_use_limit_reached_error and compact\u2026",
-      "version": "2.4.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "sonnet",
-        "enterprise"
-      ],
-      "uid": "20b79cb70dd0fe94"
-    },
-    {
-      "title": "Launch HN: Momentic (YC W24) \u2013 Agents that catch bugs by using your app",
-      "url": "https://momentic.ai/",
-      "source": "hackernews",
-      "published": "2026-11-02T17:05:25+00:00",
-      "body": "50 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50339913",
-      "summary": "50 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50339913",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "community"
-      ],
-      "uid": "0f6c0569ab0269cf"
-    },
-    {
-      "title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
-      "url": "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
-      "source": "hackernews",
-      "published": "2026-11-02T16:40:29+00:00",
-      "body": "115 points, 80 comments. Discussion: https://news.ycombinator.com/item?id=50339494",
-      "summary": "115 points, 80 comments. Discussion: https://news.ycombinator.com/item?id=50339494",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "4a275c49cd892440"
-    },
-    {
-      "title": "Claude Opus 5.5 Can Draw Permit-Level Architectural Drawings",
-      "url": "https://stephenjgallagher.substack.com/p/ai-can-draw-blueprints-now",
-      "source": "hackernews",
-      "published": "2026-11-02T16:25:33+00:00",
-      "body": "82 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50339224",
-      "summary": "82 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50339224",
-      "version": "",
-      "category": "model-release",
-      "impact": "feature",
-      "tags": [
-        "community",
-        "opus"
-      ],
-      "uid": "0ff0a108a33cd83a"
     }
   ]
 }

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:41:46 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 02:11:57 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,46 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>How Anthropic&#x27;s engineers turn ideas into AI agents</title>
+<link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
+<guid isPermaLink="false">frontierfeed:5105c3ac5cc13833</guid>
+<pubDate>Tue, 08 Dec 2026 02:11:46 +0000</pubDate>
+<category>note</category>
+<description>The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.339 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339</link>
+<guid isPermaLink="false">frontierfeed:fd1a9b1a37cba56e</guid>
+<pubDate>Mon, 07 Dec 2026 19:41:41 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>google-cloud-sdk-v1.1.5</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5</link>
+<guid isPermaLink="false">frontierfeed:1dc513e6546967a7</guid>
+<pubDate>Mon, 07 Dec 2026 18:38:11 +0000</pubDate>
+<category>api</category>
+<description>### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library&#x27;s `GaxiosError` when its connection dropped.</description>
+</item>
+<item>
+<title>[breaking] sdk-v1.18.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0</link>
+<guid isPermaLink="false">frontierfeed:2b0c2eae4cd733ff</guid>
+<pubDate>Mon, 07 Dec 2026 18:38:07 +0000</pubDate>
+<category>claude-code</category>
+<description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
+</item>
+<item>
+<title>[breaking] v2.18.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0</link>
+<guid isPermaLink="false">frontierfeed:9611b235e664756a</guid>
+<pubDate>Mon, 07 Dec 2026 18:36:26 +0000</pubDate>
+<category>claude-code</category>
+<description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
+</item>
 <item>
 <title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
 <link>https://twitter.com/game00dev/status/2129709935953076495</link>
@@ -774,46 +814,6 @@
 <pubDate>Tue, 24 Nov 2026 22:27:19 +0000</pubDate>
 <category>note</category>
 <description>50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50635706</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.332 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.332</link>
-<guid isPermaLink="false">frontierfeed:0d47ad7b8edae23b</guid>
-<pubDate>Tue, 24 Nov 2026 22:06:38 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Turn artifacts into Mac and Windows apps</title>
-<link>https://claude.com/resources/articles/install-as-app</link>
-<guid isPermaLink="false">frontierfeed:933b5f68450ff617</guid>
-<pubDate>Tue, 24 Nov 2026 21:18:31 +0000</pubDate>
-<category>note</category>
-<description>Open the artifacts you use every day like any other app, and let them do more on your computer</description>
-</item>
-<item>
-<title>MCP servers can now ship skills, run tasks, and more with Claude</title>
-<link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
-<guid isPermaLink="false">frontierfeed:6d648d256eabe58c</guid>
-<pubDate>Tue, 24 Nov 2026 21:18:31 +0000</pubDate>
-<category>api</category>
-<description>MCP servers can now ship skills, run tasks, and more with Claude</description>
-</item>
-<item>
-<title>Working with AI</title>
-<link>https://www.anthropic.com/research/working-with-ai</link>
-<guid isPermaLink="false">frontierfeed:d68ca01781be9187</guid>
-<pubDate>Tue, 24 Nov 2026 21:07:38 +0000</pubDate>
-<category>note</category>
-<description>65 points, 66 comments. Discussion: https://news.ycombinator.com/item?id=50634734</description>
-</item>
-<item>
-<title>sdk-v1.14.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0</link>
-<guid isPermaLink="false">frontierfeed:f720bd97668c34ec</guid>
-<pubDate>Tue, 24 Nov 2026 21:01:02 +0000</pubDate>
-<category>api</category>
-<description>### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Chores * **docs:** name both causes of the tool use limit er…</description>
 </item>
 </channel>
 </rss>
