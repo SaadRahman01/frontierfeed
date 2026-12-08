@@ -23,6 +23,19 @@
       ]
     },
     {
+      "id": "frontierfeed:68d51f68eb6999e3",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "summary": "45 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50802246",
+      "content_text": "45 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50802246",
+      "date_published": "2026-12-07T23:38:36+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:fd1a9b1a37cba56e",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339",
       "title": "@anthropic-ai/claude-code 2.1.339 published",
@@ -91,6 +104,20 @@
         "note",
         "info",
         "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:ae54ac8eb190707e",
+      "url": "https://arxiv.org/abs/2612.09633v1",
+      "title": "When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs",
+      "summary": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
+      "content_text": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
+      "date_published": "2026-12-06T11:20:15+00:00",
+      "tags": [
+        "research",
+        "fix",
+        "research",
+        "paper"
       ]
     },
     {
@@ -1360,33 +1387,6 @@
       "summary": "45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065",
       "content_text": "45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065",
       "date_published": "2026-11-25T15:08:44+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:cd2405991f4100a3",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290",
-      "title": "v1.0.290",
-      "summary": "## What's Changed ### Other changes * Restore GITHUB_OUTPUT when the session ends by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2121 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.289...v1.0.290",
-      "content_text": "## What's Changed ### Other changes * Restore GITHUB_OUTPUT when the session ends by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2121 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.289...v1.0.290",
-      "date_published": "2026-11-25T01:35:12+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:73d27686d22db9ef",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-      "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-      "summary": "50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50635706",
-      "content_text": "50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50635706",
-      "date_published": "2026-11-24T22:27:19+00:00",
       "tags": [
         "note",
         "info",
