@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:48:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:52:48 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Our policy now prohibits using Claude to research ways to break cryptography</title>
+<link>https://www.anthropic.com/legal/aup</link>
+<guid isPermaLink="false">frontierfeed:40ff4ed363a809aa</guid>
+<pubDate>Wed, 09 Dec 2026 06:18:25 +0000</pubDate>
+<category>note</category>
+<description>53 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50819079</description>
+</item>
 <item>
 <title>Claude Tag is now generally available in Slack</title>
 <link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
@@ -62,6 +70,14 @@
 <pubDate>Tue, 08 Dec 2026 15:34:23 +0000</pubDate>
 <category>note</category>
 <description>143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692</description>
+</item>
+<item>
+<title>Show HN: Minimail – A Gmail client for multiple accounts and AI agents</title>
+<link>https://github.com/riseandignite/minimail</link>
+<guid isPermaLink="false">frontierfeed:6e2326ef84aa19a0</guid>
+<pubDate>Tue, 08 Dec 2026 12:47:36 +0000</pubDate>
+<category>note</category>
+<description>46 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=50807502</description>
 </item>
 <item>
 <title>How Anthropic&#x27;s engineers turn ideas into AI agents</title>
@@ -798,22 +814,6 @@
 <pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
 <category>note</category>
 <description>Evaluating Opus 4.6 on BrowseComp, we found cases where the model recognized the test, then found and decrypted answers to it—raising questions about eval integrity in web-enabled environments.</description>
-</item>
-<item>
-<title>Harness design for long-running application development</title>
-<link>https://www.anthropic.com/research/harness-design-long-running-apps</link>
-<guid isPermaLink="false">frontierfeed:d7af4282c26b2995</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>Harness design is key to performance at the frontier of agentic coding. Here&#x27;s how we pushed Claude further in frontend design and long-running autonomous software engineering.</description>
-</item>
-<item>
-<title>How we built Claude Code auto mode: a safer way to skip permissions</title>
-<link>https://www.anthropic.com/research/claude-code-auto-mode</link>
-<guid isPermaLink="false">frontierfeed:e8109e646553a5b7</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>claude-code</category>
-<description>Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here&#x27;s what it catches, and what it misses.</description>
 </item>
 </channel>
 </rss>
