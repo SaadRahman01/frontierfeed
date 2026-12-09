@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:21:49 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:48:24 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,54 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Claude Tag is now generally available in Slack</title>
+<link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
+<guid isPermaLink="false">frontierfeed:5edc69d03c04af91</guid>
+<pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
+<category>note</category>
+<description>Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.</description>
+</item>
+<item>
+<title>Bringing QuickBooks Financial Platform into Claude</title>
+<link>https://claude.com/resources/articles/intuit-quickbooks-in-claude</link>
+<guid isPermaLink="false">frontierfeed:a1b001b65353ca26</guid>
+<pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
+<category>note</category>
+<description>Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they&#x27;re saved.</description>
+</item>
+<item>
+<title>Workload Authorization Grant: an open standard for secure agent access</title>
+<link>https://claude.com/resources/articles/workload-authorization-grant</link>
+<guid isPermaLink="false">frontierfeed:53e389874b904fe0</guid>
+<pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
+<category>note</category>
+<description>Workload Authorization Grant: an open standard for secure agent access</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.340 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.340</link>
+<guid isPermaLink="false">frontierfeed:73f2e1be14e7a08f</guid>
+<pubDate>Tue, 08 Dec 2026 20:08:00 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.340 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Senators at Jensen Huang&#x27;s Hearing Got $1.2M in Anthropic-Related Donations</title>
+<link>https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380</link>
+<guid isPermaLink="false">frontierfeed:bd8d8fce6b5ac3d8</guid>
+<pubDate>Tue, 08 Dec 2026 18:09:27 +0000</pubDate>
+<category>note</category>
+<description>542 points, 283 comments. Discussion: https://news.ycombinator.com/item?id=50812001</description>
+</item>
+<item>
+<title>Anthropic makes first payment in record £1.1B settlement</title>
+<link>https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</link>
+<guid isPermaLink="false">frontierfeed:86c5d370cdbf3214</guid>
+<pubDate>Tue, 08 Dec 2026 15:34:23 +0000</pubDate>
+<category>note</category>
+<description>143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692</description>
+</item>
 <item>
 <title>How Anthropic&#x27;s engineers turn ideas into AI agents</title>
 <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
@@ -392,6 +440,14 @@
 <description>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.</description>
 </item>
 <item>
+<title>Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac</title>
+<link>https://shahidhussain.com/projects/platen-reader/</link>
+<guid isPermaLink="false">frontierfeed:2064fc8f477f1190</guid>
+<pubDate>Wed, 02 Dec 2026 14:11:38 +0000</pubDate>
+<category>note</category>
+<description>41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254</description>
+</item>
+<item>
 <title>v1.0.292</title>
 <link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292</link>
 <guid isPermaLink="false">frontierfeed:7dba3fc8907570d3</guid>
@@ -758,62 +814,6 @@
 <pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
 <category>claude-code</category>
 <description>Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here&#x27;s what it catches, and what it misses.</description>
-</item>
-<item>
-<title>Scaling Managed Agents: Decoupling the brain from the hands</title>
-<link>https://www.anthropic.com/research/managed-agents</link>
-<guid isPermaLink="false">frontierfeed:e0578653f5c4fca4</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.</description>
-</item>
-<item>
-<title>An update on recent Claude Code quality reports</title>
-<link>https://www.anthropic.com/research/april-23-postmortem</link>
-<guid isPermaLink="false">frontierfeed:7cd855a9dc93a047</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>claude-code</category>
-<description>We traced recent reports of Claude Code quality issues to three separate changes. Here&#x27;s what happened and what we&#x27;re changing.</description>
-</item>
-<item>
-<title>How we contain Claude across products</title>
-<link>https://www.anthropic.com/research/how-we-contain-claude</link>
-<guid isPermaLink="false">frontierfeed:8a655ad8eac3c2fd</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>claude-code</category>
-<description>As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai, Claude Code, and Cowork.</description>
-</item>
-<item>
-<title>Redesigning source control at Anthropic</title>
-<link>https://www.anthropic.com/research/redesigning-source-control</link>
-<guid isPermaLink="false">frontierfeed:9a18ada52b37c221</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.</description>
-</item>
-<item>
-<title>Migrating our Messages API to Rust</title>
-<link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-<guid isPermaLink="false">frontierfeed:2ad8404cf5491f75</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>api</category>
-<description>How we migrated our Messages API from Python to Rust.</description>
-</item>
-<item>
-<title>Much shorter version of GRH Lean verification from Anthropic</title>
-<link>https://github.com/lsernau/grh-lean</link>
-<guid isPermaLink="false">frontierfeed:9c87a7d1d8cf930c</guid>
-<pubDate>Wed, 25 Nov 2026 21:48:10 +0000</pubDate>
-<category>note</category>
-<description>217 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50648050</description>
-</item>
-<item>
-<title>Rumors swirling that labs might have cracked Factoring in P</title>
-<link>https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/</link>
-<guid isPermaLink="false">frontierfeed:4378de8773648f25</guid>
-<pubDate>Wed, 25 Nov 2026 15:08:44 +0000</pubDate>
-<category>note</category>
-<description>45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065</description>
 </item>
 </channel>
 </rss>

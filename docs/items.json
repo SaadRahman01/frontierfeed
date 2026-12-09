@@ -1,9 +1,104 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-08T13:21:49.820283+00:00",
+  "generated": "2026-12-09T00:48:24.500348+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude Tag is now generally available in Slack",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "source": "claude-blog",
+      "published": "2026-12-09T00:48:13.787401+00:00",
+      "body": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+      "summary": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "5edc69d03c04af91"
+    },
+    {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "source": "claude-blog",
+      "published": "2026-12-09T00:48:13.787385+00:00",
+      "body": "Intuit\u2019s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+      "summary": "Intuit\u2019s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "skills"
+      ],
+      "uid": "a1b001b65353ca26"
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source": "claude-blog",
+      "published": "2026-12-09T00:48:13.787346+00:00",
+      "body": "Workload Authorization Grant: an open standard for secure agent access",
+      "summary": "Workload Authorization Grant: an open standard for secure agent access",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "53e389874b904fe0"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.340 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.340",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-08T20:08:00.173000+00:00",
+      "body": "Version 2.1.340 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.340 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.340",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "73f2e1be14e7a08f"
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "source": "hackernews",
+      "published": "2026-12-08T18:09:27+00:00",
+      "body": "542 points, 283 comments. Discussion: https://news.ycombinator.com/item?id=50812001",
+      "summary": "542 points, 283 comments. Discussion: https://news.ycombinator.com/item?id=50812001",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "bd8d8fce6b5ac3d8"
+    },
+    {
+      "title": "Anthropic makes first payment in record \u00a31.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "hackernews",
+      "published": "2026-12-08T15:34:23+00:00",
+      "body": "143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692",
+      "summary": "143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "86c5d370cdbf3214"
+    },
     {
       "title": "How Anthropic's engineers turn ideas into AI agents",
       "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -750,6 +845,21 @@
         "product"
       ],
       "uid": "213d04d6d643568a"
+    },
+    {
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "source": "hackernews",
+      "published": "2026-12-02T14:11:38+00:00",
+      "body": "41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254",
+      "summary": "41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "2064fc8f477f1190"
     },
     {
       "title": "v1.0.292",
@@ -4650,115 +4760,6 @@
         "community"
       ],
       "uid": "44a15221ec26ce5d"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.317 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.317",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-02T23:57:53.069000+00:00",
-      "body": "Version 2.1.317 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.317 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.317",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "95474272909eee97"
-    },
-    {
-      "title": "Anthropic's growth just flattened",
-      "url": "https://www.regenerator1.com/p/anthropics-growth-just-flattened",
-      "source": "hackernews",
-      "published": "2026-11-02T22:33:20+00:00",
-      "body": "155 points, 187 comments. Discussion: https://news.ycombinator.com/item?id=50344958",
-      "summary": "155 points, 187 comments. Discussion: https://news.ycombinator.com/item?id=50344958",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "6040dfcec9454bc9"
-    },
-    {
-      "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
-      "url": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
-      "source": "hackernews",
-      "published": "2026-11-02T22:30:47+00:00",
-      "body": "187 points, 114 comments. Discussion: https://news.ycombinator.com/item?id=50344919",
-      "summary": "187 points, 114 comments. Discussion: https://news.ycombinator.com/item?id=50344919",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "97bc974877fac1ab"
-    },
-    {
-      "title": "Anthropic reveals $900B AI spending commitments ahead of IPO",
-      "url": "https://www.ft.com/content/4d91dbab-6fe4-45ab-beee-d77e091cb37f",
-      "source": "hackernews",
-      "published": "2026-11-02T19:36:37+00:00",
-      "body": "71 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50342424",
-      "summary": "71 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50342424",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "8c16d86386d76fd8"
-    },
-    {
-      "title": "google-cloud-sdk-v1.1.2",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.2",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-02T19:17:27+00:00",
-      "body": "### Chores\n\n* **internal:** type-check the published declarations of every subpackage\n\n\n### Documentation\n\n* **examples:** use current model IDs",
-      "summary": "### Chores * **internal:** type-check the published declarations of every subpackage ### Documentation * **examples:** use current model IDs",
-      "version": "google-cloud-sdk-v1.1.2",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "de97a5c4097b8bfb"
-    },
-    {
-      "title": "aws-sdk-v1.1.2",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.1.2",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-02T19:17:24+00:00",
-      "body": "### Chores\n\n* **internal:** type-check the published declarations of every subpackage",
-      "summary": "### Chores * **internal:** type-check the published declarations of every subpackage",
-      "version": "aws-sdk-v1.1.2",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "029142bf27b959eb"
-    },
-    {
-      "title": "foundry-sdk-v1.1.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.1.1",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-02T19:17:21+00:00",
-      "body": "### Bug Fixes\n\n* **foundry:** make client.d.ts type-check with skipLibCheck off\n\n\n### Chores\n\n* **internal:** type-check the published declarations of every subpackage",
-      "summary": "### Bug Fixes * **foundry:** make client.d.ts type-check with skipLibCheck off ### Chores * **internal:** type-check the published declarations of every subpackage",
-      "version": "foundry-sdk-v1.1.1",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "5b19640f394bffbf"
     }
   ]
 }

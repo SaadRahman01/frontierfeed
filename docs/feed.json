@@ -9,6 +9,89 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:5edc69d03c04af91",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "title": "Claude Tag is now generally available in Slack",
+      "summary": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+      "content_text": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+      "date_published": "2026-12-09T00:48:13.787401+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:a1b001b65353ca26",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "summary": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+      "content_text": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+      "date_published": "2026-12-09T00:48:13.787385+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:53e389874b904fe0",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "summary": "Workload Authorization Grant: an open standard for secure agent access",
+      "content_text": "Workload Authorization Grant: an open standard for secure agent access",
+      "date_published": "2026-12-09T00:48:13.787346+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:73f2e1be14e7a08f",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.340",
+      "title": "@anthropic-ai/claude-code 2.1.340 published",
+      "summary": "Version 2.1.340 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.340 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-08T20:08:00.173000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:bd8d8fce6b5ac3d8",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "summary": "542 points, 283 comments. Discussion: https://news.ycombinator.com/item?id=50812001",
+      "content_text": "542 points, 283 comments. Discussion: https://news.ycombinator.com/item?id=50812001",
+      "date_published": "2026-12-08T18:09:27+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:86c5d370cdbf3214",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "summary": "143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692",
+      "content_text": "143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692",
+      "date_published": "2026-12-08T15:34:23+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:5105c3ac5cc13833",
       "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
       "title": "How Anthropic's engineers turn ideas into AI agents",
@@ -662,6 +745,19 @@
       ]
     },
     {
+      "id": "frontierfeed:2064fc8f477f1190",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "summary": "41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254",
+      "content_text": "41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254",
+      "date_published": "2026-12-02T14:11:38+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:7dba3fc8907570d3",
       "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292",
       "title": "v1.0.292",
@@ -1295,102 +1391,6 @@
         "info",
         "official",
         "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:e0578653f5c4fca4",
-      "url": "https://www.anthropic.com/research/managed-agents",
-      "title": "Scaling Managed Agents: Decoupling the brain from the hands",
-      "summary": "Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.",
-      "content_text": "Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.",
-      "date_published": "2026-11-26T00:27:33.210892+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:7cd855a9dc93a047",
-      "url": "https://www.anthropic.com/research/april-23-postmortem",
-      "title": "An update on recent Claude Code quality reports",
-      "summary": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened and what we're changing.",
-      "content_text": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened and what we're changing.",
-      "date_published": "2026-11-26T00:27:33.210876+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:8a655ad8eac3c2fd",
-      "url": "https://www.anthropic.com/research/how-we-contain-claude",
-      "title": "How we contain Claude across products",
-      "summary": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai, Claude Code, and Cowork.",
-      "content_text": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai, Claude Code, and Cowork.",
-      "date_published": "2026-11-26T00:27:33.210859+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:9a18ada52b37c221",
-      "url": "https://www.anthropic.com/research/redesigning-source-control",
-      "title": "Redesigning source control at Anthropic",
-      "summary": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
-      "content_text": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
-      "date_published": "2026-11-26T00:27:33.210840+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:2ad8404cf5491f75",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "title": "Migrating our Messages API to Rust",
-      "summary": "How we migrated our Messages API from Python to Rust.",
-      "content_text": "How we migrated our Messages API from Python to Rust.",
-      "date_published": "2026-11-26T00:27:33.210758+00:00",
-      "tags": [
-        "api",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:9c87a7d1d8cf930c",
-      "url": "https://github.com/lsernau/grh-lean",
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "summary": "217 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50648050",
-      "content_text": "217 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50648050",
-      "date_published": "2026-11-25T21:48:10+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:4378de8773648f25",
-      "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
-      "title": "Rumors swirling that labs might have cracked Factoring in P",
-      "summary": "45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065",
-      "content_text": "45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065",
-      "date_published": "2026-11-25T15:08:44+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
       ]
     }
   ]
