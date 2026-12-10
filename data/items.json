@@ -1,6 +1,250 @@
 {
   "items": [
     {
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "source": "claude-blog",
+      "published": "2026-12-10T04:15:14.558930+00:00",
+      "body": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "summary": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "version": "",
+      "category": "claude-code",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "919e1faf96282f2f"
+    },
+    {
+      "title": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "source": "claude-blog",
+      "published": "2026-12-10T04:15:14.558893+00:00",
+      "body": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+      "summary": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+      "version": "",
+      "category": "api",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "skills"
+      ],
+      "uid": "22d57b6371ca194a"
+    },
+    {
+      "title": "Keep agents working while they wait for tools",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "source": "claude-blog",
+      "published": "2026-12-10T04:15:14.558875+00:00",
+      "body": "Keep agents working while they wait for tools",
+      "summary": "Keep agents working while they wait for tools",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "333d7af88204370a"
+    },
+    {
+      "title": "Find and build on artifacts your coworkers share",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "claude-blog",
+      "published": "2026-12-10T04:15:14.558854+00:00",
+      "body": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "summary": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "de09f730ade49208"
+    },
+    {
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "source": "claude-blog",
+      "published": "2026-12-10T04:15:14.558811+00:00",
+      "body": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "summary": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "enterprise"
+      ],
+      "uid": "752d8c235bcb7b31"
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "hackernews",
+      "published": "2026-12-09T21:50:25+00:00",
+      "body": "88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443",
+      "summary": "88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "590f974c26584406"
+    },
+    {
+      "title": "google-cloud-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-09T18:49:45+00:00",
+      "body": "### Features\n\n* support importing package.json from each package\n\n\n### Bug Fixes\n\n* **google-cloud:** send compliance routes to the organization endpoint",
+      "summary": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
+      "version": "google-cloud-sdk-v1.2.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "a17b722f80abbca7"
+    },
+    {
+      "title": "aws-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-09T18:49:41+00:00",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "summary": "### Features * support importing package.json from each package",
+      "version": "aws-sdk-v1.2.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "45f39b6efa5eafd2"
+    },
+    {
+      "title": "foundry-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-09T18:49:38+00:00",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "summary": "### Features * support importing package.json from each package",
+      "version": "foundry-sdk-v1.2.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "63de18d112fa69e7"
+    },
+    {
+      "title": "bedrock-sdk-v1.3.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-09T18:49:34+00:00",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "summary": "### Features * support importing package.json from each package",
+      "version": "bedrock-sdk-v1.3.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "e08372d405bdd001"
+    },
+    {
+      "title": "vertex-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-09T18:49:29+00:00",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "summary": "### Features * support importing package.json from each package",
+      "version": "ertex-sdk-v1.2.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "edf534c6ebf0a19e"
+    },
+    {
+      "title": "sdk-v1.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-09T18:49:25+00:00",
+      "body": "### Features\n\n* **api:** add async tools and Managed Agents custom tool policies\n\n  Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.\n\n* **api:** add Claude Tag Bundle repositories and plugins endpoints\n* **api:** add compliance_api_in_use error for compliance settings updates\n* **api:** add Connectors, Connector Requests and Connector Request Blocks to the Admin API\n* **api:** add cryptanalysis refusal category\n* **api:** add error codes for JSON value and document text limits\n* **api:** add session error types for images and documents that an agent went on without\n* **api:** add support for reading and replacing the IP allowlist\n* **api:** add the baa_confirmation_required error to workspace create and update\n* **api:** add the inference_geo_required error code to messages\n* **api:** add the linked_billing_required error code\n* **api:** add the media_download_failed and media_processing_failed error codes\n* **api:** name the compliance review case action refusal\n* **client:** support using the client's error classes as types\n* support importing package.json from each package\n\n\n### Bug Fixes\n\n* **client:** end streams that receive no data for 5 minutes\n\n  Set `streamIdleTimeout` on the client or a request to change the limit, or to `null` to turn it off.\n\n* **client:** support bundling for platforms other than node and browser\n* **helpers:** throw a clear error when a Zod 3 schema is passed to the Zod helpers\n* **streaming:** abort the request as soon as `toReadableStream()` is cancelled\n* **threads:** keep threading when `thread_not_found` follows a change to the request\n* **types:** type the input of beta server tool use blocks as unknown\n\n\n### Performance Improvements\n\n* **client:** read large Message Batches results faster\n\n\n### Chores\n\n* **api:** remove retired Claude Mythos Preview model\n* **docs:** add deprecation messages to deprecated fields\n* **docs:** clarify what the Analytics file count includes\n* **docs:** clarify when a plugin's skill name is already taken\n* **docs:** drop workspace removal advice from telemetry destinations\n* **docs:** say that Managed Agents keeps queued messages after an error\n* **docs:** use valid dates in Analytics API examples\n* **internal:** let middleware send a request as a call of its own\n* **internal:** use the current names of the tool use block types\n\n\n### Documentation\n\n* **api:** list the supported order_by values for the analytics endpoints\n* **api:** name the action that a compliance review case records\n* **api:** say what to check when storage_not_ready lasts\n* **computer-use:** have the sample confirm ask before a click, scroll or drag presses a key\n* name the current permission for detaching External Storage\n* tell contributors to keep documentation out of the README",
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
+      "version": "sdk-v1.19.0",
+      "category": "deprecation",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise",
+        "skills"
+      ],
+      "uid": "eb99e86a6fa0c2e2"
+    },
+    {
+      "title": "v2.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-09T18:49:16+00:00",
+      "body": "### Features\n\n* **api:** add async tools and Managed Agents custom tool policies\n\n  Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.\n\n* **api:** add Claude Tag Bundle repositories and plugins endpoints\n* **api:** add compliance_api_in_use error for compliance settings updates\n* **api:** add Connectors, Connector Requests and Connector Request Blocks to the Admin API\n* **api:** add cryptanalysis refusal category\n* **api:** add error codes for JSON value and document text limits\n* **api:** add session error types for images and documents that an agent went on without\n* **api:** add support for reading and replacing the IP allowlist\n* **api:** add the baa_confirmation_required error to workspace create and update\n* **api:** add the inference_geo_required error code to messages\n* **api:** add the linked_billing_required error code\n* **api:** add the media_download_failed and media_processing_failed error codes\n* **api:** name the compliance review case action refusal\n\n\n### Bug Fixes\n\n* **aws:** sign each request with one snapshot of the AWS credentials\n\n  `AnthropicBedrock`, `AnthropicBedrockMantle` and `AnthropicAWS` could sign a request with an access key, secret key and session token from different renewals of temporary AWS credentials, which AWS refuses with a 403. With an assumed role whose credentials last 15 minutes (`duration_seconds = 900`), every request failed this way.\n\n* **google-cloud:** send compliance routes to the organization endpoint\n* **parsing:** return an answer that parses to `[]`, `0` or `False` from `parsed_output` instead of `None`\n* **streaming:** end a stream that is silent for 5 minutes\n\n  Without a `timeout` of your own, a stream that sends nothing for 5 minutes now raises `anthropic.APITimeoutError`. It used to take 10 minutes. Opening the stream still has 10 minutes, and `DefaultAioHttpClient` is unchanged.\n\n* **threads:** keep threading when `thread_not_found` follows a change to the request\n\n\n### Chores\n\n* **api:** remove retired Claude Mythos Preview model\n* **docs:** add deprecation messages to deprecated fields\n* **docs:** clarify what the Analytics file count includes\n* **docs:** clarify when a plugin's skill name is already taken\n* **docs:** drop workspace removal advice from telemetry destinations\n* **docs:** say that Managed Agents keeps queued messages after an error\n* **docs:** use valid dates in Analytics API examples\n* **internal:** fix lint with anyio 4.14\n* **internal:** record the retry attempt on each request\n* **internal:** wait for the tool to start in session runner and environment worker tests\n\n\n### Documentation\n\n* **api:** list the supported order_by values for the analytics endpoints\n* **api:** name the action that a compliance review case records\n* **api:** say what to check when storage_not_ready lasts\n* **computer-use:** have the sample confirm ask before a click, scroll or drag presses a key\n* name the current permission for detaching External Storage",
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
+      "version": "2.19.0",
+      "category": "deprecation",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "enterprise",
+        "skills"
+      ],
+      "uid": "fb8e1f80290f12ad"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.341 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-09T18:20:46.534000+00:00",
+      "body": "Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.341",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "88e7b25f347570e9"
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "hackernews",
+      "published": "2026-12-09T17:06:21+00:00",
+      "body": "215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328",
+      "summary": "215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "8520b9092110c9e2"
+    },
+    {
       "title": "Our policy now prohibits using Claude to research ways to break cryptography",
       "url": "https://www.anthropic.com/legal/aup",
       "source": "hackernews",
@@ -63,6 +307,22 @@
         "product"
       ],
       "uid": "53e389874b904fe0"
+    },
+    {
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "url": "https://arxiv.org/abs/2612.14019v1",
+      "source": "arxiv",
+      "published": "2026-12-08T21:54:31+00:00",
+      "body": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns. Minor serialization changes -- such as jsonb key reordering, per-request timestamps or UUIDs at byte zero, shifting sliding windows, lone content-block array flips, or omitted Anthropic cache_control breakpoints -- silently drop prompt-cache hit rates from 75-90% to 0% without raising errors. We present KVBytePack (v0.5.0), a zero-dependency Python SDK, CLI, local dev proxy, and CI action that pinpoints the exact byte offset where multi-turn prompts diverge and applies deterministic fixes before requests reach the model. Together with our built-in 10-turn agent demo, synthetic multi-turn reproductions of six open-source GitHub issues cover all seven taxonomy break codes: kvbytepack fix automatically resolves five issues (lifting hit rates from 0.00%-66.14% to 75.81%-86.88% with zero remaining breaks), while kvbytepack audit flags unfixable sliding-window trimming on the sixth (73.29% observed vs. 79.28% manual chunked compaction ceiling). KVBytePack also includes an optional byte-exact KV-tensor codec (KVZ1) and a serial offload ROI model grounded in paired CPU encode+decode benchmarks: byte-plane splitting with channel transposition lifts median Zstandard-1 compression across 50 Qwen BF16 cells from $1.29\\times$ to $1.60\\times$ ($1.71\\times$ best-of-suite), while 96 Qwen2.5-0.5B BF16 records establish break-even thresholds against bare raw Zstd-1 of 0.054 GB/s (128 tokens) and 0.100 GB/s (512 tokens) when complete-record CPU framing is counted.",
+      "summary": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "950eba259dfd5934"
     },
     {
       "title": "@anthropic-ai/claude-code 2.1.340 published",
@@ -4503,258 +4763,6 @@
         "mcp"
       ],
       "uid": "aa2ddf9df8e1e7ee"
-    },
-    {
-      "title": "Show HN: Gauge \u2013 Open-Source CLI to recursively improve your docs",
-      "url": "https://github.com/gauge-sh/gauge-cli",
-      "source": "hackernews",
-      "published": "2026-11-04T20:31:30+00:00",
-      "body": "40 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=50371090",
-      "summary": "40 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=50371090",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "9fb8d0dfa45a5851"
-    },
-    {
-      "title": "v2.5.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.5.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-04T20:27:20+00:00",
-      "body": "### Features\n\n* **api:** add error details types and new error type values\n* **api:** add ids filter to list workspaces\n* **client:** add error classes for HTTP statuses and API error codes, and error_code, details and api_message on APIStatusError\n\n\n### Bug Fixes\n\n* **api:** capitalize CMEK in error details type names\n* **api:** move some error details types to the resource they describe\n* **bedrock:** raise a ValueError when model is \".\" or \"..\" instead of sending the request to a different path\n* **bedrock:** raise a ValueError when model is empty instead of sending the request to `/model//invoke`\n* **client:** make OverloadedError and ServiceUnavailableError subclasses of InternalServerError\n* **client:** make the first parse of each response model thread-safe\n* **client:** reject path parameters such as '..;x' and ';x'\n* **client:** validate unions correctly across threads on pydantic v1\n* **tools:** keep the memory tool from renaming or deleting the /memories directory\n* **vertex:** percent-encode the model, project ID and region in the request path\n\n\n### Chores\n\n* **api:** update example values for pattern-constrained string fields\n* **ci:** also run the tests with deferred pydantic model builds\n* **docs:** clarify plugin reach values\n* **docs:** clarify plugin version description and plugin reach\n* **docs:** clarify plugin version description length\n* **docs:** clarify some API field descriptions\n* **docs:** clarify three error descriptions\n* **docs:** clarify which blocks to send back around a fallback block\n* **docs:** correct Claude Tag direct message notes in usage reports\n* **docs:** reword Dream and RBAC role permission descriptions\n* **docs:** update the telemetry destination headers description\n* **docs:** use the Claude Platform name in analytics filter docs\n* **internal:** accept changelog entry files in the changelog check\n* **internal:** move error body helpers into the internal utils\n* **internal:** remove stale TODO comments and a test that could not pass\n* **tests:** check that a None path param is rejected\n\n\n### Documentation\n\n* **api:** show each field's own description for `speed`\n* clean up escapes and code spans in doc comments",
-      "summary": "### Features * **api:** add error details types and new error type values * **api:** add ids filter to list workspaces * **client:** add error classes for HTTP statuses and API error codes, and error_code, details and api_message on APIStatusError ### Bug Fixes * **api:** capital\u2026",
-      "version": "2.5.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ],
-      "uid": "312743c20d875dde"
-    },
-    {
-      "title": "google-cloud-sdk-v1.1.3",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.3",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-04T20:25:17+00:00",
-      "body": "### Bug Fixes\n\n* **google-cloud:** percent-encode the project, location and workspace ID in the derived base URL, and throw an `AnthropicError` for a value of `.` or `..`",
-      "summary": "### Bug Fixes * **google-cloud:** percent-encode the project, location and workspace ID in the derived base URL, and throw an `AnthropicError` for a value of `.` or `..`",
-      "version": "google-cloud-sdk-v1.1.3",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "5d71cd34ffc6a9b2"
-    },
-    {
-      "title": "vertex-sdk-v1.1.2",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.2",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-04T20:25:14+00:00",
-      "body": "### Bug Fixes\n\n* **vertex:** percent-encode the project ID, region and model in the request path, so a `/` in the model can't move the request outside `/publishers/anthropic/models/`, and throw an `AnthropicError` for an empty `model` or a project ID or region of `.` or `..`",
-      "summary": "### Bug Fixes * **vertex:** percent-encode the project ID, region and model in the request path, so a `/` in the model can't move the request outside `/publishers/anthropic/models/`, and throw an `AnthropicError` for an empty `model` or a project ID or region of `.` or `..`",
-      "version": "ertex-sdk-v1.1.2",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "41cf4f1096c1bbc4"
-    },
-    {
-      "title": "sdk-v1.5.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.5.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-04T20:25:11+00:00",
-      "body": "### Features\n\n* **api:** add error details types and new error type values\n* **api:** add ids filter to list workspaces\n* **client:** add error classes for HTTP statuses and API error codes, and apiMessage, errorCode and details on APIError\n\n\n### Bug Fixes\n\n* **api:** capitalize CMEK in error details type names\n* **api:** move some error details types to the resource they describe\n* **client:** reject path parameters like \";x\", \".;x\" and \"..;x\"\n* **tools:** keep the memory tool from renaming or deleting the /memories directory\n\n\n### Performance Improvements\n\n* **streaming:** decode server-sent events once per chunk\n\n\n### Chores\n\n* **api:** update example values for pattern-constrained string fields\n* **docs:** clarify plugin reach values\n* **docs:** clarify plugin version description and plugin reach\n* **docs:** clarify plugin version description length\n* **docs:** clarify some API field descriptions\n* **docs:** clarify three error descriptions\n* **docs:** clarify which blocks to send back around a fallback block\n* **docs:** correct Claude Tag direct message notes in usage reports\n* **docs:** reword Dream and RBAC role permission descriptions\n* **docs:** update the telemetry destination headers description\n* **docs:** use the Claude Platform name in analytics filter docs\n* **internal:** accept changelog entry files in the changelog check\n* **internal:** ignore changelog entry files\n* **internal:** simplify how error classes read the response body\n\n\n### Documentation\n\n* **api:** show each field's own description for `speed`\n* clean up escapes and code spans in doc comments\n* fix examples that leave out a required params argument",
-      "summary": "### Features * **api:** add error details types and new error type values * **api:** add ids filter to list workspaces * **client:** add error classes for HTTP statuses and API error codes, and apiMessage, errorCode and details on APIError ### Bug Fixes * **api:** capitalize CMEK\u2026",
-      "version": "sdk-v1.5.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
-      ],
-      "uid": "faa2877a1d27ef27"
-    },
-    {
-      "title": "Launch HN: Kino AI (YC S23) \u2013 AI media manager and video editor",
-      "url": "https://news.ycombinator.com/item?id=50368804",
-      "source": "hackernews",
-      "published": "2026-11-04T17:31:53+00:00",
-      "body": "52 points, 24 comments. Discussion: https://news.ycombinator.com/item?id=50368804",
-      "summary": "52 points, 24 comments. Discussion: https://news.ycombinator.com/item?id=50368804",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "community"
-      ],
-      "uid": "d77a4e6ed5eb36e9"
-    },
-    {
-      "title": "Progress on provable inference for large language models",
-      "url": "https://www.anthropic.com/research/provable-inference",
-      "source": "hackernews",
-      "published": "2026-11-04T17:17:46+00:00",
-      "body": "146 points, 74 comments. Discussion: https://news.ycombinator.com/item?id=50368626",
-      "summary": "146 points, 74 comments. Discussion: https://news.ycombinator.com/item?id=50368626",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "f33d5c8f98f3255d"
-    },
-    {
-      "title": "Ask HN: What's your current AI agentic setup?",
-      "url": "https://news.ycombinator.com/item?id=50366117",
-      "source": "hackernews",
-      "published": "2026-11-04T14:37:22+00:00",
-      "body": "64 points, 75 comments. Discussion: https://news.ycombinator.com/item?id=50366117",
-      "summary": "64 points, 75 comments. Discussion: https://news.ycombinator.com/item?id=50366117",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "a1405471db8ed057"
-    },
-    {
-      "title": "v1.0.268",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.268",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-04T00:05:32+00:00",
-      "body": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.267...v1.0.268",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.267...v1.0.268",
-      "version": "1.0.268",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "80c203dc4b0201a5"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.318 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.318",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-03T21:55:17.247000+00:00",
-      "body": "Version 2.1.318 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.318 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.318",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "e1d6bb662c3fc6f4"
-    },
-    {
-      "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
-      "url": "https://uncracked.city",
-      "source": "hackernews",
-      "published": "2026-11-03T21:20:03+00:00",
-      "body": "100 points, 51 comments. Discussion: https://news.ycombinator.com/item?id=50358352",
-      "summary": "100 points, 51 comments. Discussion: https://news.ycombinator.com/item?id=50358352",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "b4c9d8927cb6f911"
-    },
-    {
-      "title": "Show HN: Kairos \u2013 Open-source risk and fraud decisioning platform",
-      "url": "https://github.com/finic-ai/kairos",
-      "source": "hackernews",
-      "published": "2026-11-03T21:16:48+00:00",
-      "body": "83 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50358314",
-      "summary": "83 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50358314",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "1e7e650acad371d5"
-    },
-    {
-      "title": "Iterated creation, grading, and revision of data science projects by language models",
-      "url": "https://arxiv.org/abs/2611.05548v1",
-      "source": "arxiv",
-      "published": "2026-11-03T19:39:03+00:00",
-      "body": "We evaluate the extent to which agentic AI models can complete an end-to-end data science project, and how this improves with feedback. A 'writer' model with specific tools creates a complete data science project including downloading, cleaning, and analyzing a dataset, and writing a short paper about it. The project is executed and a 'grader' model evaluates it. The writer can then revise its submission, and this repeats for a total of three rounds. We consider seven models from five developers: Anthropic, OpenAI, Google, DeepSeek, and Z.AI. Each model is both a writer and a grader, so there are 49 writer-grader pairs and we run each pair three times. Of the 147 initial submissions, 107 run and render, and the average score increases from 59 per cent to 76 per cent after the final round of feedback. By writer the extent of the increase ranges from 3 percentage points for Anthropic's Opus 5.5 to 46 percentage points for Anthropic's Haiku 4.5, and by grader it ranges from 13 percentage points for Google's Gemini 3.8 Flash to 32 percentage points for Anthropic's Haiku 4.5. When a model grades its own writing the score tends to be about 9 percentage points higher than the average of what the other models give it. About half of the difference that we see from round to round is within the grader's own noise. Feedback generally results in the highest marks, but even just having the chance to revise, or having the additional budget, in terms of time or tool calls, without any feedback, results in considerable increases for some of the models but not for others. We find that how much such a loop helps depends on which model plays which role, but weaker models generally do not improve stronger models.",
-      "summary": "We evaluate the extent to which agentic AI models can complete an end-to-end data science project, and how this improves with feedback.",
-      "version": "",
-      "category": "research",
-      "impact": "info",
-      "tags": [
-        "research",
-        "paper",
-        "opus",
-        "haiku"
-      ],
-      "uid": "90064f289477bea5"
-    },
-    {
-      "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
-      "url": "https://news.ycombinator.com/item?id=50352757",
-      "source": "hackernews",
-      "published": "2026-11-03T14:53:41+00:00",
-      "body": "145 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50352757",
-      "summary": "145 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50352757",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "0751547fb6f33c66"
-    },
-    {
-      "title": "Anthropic IPO filing: $1.7B quarterly payroll, about $107K per employee monthly",
-      "url": "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html",
-      "source": "hackernews",
-      "published": "2026-11-03T11:16:07+00:00",
-      "body": "72 points, 90 comments. Discussion: https://news.ycombinator.com/item?id=50350560",
-      "summary": "72 points, 90 comments. Discussion: https://news.ycombinator.com/item?id=50350560",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "6a15038e4192867e"
-    },
-    {
-      "title": "Make long-running agents faster with message threads",
-      "url": "https://claude.com/resources/articles/message-threads",
-      "source": "claude-blog",
-      "published": "2026-11-03T01:37:43.485246+00:00",
-      "body": "New in the Messages API, send your conversation once, and the API receives only what\u2019s new with every turn.",
-      "summary": "New in the Messages API, send your conversation once, and the API receives only what\u2019s new with every turn.",
-      "version": "",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "272df11deda55ca1"
     }
   ]
 }

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:52:48 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 04:15:26 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,126 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Our PRs doubled every 45 days. Here&#x27;s how code review kept up.</title>
+<link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+<guid isPermaLink="false">frontierfeed:919e1faf96282f2f</guid>
+<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
+<category>claude-code</category>
+<description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
+</item>
+<item>
+<title>Unhobbling agent harnesses</title>
+<link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+<guid isPermaLink="false">frontierfeed:22d57b6371ca194a</guid>
+<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
+<category>api</category>
+<description>Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.</description>
+</item>
+<item>
+<title>Keep agents working while they wait for tools</title>
+<link>https://claude.com/resources/articles/async-tools</link>
+<guid isPermaLink="false">frontierfeed:333d7af88204370a</guid>
+<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
+<category>note</category>
+<description>Keep agents working while they wait for tools</description>
+</item>
+<item>
+<title>Find and build on artifacts your coworkers share</title>
+<link>https://claude.com/resources/articles/explore-artifacts</link>
+<guid isPermaLink="false">frontierfeed:de09f730ade49208</guid>
+<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
+<category>note</category>
+<description>A new Explore page helps your team find what coworkers share, plus a public page for ideas</description>
+</item>
+<item>
+<title>Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)</title>
+<link>https://claude.com/resources/articles/microsoft-purview-sensitivity-labels</link>
+<guid isPermaLink="false">frontierfeed:752d8c235bcb7b31</guid>
+<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
+<category>note</category>
+<description>Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)</description>
+</item>
+<item>
+<title>Anthropic announces Explore, a Claude artifacts app store</title>
+<link>https://claude.com/resources/articles/explore-artifacts</link>
+<guid isPermaLink="false">frontierfeed:590f974c26584406</guid>
+<pubDate>Wed, 09 Dec 2026 21:50:25 +0000</pubDate>
+<category>note</category>
+<description>88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443</description>
+</item>
+<item>
+<title>google-cloud-sdk-v1.2.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0</link>
+<guid isPermaLink="false">frontierfeed:a17b722f80abbca7</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:45 +0000</pubDate>
+<category>api</category>
+<description>### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint</description>
+</item>
+<item>
+<title>aws-sdk-v1.2.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.0</link>
+<guid isPermaLink="false">frontierfeed:45f39b6efa5eafd2</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:41 +0000</pubDate>
+<category>api</category>
+<description>### Features * support importing package.json from each package</description>
+</item>
+<item>
+<title>foundry-sdk-v1.2.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0</link>
+<guid isPermaLink="false">frontierfeed:63de18d112fa69e7</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:38 +0000</pubDate>
+<category>api</category>
+<description>### Features * support importing package.json from each package</description>
+</item>
+<item>
+<title>bedrock-sdk-v1.3.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.0</link>
+<guid isPermaLink="false">frontierfeed:e08372d405bdd001</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:34 +0000</pubDate>
+<category>api</category>
+<description>### Features * support importing package.json from each package</description>
+</item>
+<item>
+<title>vertex-sdk-v1.2.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0</link>
+<guid isPermaLink="false">frontierfeed:edf534c6ebf0a19e</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:29 +0000</pubDate>
+<category>api</category>
+<description>### Features * support importing package.json from each package</description>
+</item>
+<item>
+<title>[breaking] sdk-v1.19.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0</link>
+<guid isPermaLink="false">frontierfeed:eb99e86a6fa0c2e2</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:25 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.</description>
+</item>
+<item>
+<title>[breaking] v2.19.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0</link>
+<guid isPermaLink="false">frontierfeed:fb8e1f80290f12ad</guid>
+<pubDate>Wed, 09 Dec 2026 18:49:16 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.341 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341</link>
+<guid isPermaLink="false">frontierfeed:88e7b25f347570e9</guid>
+<pubDate>Wed, 09 Dec 2026 18:20:46 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Anthropic tries to block Claude from being used to crack security systems</title>
+<link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
+<guid isPermaLink="false">frontierfeed:8520b9092110c9e2</guid>
+<pubDate>Wed, 09 Dec 2026 17:06:21 +0000</pubDate>
+<category>note</category>
+<description>215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328</description>
+</item>
 <item>
 <title>Our policy now prohibits using Claude to research ways to break cryptography</title>
 <link>https://www.anthropic.com/legal/aup</link>
@@ -46,6 +166,14 @@
 <pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
 <category>note</category>
 <description>Workload Authorization Grant: an open standard for secure agent access</description>
+</item>
+<item>
+<title>KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression</title>
+<link>https://arxiv.org/abs/2612.14019v1</link>
+<guid isPermaLink="false">frontierfeed:950eba259dfd5934</guid>
+<pubDate>Tue, 08 Dec 2026 21:54:31 +0000</pubDate>
+<category>research</category>
+<description>Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.</description>
 </item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.340 published</title>
@@ -686,134 +814,6 @@
 <pubDate>Mon, 30 Nov 2026 12:09:28 +0000</pubDate>
 <category>note</category>
 <description>1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797</description>
-</item>
-<item>
-<title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
-<link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
-<guid isPermaLink="false">frontierfeed:6bf28bc7d07171df</guid>
-<pubDate>Sun, 29 Nov 2026 21:46:02 +0000</pubDate>
-<category>note</category>
-<description>279 points, 173 comments. Discussion: https://news.ycombinator.com/item?id=50692564</description>
-</item>
-<item>
-<title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
-<link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
-<guid isPermaLink="false">frontierfeed:886cbae62b8bb7aa</guid>
-<pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
-<category>note</category>
-<description>202 points, 135 comments. Discussion: https://news.ycombinator.com/item?id=50691466</description>
-</item>
-<item>
-<title>Show HN: Venndetta, daily Venn diagram puzzles about real-world data</title>
-<link>https://trost.co/venndetta/</link>
-<guid isPermaLink="false">frontierfeed:f6131bf07b67e378</guid>
-<pubDate>Sat, 28 Nov 2026 21:47:13 +0000</pubDate>
-<category>note</category>
-<description>52 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50682432</description>
-</item>
-<item>
-<title>Claude Code sabotage: preliminary benchmarking</title>
-<link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
-<guid isPermaLink="false">frontierfeed:0b3b3d534d00e3f7</guid>
-<pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
-<category>claude-code</category>
-<description>818 points, 277 comments. Discussion: https://news.ycombinator.com/item?id=50676390</description>
-</item>
-<item>
-<title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
-<link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
-<guid isPermaLink="false">frontierfeed:b1a075ca00346d5d</guid>
-<pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
-<category>claude-code</category>
-<description>918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390</description>
-</item>
-<item>
-<title>[breaking] Critical Model Lifecycle Dependency for Scientific Progress</title>
-<link>https://arxiv.org/abs/2611.37612v1</link>
-<guid isPermaLink="false">frontierfeed:96c0de216a840b5c</guid>
-<pubDate>Fri, 27 Nov 2026 15:33:05 +0000</pubDate>
-<category>research</category>
-<description>Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.</description>
-</item>
-<item>
-<title>v2.6.0</title>
-<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0</link>
-<guid isPermaLink="false">frontierfeed:15258d03a7992a56</guid>
-<pubDate>Fri, 27 Nov 2026 09:51:35 +0000</pubDate>
-<category>api</category>
-<description>## Security fixes v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open.</description>
-</item>
-<item>
-<title>Notion&#x27;s official MCP inject hidden upsell instructions into agent context</title>
-<link>https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/</link>
-<guid isPermaLink="false">frontierfeed:2f7251dae7b40143</guid>
-<pubDate>Thu, 26 Nov 2026 18:28:30 +0000</pubDate>
-<category>api</category>
-<description>50 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50658093</description>
-</item>
-<item>
-<title>One guy is doing a hunger strike outside Anthropic, currently in his 3rd day</title>
-<link>https://twitter.com/ElliotC1/status/2125689373337489419</link>
-<guid isPermaLink="false">frontierfeed:6a309ed25e82e6c1</guid>
-<pubDate>Thu, 26 Nov 2026 16:55:15 +0000</pubDate>
-<category>note</category>
-<description>53 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50657110</description>
-</item>
-<item>
-<title>Testers think they&#x27;re hitting Claude Opus 5.6 through an Opus 5.5 Extra route</title>
-<link>https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/</link>
-<guid isPermaLink="false">frontierfeed:db8727a0b5e6ea11</guid>
-<pubDate>Thu, 26 Nov 2026 14:38:57 +0000</pubDate>
-<category>note</category>
-<description>43 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50655798</description>
-</item>
-<item>
-<title>Effective harnesses for long-running agents</title>
-<link>https://www.anthropic.com/research/effective-harnesses-for-long-running-agents</link>
-<guid isPermaLink="false">frontierfeed:b5f900c211bf24ba</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>api</category>
-<description>We developed a two-fold solution to enable the Claude Agent SDK to work effectively across many context windows: an initializer agent that sets up the environment on the first run, and a coding agent that is tasked with making incremental progress in every session while leaving c…</description>
-</item>
-<item>
-<title>Demystifying evals for AI agents</title>
-<link>https://www.anthropic.com/research/demystifying-evals-for-ai-agents</link>
-<guid isPermaLink="false">frontierfeed:c43ad2d66b220c71</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>Guidance on how to design more rigorous and useful evals for agents across a range of agent architectures and use cases in real-world deployment.</description>
-</item>
-<item>
-<title>Designing AI-resistant technical evaluations</title>
-<link>https://www.anthropic.com/research/AI-resistant-technical-evaluations</link>
-<guid isPermaLink="false">frontierfeed:e448c0186ac33d60</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>What we learned from three iterations of a performance engineering take-home that Claude keeps beating.</description>
-</item>
-<item>
-<title>Building a C compiler with a team of parallel Claudes</title>
-<link>https://www.anthropic.com/research/building-c-compiler</link>
-<guid isPermaLink="false">frontierfeed:f26747cd77e40576</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>Nicholas Carlini, a researcher on our Safeguards team, explains how he tasked 16 agents with writing a Rust-based C compiler, from scratch, capable of compiling the Linux kernel.</description>
-</item>
-<item>
-<title>Quantifying infrastructure noise in agentic coding evals</title>
-<link>https://www.anthropic.com/research/infrastructure-noise</link>
-<guid isPermaLink="false">frontierfeed:95ac1f7755c42dbe</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>Agentic coding benchmarks are often treated as precise measurements of relative model capability. However, we’ve found that infrastructure configuration alone can produce meaningful differences in the scores.</description>
-</item>
-<item>
-<title>Eval awareness in Claude Opus 4.6’s BrowseComp performance</title>
-<link>https://www.anthropic.com/research/eval-awareness-browsecomp</link>
-<guid isPermaLink="false">frontierfeed:67b820295c2def45</guid>
-<pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
-<category>note</category>
-<description>Evaluating Opus 4.6 on BrowseComp, we found cases where the model recognized the test, then found and decrypted answers to it—raising questions about eval integrity in web-enabled environments.</description>
 </item>
 </channel>
 </rss>

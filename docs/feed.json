@@ -9,6 +9,220 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:919e1faf96282f2f",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "summary": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "content_text": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+      "date_published": "2026-12-10T04:15:14.558930+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:22d57b6371ca194a",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "title": "Unhobbling agent harnesses",
+      "summary": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+      "content_text": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+      "date_published": "2026-12-10T04:15:14.558893+00:00",
+      "tags": [
+        "api",
+        "info",
+        "official",
+        "product",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:333d7af88204370a",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "title": "Keep agents working while they wait for tools",
+      "summary": "Keep agents working while they wait for tools",
+      "content_text": "Keep agents working while they wait for tools",
+      "date_published": "2026-12-10T04:15:14.558875+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:de09f730ade49208",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "title": "Find and build on artifacts your coworkers share",
+      "summary": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "content_text": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "date_published": "2026-12-10T04:15:14.558854+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:752d8c235bcb7b31",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "summary": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "content_text": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "date_published": "2026-12-10T04:15:14.558811+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:590f974c26584406",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "summary": "88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443",
+      "content_text": "88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443",
+      "date_published": "2026-12-09T21:50:25+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:a17b722f80abbca7",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
+      "title": "google-cloud-sdk-v1.2.0",
+      "summary": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
+      "content_text": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
+      "date_published": "2026-12-09T18:49:45+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:45f39b6efa5eafd2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.0",
+      "title": "aws-sdk-v1.2.0",
+      "summary": "### Features * support importing package.json from each package",
+      "content_text": "### Features * support importing package.json from each package",
+      "date_published": "2026-12-09T18:49:41+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:63de18d112fa69e7",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0",
+      "title": "foundry-sdk-v1.2.0",
+      "summary": "### Features * support importing package.json from each package",
+      "content_text": "### Features * support importing package.json from each package",
+      "date_published": "2026-12-09T18:49:38+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:e08372d405bdd001",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.0",
+      "title": "bedrock-sdk-v1.3.0",
+      "summary": "### Features * support importing package.json from each package",
+      "content_text": "### Features * support importing package.json from each package",
+      "date_published": "2026-12-09T18:49:34+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:edf534c6ebf0a19e",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
+      "title": "vertex-sdk-v1.2.0",
+      "summary": "### Features * support importing package.json from each package",
+      "content_text": "### Features * support importing package.json from each package",
+      "date_published": "2026-12-09T18:49:29+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:eb99e86a6fa0c2e2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
+      "title": "sdk-v1.19.0",
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
+      "content_text": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
+      "date_published": "2026-12-09T18:49:25+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:fb8e1f80290f12ad",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "title": "v2.19.0",
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
+      "content_text": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
+      "date_published": "2026-12-09T18:49:16+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-python",
+        "enterprise",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:88e7b25f347570e9",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341",
+      "title": "@anthropic-ai/claude-code 2.1.341 published",
+      "summary": "Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-09T18:20:46.534000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:8520b9092110c9e2",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "summary": "215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328",
+      "content_text": "215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328",
+      "date_published": "2026-12-09T17:06:21+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:40ff4ed363a809aa",
       "url": "https://www.anthropic.com/legal/aup",
       "title": "Our policy now prohibits using Claude to research ways to break cryptography",
@@ -62,6 +276,20 @@
         "info",
         "official",
         "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:950eba259dfd5934",
+      "url": "https://arxiv.org/abs/2612.14019v1",
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "summary": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.",
+      "content_text": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.",
+      "date_published": "2026-12-08T21:54:31+00:00",
+      "tags": [
+        "research",
+        "info",
+        "research",
+        "paper"
       ]
     },
     {
@@ -1169,226 +1397,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:6bf28bc7d07171df",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "summary": "279 points, 173 comments. Discussion: https://news.ycombinator.com/item?id=50692564",
-      "content_text": "279 points, 173 comments. Discussion: https://news.ycombinator.com/item?id=50692564",
-      "date_published": "2026-11-29T21:46:02+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:886cbae62b8bb7aa",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "summary": "202 points, 135 comments. Discussion: https://news.ycombinator.com/item?id=50691466",
-      "content_text": "202 points, 135 comments. Discussion: https://news.ycombinator.com/item?id=50691466",
-      "date_published": "2026-11-29T19:54:02+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:f6131bf07b67e378",
-      "url": "https://trost.co/venndetta/",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "summary": "52 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50682432",
-      "content_text": "52 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50682432",
-      "date_published": "2026-11-28T21:47:13+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:0b3b3d534d00e3f7",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "summary": "818 points, 277 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
-      "content_text": "818 points, 277 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
-      "date_published": "2026-11-28T10:37:40+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:b1a075ca00346d5d",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
-      "content_text": "918 points, 354 comments. Discussion: https://news.ycombinator.com/item?id=50676390",
-      "date_published": "2026-11-28T10:37:40+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:96c0de216a840b5c",
-      "url": "https://arxiv.org/abs/2611.37612v1",
-      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
-      "summary": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.",
-      "content_text": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.",
-      "date_published": "2026-11-27T15:33:05+00:00",
-      "tags": [
-        "research",
-        "breaking",
-        "research",
-        "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:15258d03a7992a56",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
-      "title": "v2.6.0",
-      "summary": "## Security fixes v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open.",
-      "content_text": "## Security fixes v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open.",
-      "date_published": "2026-11-27T09:51:35+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "servers",
-        "mcp"
-      ]
-    },
-    {
-      "id": "frontierfeed:2f7251dae7b40143",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
-      "title": "Notion's official MCP inject hidden upsell instructions into agent context",
-      "summary": "50 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50658093",
-      "content_text": "50 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50658093",
-      "date_published": "2026-11-26T18:28:30+00:00",
-      "tags": [
-        "api",
-        "info",
-        "community",
-        "mcp"
-      ]
-    },
-    {
-      "id": "frontierfeed:6a309ed25e82e6c1",
-      "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-      "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-      "summary": "53 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50657110",
-      "content_text": "53 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50657110",
-      "date_published": "2026-11-26T16:55:15+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:db8727a0b5e6ea11",
-      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-      "title": "Testers think they're hitting Claude Opus 5.6 through an Opus 5.5 Extra route",
-      "summary": "43 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50655798",
-      "content_text": "43 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50655798",
-      "date_published": "2026-11-26T14:38:57+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community",
-        "opus"
-      ]
-    },
-    {
-      "id": "frontierfeed:b5f900c211bf24ba",
-      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
-      "title": "Effective harnesses for long-running agents",
-      "summary": "We developed a two-fold solution to enable the Claude Agent SDK to work effectively across many context windows: an initializer agent that sets up the environment on the first run, and a coding agent that is tasked with making incremental progress in every session while leaving c…",
-      "content_text": "We developed a two-fold solution to enable the Claude Agent SDK to work effectively across many context windows: an initializer agent that sets up the environment on the first run, and a coding agent that is tasked with making incremental progress in every session while leaving c…",
-      "date_published": "2026-11-26T00:27:33.211036+00:00",
-      "tags": [
-        "api",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:c43ad2d66b220c71",
-      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
-      "title": "Demystifying evals for AI agents",
-      "summary": "Guidance on how to design more rigorous and useful evals for agents across a range of agent architectures and use cases in real-world deployment.",
-      "content_text": "Guidance on how to design more rigorous and useful evals for agents across a range of agent architectures and use cases in real-world deployment.",
-      "date_published": "2026-11-26T00:27:33.211020+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:e448c0186ac33d60",
-      "url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
-      "title": "Designing AI-resistant technical evaluations",
-      "summary": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
-      "content_text": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
-      "date_published": "2026-11-26T00:27:33.211004+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:f26747cd77e40576",
-      "url": "https://www.anthropic.com/research/building-c-compiler",
-      "title": "Building a C compiler with a team of parallel Claudes",
-      "summary": "Nicholas Carlini, a researcher on our Safeguards team, explains how he tasked 16 agents with writing a Rust-based C compiler, from scratch, capable of compiling the Linux kernel.",
-      "content_text": "Nicholas Carlini, a researcher on our Safeguards team, explains how he tasked 16 agents with writing a Rust-based C compiler, from scratch, capable of compiling the Linux kernel.",
-      "date_published": "2026-11-26T00:27:33.210988+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:95ac1f7755c42dbe",
-      "url": "https://www.anthropic.com/research/infrastructure-noise",
-      "title": "Quantifying infrastructure noise in agentic coding evals",
-      "summary": "Agentic coding benchmarks are often treated as precise measurements of relative model capability. However, we’ve found that infrastructure configuration alone can produce meaningful differences in the scores.",
-      "content_text": "Agentic coding benchmarks are often treated as precise measurements of relative model capability. However, we’ve found that infrastructure configuration alone can produce meaningful differences in the scores.",
-      "date_published": "2026-11-26T00:27:33.210972+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering"
-      ]
-    },
-    {
-      "id": "frontierfeed:67b820295c2def45",
-      "url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
-      "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance",
-      "summary": "Evaluating Opus 4.6 on BrowseComp, we found cases where the model recognized the test, then found and decrypted answers to it—raising questions about eval integrity in web-enabled environments.",
-      "content_text": "Evaluating Opus 4.6 on BrowseComp, we found cases where the model recognized the test, then found and decrypted answers to it—raising questions about eval integrity in web-enabled environments.",
-      "date_published": "2026-11-26T00:27:33.210956+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "engineering",
-        "opus"
       ]
     }
   ]
