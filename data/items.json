@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "source": "claude-blog",
+      "published": "2026-12-10T19:52:57.632816+00:00",
+      "body": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of \u201cmulti-human systems.\u201d",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of \u201cmulti-human systems.\u201d",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "a0fc28bd1d0cca26"
+    },
+    {
+      "title": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "claude-blog",
+      "published": "2026-12-10T19:52:57.632775+00:00",
+      "body": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "summary": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "e9555b20a312ea42"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.345 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.345",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-10T19:01:30.239000+00:00",
+      "body": "Version 2.1.345 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.345 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.345",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "5b8c4c017470c022"
+    },
+    {
+      "title": "sdk-v1.20.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-10T18:11:12+00:00",
+      "body": "### Features\n\n* **api:** add claude.ai Project filtering and grouping to the usage and cost reports\n* **api:** add delivery_health.traces to beta telemetry destinations\n* **api:** add Project tag filtering and grouping to the usage and cost reports\n* **api:** add support for Project tags in the Admin API\n\n\n### Bug Fixes\n\n* **client:** apply the request timeout to reading the response body\n* **client:** record the created resource's ID on spans for union responses\n* **credentials:** use `fetchOptions` for token requests\n\n  A proxy or certificate set in `fetchOptions` now also applies when the client signs in with workload identity federation or a profile.\n\n* **middleware:** include the request in errors from streams that ctx.parse() returns\n\n\n### Chores\n\n* **docs:** clarify plugin usage and unified chat counts in analytics\n* **docs:** correct the descriptions of plugin warnings and `reach`\n\n  A warning in a marketplace validation report can be a note that leaves nothing out of the plugin. The descriptions no longer say that every warning is something left out.\n\n  A shell command marked with `!` in the text of a plugin's skills or commands can make the plugin's `reach` `privileged`. The description of `reach` now says so.\n\n* **docs:** simplify descriptions of analytics counts\n* **docs:** state the 456-day limit on how far back usage reports can start\n* **internal:** fix a test that fails on some random data\n* **internal:** support per-branch baselines in breaking change detection\n* **internal:** tell reviewers how public names are cased\n\n\n### Documentation\n\n* **api:** clarify when linked_billing_required is returned",
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje\u2026",
+      "version": "sdk-v1.20.0",
+      "category": "pricing",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise",
+        "skills"
+      ],
+      "uid": "ec37677ee12573b5"
+    },
+    {
+      "title": "v2.20.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-10T18:10:09+00:00",
+      "body": "### Features\n\n* **api:** add claude.ai Project filtering and grouping to the usage and cost reports\n* **api:** add delivery_health.traces to beta telemetry destinations\n* **api:** add Project tag filtering and grouping to the usage and cost reports\n* **api:** add support for Project tags in the Admin API\n\n\n### Bug Fixes\n\n* **client:** record the created resource's ID on spans for union responses\n\n\n### Chores\n\n* **docs:** clarify plugin usage and unified chat counts in analytics\n* **docs:** correct the descriptions of plugin warnings and `reach`\n\n  A warning in a marketplace validation report can be a note that leaves nothing out of the plugin. The descriptions no longer say that every warning is something left out.\n\n  A shell command marked with `!` in the text of a plugin's skills or commands can make the plugin's `reach` `privileged`. The description of `reach` now says so.\n\n* **docs:** simplify descriptions of analytics counts\n* **docs:** state the 456-day limit on how far back usage reports can start\n* **internal:** stop ten tests from failing at random\n* **internal:** support per-branch baselines in breaking change detection\n* **internal:** tell reviewers how public names are cased\n\n\n### Documentation\n\n* **api:** clarify when linked_billing_required is returned",
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje\u2026",
+      "version": "2.20.0",
+      "category": "pricing",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "enterprise",
+        "skills"
+      ],
+      "uid": "e363d69024aaa0d7"
+    },
+    {
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "source": "hackernews",
+      "published": "2026-12-10T17:04:23+00:00",
+      "body": "83 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50840859",
+      "summary": "83 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50840859",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "b1e3feb4b7554123"
+    },
+    {
       "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
       "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
       "source": "claude-blog",
@@ -214,6 +313,21 @@
       "uid": "fb8e1f80290f12ad"
     },
     {
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "hackernews",
+      "published": "2026-12-09T18:43:50+00:00",
+      "body": "1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766",
+      "summary": "1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "8964f535dfd75fcc"
+    },
+    {
       "title": "@anthropic-ai/claude-code 2.1.341 published",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341",
       "source": "npm:@anthropic-ai/claude-code",
@@ -228,6 +342,22 @@
         "npm"
       ],
       "uid": "88e7b25f347570e9"
+    },
+    {
+      "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+      "url": "https://arxiv.org/abs/2612.15368v1",
+      "source": "arxiv",
+      "published": "2026-12-09T17:46:31+00:00",
+      "body": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and 164.3M proof-premise records). We construct frozen whole-paper splits (train, val, test, and live-audited open_conjectures) with full provenance, domain, hop-depth, difficulty, and uniform sorry/axiom taint tags, releasing both a strictly leak-free training graph and a complete research graph. Over this hypergraph, we study controlled topological dependency-cone supervised fine-tuning on Qwen3-8B under a four-stage canonical Lean 4 kernel and declaration-signature verification gate, demonstrating substantial multi-hop composition gains over flat supervision without degrading bare no-premise proving, alongside a leak-free interactive hypergraph tool interface for active lemma extraction.",
+      "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into\u2026",
+      "version": "",
+      "category": "research",
+      "impact": "feature",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "e18bdf00f7fecf86"
     },
     {
       "title": "Anthropic tries to block Claude from being used to crack security systems",
@@ -4635,134 +4765,6 @@
         "community"
       ],
       "uid": "1fd7d9e10a2cacc2"
-    },
-    {
-      "title": "Claude Code sends your email address to websites",
-      "url": "https://github.com/anthropics/claude-code/issues/107757",
-      "source": "hackernews",
-      "published": "2026-11-05T22:17:15+00:00",
-      "body": "340 points, 102 comments. Discussion: https://news.ycombinator.com/item?id=50385272",
-      "summary": "340 points, 102 comments. Discussion: https://news.ycombinator.com/item?id=50385272",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "3cecccc92a729ca3"
-    },
-    {
-      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
-      "source": "hackernews",
-      "published": "2026-11-05T20:16:19+00:00",
-      "body": "44 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=50383902",
-      "summary": "44 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=50383902",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "89a8510083fdc0ef"
-    },
-    {
-      "title": "sdk-v1.6.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.6.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-05T19:00:33+00:00",
-      "body": "### Features\n\n* **api:** add error code for ramp limit errors\n* **api:** add error codes for External Key validation failures\n* **api:** add support for signing organization members out everywhere\n\n\n### Bug Fixes\n\n* **client:** set the name of each error to its class name\n* **client:** set the name of WorkloadIdentityError\n\n\n### Chores\n\n* **docs:** describe the type and message of API errors\n* **internal:** generate the OpenTelemetry span attribute tables\n* **internal:** tell contributors when a runtime type check belongs\n\n\n### Documentation\n\n* add the rules the SDKs share to CLAUDE.md\n* **client:** describe the type, message, code and details of API errors\n* **client:** list each method's errors without their descriptions",
-      "summary": "### Features * **api:** add error code for ramp limit errors * **api:** add error codes for External Key validation failures * **api:** add support for signing organization members out everywhere ### Bug Fixes * **client:** set the name of each error to its class name * **client:\u2026",
-      "version": "sdk-v1.6.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "a5ad334108deaa12"
-    },
-    {
-      "title": "v2.6.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.6.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-05T18:58:47+00:00",
-      "body": "### Features\n\n* **api:** add error code for ramp limit errors\n* **api:** add error codes for External Key validation failures\n* **api:** add support for signing organization members out everywhere\n\n\n### Bug Fixes\n\n* **bedrock,vertex:** raise error-code and status exception classes on platform clients\n* **bedrock:** keep a custom http_client and aws_profile on copies made with copy and with_options\n\n\n### Chores\n\n* **client:** stop recording sampling parameters on OpenTelemetry spans\n* **docs:** describe the type and message of API errors\n* **internal:** define the status error mapping once on the base client\n* **internal:** tell contributors when a runtime type check belongs\n* **tests:** remove ambient ANTHROPIC_ and AWS_ variables before the tests run\n\n\n### Documentation\n\n* **client:** describe the type, message, code and details of API errors\n* **client:** list each method's errors without their descriptions",
-      "summary": "### Features * **api:** add error code for ramp limit errors * **api:** add error codes for External Key validation failures * **api:** add support for signing organization members out everywhere ### Bug Fixes * **bedrock,vertex:** raise error-code and status exception classes on\u2026",
-      "version": "2.6.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python"
-      ],
-      "uid": "41f0d0eab971d074"
-    },
-    {
-      "title": "More visibility and control over Claude Enterprise for security teams",
-      "url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
-      "source": "claude-blog",
-      "published": "2026-11-05T18:47:52.446424+00:00",
-      "body": "Claude Enterprise has new security and admin features, including a security center, generally available inference hooks, centralized management, and additional access controls.",
-      "summary": "Claude Enterprise has new security and admin features, including a security center, generally available inference hooks, centralized management, and additional access controls.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "enterprise"
-      ],
-      "uid": "7f969121c3bd5bf3"
-    },
-    {
-      "title": "Introducing Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "source": "claude-blog",
-      "published": "2026-11-05T18:47:52.446352+00:00",
-      "body": "Ask Claude about your money and get straight answers from the accounts you connect.",
-      "summary": "Ask Claude about your money and get straight answers from the accounts you connect.",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "8bb6e44c56c39a4d"
-    },
-    {
-      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
-      "url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
-      "source": "claude-blog",
-      "published": "2026-11-04T21:55:36.607039+00:00",
-      "body": "New agents and products for security, productivity, and creative work on Claude Marketplace",
-      "summary": "New agents and products for security, productivity, and creative work on Claude Marketplace",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "ee55211ffc7d32f3"
-    },
-    {
-      "title": "v2.3.0",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0",
-      "source": "github:modelcontextprotocol/servers",
-      "published": "2026-11-04T21:28:41+00:00",
-      "body": "## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.2.1` | npm | **published** |\r\n| `@modelcontextprotocol/server-filesystem` | `2.2.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.1.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.1.1` | npm | **published** |\r\n| `mcp-server-fetch` | `2026.11.4` | PyPI | **published** |\r\n| `mcp-server-git` | `2026.11.4` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.11.4` | PyPI | **published** |\r\n\r\nRelease ledger: [v2/chore/5425-release-v2.3.0](https://claude.ai/artifact/TqFXVNLvtAszdLJ1xE77ew)\r\n\r\n## @modelcontextprotocol/server-everything 2.2.1\r\n\r\n### What's Changed\r\n\r\n* test(everything): check every registered tool carries all four annotation hints by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5347\r\n* fix(everything): name resource-prompt's allowed argument values by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5350\r\n* everything: build the Docker image from the workspace lockfile, with a Streamable HTTP mode by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5382\r\n* feat(everything): add a resource collection example by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5365\r\n* fix(everything): stop a cancelled long-running operation by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5396\r\n* feat(everything): light and dark themed icons on every primitive by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5389\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5401\r\n* fix(everything): give gzip-file-as-resource's resource the resource icons by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5436\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5437\r\n* Release v2.3.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5430\r\n\r\n## @modelcontextprotocol/server-filesystem 2.2.0\r\n\r\n### What's Changed\r\n\r\n* test(filesystem): give the real HFS+ volume test an explicit timeout by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5344\r\n* chore(filesystem): remove the unused glob dependency by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5351\r\n* feat(filesystem): set idempotentHint and destructiveHint on the read-only tools by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5353\r\n* fix(filesystem): return no lines for read_text_file head/tail 0 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5377\r\n* fix(filesystem): show an unstattable entry's size as unknown in list_directory_with_sizes by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5378\r\n* fix(filesystem): name the subdirectories search_files could not read by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5355\r\n* fix(filesystem): say search_files matches names, not contents by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5367\r\n* fix(filesystem): report a dangling symlink as broken, not as a missing parent by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5380\r\n* fix(filesystem): do not trim an allowed directory's name after realpath by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5383\r\n* fix(filesystem): expand ~\\ to the home directory on Windows by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5384\r\n* feat(filesystem): add an append_file tool by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5376\r\n* feat(filesystem): add a copy_file tool by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5385\r\n* feat(filesystem): add an optional depth to directory_tree by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5388\r\n* feat(filesystem): expose files as resources through a file:// template by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5368\r\n* feat(filesystem): show the closest file lines when an edit_file edit has no match by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5379\r\n* feat(filesystem): add a --read-only mode that serves only read tools by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5359\r\n* feat(filesystem): log the effective allowed directories and their source by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5390\r\n* feat(filesystem): add --confine-roots to keep client Roots inside the command-line directories by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5395\r\n* fix(filesystem): move minimatch to ^11.0.4 for GHSA-g3hv-75wg-m249 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5426\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5401\r\n* Release v2.3.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5430\r\n\r\n## @modelcontextprotocol/server-memory 2.1.0\r\n\r\n### What's Changed\r\n\r\n* docs(memory): state the search_nodes query length limit by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5381\r\n* feat(memory): say when to use search_nodes and open_nodes by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5393\r\n* feat(memory): add lightweight read modes to the read tools by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5394\r\n* fix(memory): store an observation repeated in one add_observations call once by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5357\r\n* feat(memory): declare idempotentHint on create_entities, create_relations and add_observations by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5349\r\n* feat(memory): warn when the memory file is inside node_modules, and document a durable MEMORY_FILE_PATH by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5362\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5401\r\n* Release v2.3.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5430\r\n\r\n## @modelcontextprotocol/server-sequential-thinking 2.1.1\r\n\r\n### What's Changed\r\n\r\n* chore(sequentialthinking): remove the unused yargs dependency by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5352\r\n* docs(sequentialthinking): name the tool sequentialthinking in the README by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5356\r\n* fix(sequentialthinking): draw a multi-line thought one row per line by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5361\r\n* feat(sequentialthinking): trim the tool description to fit 1024 characters by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5374\r\n* fix(sequentialthinking): cap the thought history each connection keeps by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5397\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5401\r\n* fix(sequentialthinking): bound the stderr thought box by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5435\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5437\r\n* Release v2.3.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5430\r\n\r\n## mcp-server-fetch 2026.11.4\r\n\r\n### What's Changed\r\n\r\n* fix(fetch): run Readability.js under a bounded subprocess, off the event loop and stdout by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5391\r\n* feat(fetch): open the simplified",
-      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.2.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.2.0` | npm | **published** | | `@modelcontextprotocol/server-mem\u2026",
-      "version": "2.3.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "servers",
-        "mcp"
-      ],
-      "uid": "aa2ddf9df8e1e7ee"
     }
   ]
 }

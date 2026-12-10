@@ -9,6 +9,93 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:a0fc28bd1d0cca26",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "title": "The political economy of multi-agent governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "content_text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "date_published": "2026-12-10T19:52:57.632816+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:e9555b20a312ea42",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "title": "Work has a new rhythm with Claude Duet",
+      "summary": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "content_text": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "date_published": "2026-12-10T19:52:57.632775+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:5b8c4c017470c022",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.345",
+      "title": "@anthropic-ai/claude-code 2.1.345 published",
+      "summary": "Version 2.1.345 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.345 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-10T19:01:30.239000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:ec37677ee12573b5",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
+      "title": "sdk-v1.20.0",
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…",
+      "content_text": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…",
+      "date_published": "2026-12-10T18:11:12+00:00",
+      "tags": [
+        "pricing",
+        "breaking",
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:e363d69024aaa0d7",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+      "title": "v2.20.0",
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…",
+      "content_text": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…",
+      "date_published": "2026-12-10T18:10:09+00:00",
+      "tags": [
+        "pricing",
+        "breaking",
+        "release",
+        "anthropic-sdk-python",
+        "enterprise",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:b1e3feb4b7554123",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "title": "What 490k people told Anthropic they want from AI",
+      "summary": "83 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50840859",
+      "content_text": "83 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50840859",
+      "date_published": "2026-12-10T17:04:23+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:919e1faf96282f2f",
       "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
       "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
@@ -196,6 +283,19 @@
       ]
     },
     {
+      "id": "frontierfeed:8964f535dfd75fcc",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "summary": "1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766",
+      "content_text": "1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766",
+      "date_published": "2026-12-09T18:43:50+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:88e7b25f347570e9",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341",
       "title": "@anthropic-ai/claude-code 2.1.341 published",
@@ -207,6 +307,20 @@
         "fix",
         "release",
         "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:e18bdf00f7fecf86",
+      "url": "https://arxiv.org/abs/2612.15368v1",
+      "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+      "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into…",
+      "content_text": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into…",
+      "date_published": "2026-12-09T17:46:31+00:00",
+      "tags": [
+        "research",
+        "feature",
+        "research",
+        "paper"
       ]
     },
     {
@@ -1292,111 +1406,6 @@
         "anthropic-sdk-python",
         "sonnet",
         "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:5312215ba1631717",
-      "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
-      "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
-      "summary": "47 points, 16 comments. Discussion: https://news.ycombinator.com/item?id=50704827",
-      "content_text": "47 points, 16 comments. Discussion: https://news.ycombinator.com/item?id=50704827",
-      "date_published": "2026-11-30T19:30:21+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:c57efd2e60a2f16a",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.333",
-      "title": "@anthropic-ai/claude-code 2.1.333 published",
-      "summary": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-11-30T19:04:51.467000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:2df80141eaf9e206",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
-      "summary": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
-      "content_text": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
-      "date_published": "2026-11-30T18:46:45+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:9c2572beb8a3ae9e",
-      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "summary": "49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803",
-      "content_text": "49 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50702803",
-      "date_published": "2026-11-30T17:23:22+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:739b3abe81145d6c",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "summary": "522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
-      "content_text": "522 points, 710 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
-      "date_published": "2026-11-30T15:41:36+00:00",
-      "tags": [
-        "research",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:57643b9b7815b718",
-      "url": "https://scottaaronson.blog/?p=10405",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "summary": "559 points, 775 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
-      "content_text": "559 points, 775 comments. Discussion: https://news.ycombinator.com/item?id=50701252",
-      "date_published": "2026-11-30T15:41:36+00:00",
-      "tags": [
-        "research",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:df16dca5ec2fd303",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "title": "We Must Pace the Frontier, Part 2",
-      "summary": "372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609",
-      "content_text": "372 points, 769 comments. Discussion: https://news.ycombinator.com/item?id=50699609",
-      "date_published": "2026-11-30T13:35:52+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:f6309393092f613d",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "summary": "1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797",
-      "content_text": "1033 points, 348 comments. Discussion: https://news.ycombinator.com/item?id=50698797",
-      "date_published": "2026-11-30T12:09:28+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
       ]
     }
   ]
