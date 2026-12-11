@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "anthropic-news",
+      "published": "2026-12-11T10:20:35.321115+00:00",
+      "body": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "summary": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "3199f588949a0986"
+    },
+    {
+      "title": "v2.8.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+      "source": "github:modelcontextprotocol/servers",
+      "published": "2026-12-11T08:00:33+00:00",
+      "body": "## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.4.1` | npm | unchanged |\r\n| `@modelcontextprotocol/server-filesystem` | `2.4.3` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.2.3` | npm | unchanged |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.2.1` | npm | unchanged |\r\n| `mcp-server-fetch` | `2026.12.11` | PyPI | **published** |\r\n| `mcp-server-git` | `2026.12.11` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.12.5` | PyPI | unchanged |\r\n\r\nRelease ledger: [v2/chore/5926-release-v2.8.0](https://claude.ai/artifact/MmB4SUSnZWQq3pY12D5g8x)\r\n\r\n## Security fixes\r\n\r\nv2.8.0 fixes one vulnerability in `mcp-server-fetch`, and completes two fixes that v2.7.0 left open. Upgrade `mcp-server-fetch` to 2026.12.11 and `@modelcontextprotocol/server-filesystem` to 2.4.3.\r\n\r\n| Package | Affected | Fixed in |\r\n| --- | --- | --- |\r\n| `mcp-server-fetch` | through 2026.12.5 | 2026.12.11 |\r\n| `@modelcontextprotocol/server-filesystem` | through 2.4.2 | 2.4.3 |\r\n\r\n### `mcp-server-fetch` 2026.12.11\r\n\r\n* **A compressed response that decodes to nothing is no longer read without bound.** The 5 MiB response limit counted the body after decoding, so a `gzip` or `deflate` body that decoded to little or nothing was read for as long as the server kept sending it. The encoded bytes read are now limited too, to 64 KiB past the limit ([GHSA-hv7x-73r7-c6pf](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-hv7x-73r7-c6pf))\r\n* **Simplifying a page has one deadline, a memory limit on every platform, and a cap on how many run at once** (#5866). This completes [GHSA-3xw7-4r9f-3qf8](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3xw7-4r9f-3qf8) from v2.7.0. Every stage now draws from one 60-second deadline per page, where the extraction step's budget and the child process's used to add up to as much as 120 seconds. The child's memory is now limited on macOS and Windows as well as Linux. At most 4 pages are simplified at once across every client (`--max-concurrent-extractions` or `FETCH_MAX_CONCURRENT_EXTRACTIONS`, 1 to 64); a page beyond the cap waits for a slot within its deadline, or fails with a tool error saying the server is busy\r\n\r\n### `@modelcontextprotocol/server-filesystem` 2.4.3\r\n\r\n* **A write no longer lands in a `--read-only-dir` directory renamed into a validated path** (#5867). This completes [GHSA-xchx-7969-4mm4](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-xchx-7969-4mm4) from v2.7.0. Someone with write access in the parent of a read-only directory could rename it into the place of a directory the server had already validated, between the check and the write. Every write tool now compares the directory it writes into, and each directory above it, with the read-only directories by identity, and refuses a match\r\n\r\n### Upgrading from a date-versioned npm release\r\n\r\nThe TypeScript servers moved from date versions (2025.x, 2026.x) to semantic versions in 1.0.0. Package managers rank 2.4.3 below every 2025.x and 2026.x version, so they won't offer it as an upgrade. If you are on a date version of `@modelcontextprotocol/server-filesystem`, install the new version explicitly: `npm install @modelcontextprotocol/server-filesystem@2.4.3`.\r\n\r\n## @modelcontextprotocol/server-filesystem 2.4.3\r\n\r\n### What's Changed\r\n\r\n* docs(filesystem): state that the allowed-directory boundary is path-based on every platform by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5884\r\n* fix(filesystem): keep untouched lines' endings when edit_file edits a mixed file by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5883\r\n* test(filesystem): resolve the search_files cap test's listed names in memory by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5894\r\n* fix(filesystem): validate a listed plain entry from its listing (search_files 2x slowdown) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5900\r\n* fix(filesystem): stop concurrent edit_file calls losing an edit by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5902\r\n* fix(filesystem): refuse a write into a read-only directory renamed into a validated path by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5896\r\n* fix(filesystem): skip a search subdirectory replaced by an outside link after its parent was listed by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5911\r\n* fix(filesystem): carry edit_file line endings through the diff it returns by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5912\r\n* docs(filesystem): document that edit_file is not coordinated across server processes by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5920\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5901\r\n* Release v2.8.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5928\r\n\r\n## mcp-server-fetch 2026.12.11\r\n\r\n### What's Changed\r\n\r\n* fix(fetch): write MathML out as linear text in the Markdown by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5898\r\n* fix(fetch): never resolve node, npm or taskkill from the working directory by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5886\r\n* fix(fetch): one deadline per page, a memory limit on every platform, a cap on concurrent extractions by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5904\r\n* test(fetch): assert what the deadline guarantees, not exact clock values (Windows flakes) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5907\r\n* chore(deps): monthly dependency refresh (December) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5892\r\n* fix(fetch): bound the encoded bytes read from a response (GHSA-hv7x-73r7-c6pf) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5925\r\n* chore: stamp Python CalVer versions for 2026.12.11 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5927\r\n* Release v2.8.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5928\r\n\r\n## mcp-server-git 2026.12.11\r\n\r\n### The repository is now trusted, as Git trusts it\r\n\r\n`mcp-server-git` uses date-based versions, so this version number cannot signal it: **this release removes the server's hardening against hostile repositories** ([#5839](https://github.com/modelcontextprotocol/servers/issues/5839)). The server now follows Git's own security model. The repository it operates on is trusted, the way you trust a repository when you run `git` in it yourself, and Git's ownership check (`safe.directory`) is the boundary. Point the server only at repositories you trust.\r\n\r\nWhat the server still defends against is the model: a tool call whose arguments reach outside `--repository`, inject an option into a Git command, or expose a credential is still refused, unchanged from earlier releases. A repository's own configuration, hooks, attributes or contents making Git run a program, or reach outside the repository, is no longer something the server blocks, because Git itself does not.\r\n\r\nWhat you get back:\r\n\r\n- **No Git version floors.** The server no longer requires a minimum Git version.\r\n- **Git LFS works.** LFS files are checked out as their content, not as pointer files.\r\n- **Partial clones work.** Repositories with a promisor remote are no longer refused, and missing objects are fetched as under Git.\r\n- Repository-configured filters, drivers and hooks run, as they do under Git.\r\n\r\nWhat changes in behavior:\r\n\r\n- `git_merge` and `git_checkout` are no stricter than `git merge` and `git checkout` ([#5845](https://github.com/modelcontextprotocol/servers/issues/5845)). A merge commit can ov",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `2.4.3` | npm | **published** | | `@modelcontextprotocol/server-memory`\u2026",
+      "version": "2.8.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "servers",
+        "mcp"
+      ],
+      "uid": "15defd1701fc0d19"
+    },
+    {
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "source": "hackernews",
+      "published": "2026-12-11T01:58:35+00:00",
+      "body": "212 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847550",
+      "summary": "212 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847550",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "13b60aa47f2399cc"
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "hackernews",
+      "published": "2026-12-11T01:42:06+00:00",
+      "body": "177 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847451",
+      "summary": "177 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847451",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "e1aba2dce5e2e640"
+    },
+    {
       "title": "The political economy of multi-agent governance",
       "url": "https://www.anthropic.com/research/multi-agent-governance",
       "source": "claude-blog",
@@ -98,6 +161,24 @@
         "community"
       ],
       "uid": "b1e3feb4b7554123"
+    },
+    {
+      "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "url": "https://arxiv.org/abs/2612.16953v1",
+      "source": "arxiv",
+      "published": "2026-12-10T15:40:47+00:00",
+      "body": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semantically corrupted tool response that passes transport-layer validation intact. Because such corruption is invisible to the protocol, output verification is required independently of model intelligence. To examine whether a session-layer design can address this gap, we implement the Agent Contract Protocol (ACP), a proof-of-concept protocol built on three primitives: persistent context handles, structured error signaling, and deterministic task bounds. We evaluate ACP against MCP across four published benchmarks: APPS (code generation), InterCode-Spider (multi-turn SQL), SWE-bench Verified (software engineering), and TravelPlanner (constrained planning) under controlled semantic noise injection at the tool-output level. Across all benchmarks and noise levels ($\u03b5\\in [0.0-0.6]$), ACP achieves an FCR of 0.000: no committed output fails the execution oracle. MCP, lacking protocol-level verification, achieves FCR of 0.27-1.00 depending on task difficulty, even at zero injected noise. These results hold across three model families: OpenAI (GPT-4o-mini), Anthropic (Claude Haiku 4.5), and Google (Gemini 2.5 Flash), confirming that the reliability gap is structural, not capability-dependent. More capable models achieve higher task completion rates under ACP, demonstrating that the protocol channels capability rather than suppressing it.",
+      "summary": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A.",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "research",
+        "paper",
+        "haiku",
+        "mcp"
+      ],
+      "uid": "1d7e7a7e7fce9e47"
     },
     {
       "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
@@ -4688,83 +4769,6 @@
         "community"
       ],
       "uid": "4281cba191d76726"
-    },
-    {
-      "title": "v1.0.269",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.269",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-06T17:07:25+00:00",
-      "body": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.268...v1.0.269",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.268...v1.0.269",
-      "version": "1.0.269",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "2c4ce124de20b4b7"
-    },
-    {
-      "title": "Anthropic IPO buyers see valuation as low as $1.1T",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-      "source": "hackernews",
-      "published": "2026-11-06T16:54:36+00:00",
-      "body": "137 points, 330 comments. Discussion: https://news.ycombinator.com/item?id=50394906",
-      "summary": "137 points, 330 comments. Discussion: https://news.ycombinator.com/item?id=50394906",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "534c5651e6723bd3"
-    },
-    {
-      "title": "AI for scientific discovery: How researchers use Claude",
-      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-      "source": "hackernews",
-      "published": "2026-11-06T09:13:30+00:00",
-      "body": "82 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=50389990",
-      "summary": "82 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=50389990",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ed887fc29a73050d"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.319 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.319",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-06T00:58:56.366000+00:00",
-      "body": "Version 2.1.319 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.319 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.319",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "b21de7a323ba7f5f"
-    },
-    {
-      "title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
-      "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b\u2019",
-      "source": "hackernews",
-      "published": "2026-11-06T00:31:11+00:00",
-      "body": "81 points, 93 comments. Discussion: https://news.ycombinator.com/item?id=50386597",
-      "summary": "81 points, 93 comments. Discussion: https://news.ycombinator.com/item?id=50386597",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "1fd7d9e10a2cacc2"
     }
   ]
 }

@@ -9,6 +9,61 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:3199f588949a0986",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "content_text": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "date_published": "2026-12-11T10:20:35.321115+00:00",
+      "tags": [
+        "research",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:15defd1701fc0d19",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+      "title": "v2.8.0",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `2.4.3` | npm | **published** | | `@modelcontextprotocol/server-memory`…",
+      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `2.4.3` | npm | **published** | | `@modelcontextprotocol/server-memory`…",
+      "date_published": "2026-12-11T08:00:33+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "servers",
+        "mcp"
+      ]
+    },
+    {
+      "id": "frontierfeed:13b60aa47f2399cc",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "summary": "212 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847550",
+      "content_text": "212 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847550",
+      "date_published": "2026-12-11T01:58:35+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:e1aba2dce5e2e640",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "Pretraining data can play a large role in misalignment",
+      "summary": "177 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847451",
+      "content_text": "177 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847451",
+      "date_published": "2026-12-11T01:42:06+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:a0fc28bd1d0cca26",
       "url": "https://www.anthropic.com/research/multi-agent-governance",
       "title": "The political economy of multi-agent governance",
@@ -93,6 +148,22 @@
         "note",
         "info",
         "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:1d7e7a7e7fce9e47",
+      "url": "https://arxiv.org/abs/2612.16953v1",
+      "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "summary": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A.",
+      "content_text": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A.",
+      "date_published": "2026-12-10T15:40:47+00:00",
+      "tags": [
+        "research",
+        "info",
+        "research",
+        "paper",
+        "haiku",
+        "mcp"
       ]
     },
     {
@@ -1330,82 +1401,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:4f0feaf1d138035a",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291",
-      "title": "v1.0.291",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291",
-      "date_published": "2026-11-30T22:33:25+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:e3672b50fc3f0f9a",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
-      "title": "bedrock-sdk-v1.1.4",
-      "summary": "### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
-      "content_text": "### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
-      "date_published": "2026-11-30T19:30:42+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:31644a260bbc1e10",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
-      "title": "vertex-sdk-v1.1.4",
-      "summary": "### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
-      "content_text": "### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
-      "date_published": "2026-11-30T19:30:38+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:b98d0e2c324bc6fc",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
-      "title": "sdk-v1.15.0",
-      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d…",
-      "content_text": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d…",
-      "date_published": "2026-11-30T19:30:35+00:00",
-      "tags": [
-        "deprecation",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript",
-        "sonnet",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:011b613cedb2d547",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-      "title": "v2.15.0",
-      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o…",
-      "content_text": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o…",
-      "date_published": "2026-11-30T19:30:21+00:00",
-      "tags": [
-        "deprecation",
-        "feature",
-        "release",
-        "anthropic-sdk-python",
-        "sonnet",
-        "enterprise"
       ]
     }
   ]

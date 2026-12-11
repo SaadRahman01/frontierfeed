@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 19:53:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:20:48 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,38 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+<link>https://www.anthropic.com/news/risk-report-updates</link>
+<guid isPermaLink="false">frontierfeed:3199f588949a0986</guid>
+<pubDate>Fri, 11 Dec 2026 10:20:35 +0000</pubDate>
+<category>research</category>
+<description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
+</item>
+<item>
+<title>v2.8.0</title>
+<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0</link>
+<guid isPermaLink="false">frontierfeed:15defd1701fc0d19</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:33 +0000</pubDate>
+<category>api</category>
+<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `2.4.3` | npm | **published** | | `@modelcontextprotocol/server-memory`…</description>
+</item>
+<item>
+<title>Claude tried to hide its thinking in a made-up language. A linguist decodes it</title>
+<link>https://twitter.com/echinaceous/status/2130878499208724658</link>
+<guid isPermaLink="false">frontierfeed:13b60aa47f2399cc</guid>
+<pubDate>Fri, 11 Dec 2026 01:58:35 +0000</pubDate>
+<category>note</category>
+<description>212 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847550</description>
+</item>
+<item>
+<title>Pretraining data can play a large role in misalignment</title>
+<link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
+<guid isPermaLink="false">frontierfeed:e1aba2dce5e2e640</guid>
+<pubDate>Fri, 11 Dec 2026 01:42:06 +0000</pubDate>
+<category>note</category>
+<description>177 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847451</description>
+</item>
 <item>
 <title>The political economy of multi-agent governance</title>
 <link>https://www.anthropic.com/research/multi-agent-governance</link>
@@ -62,6 +94,14 @@
 <pubDate>Thu, 10 Dec 2026 17:04:23 +0000</pubDate>
 <category>note</category>
 <description>83 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50840859</description>
+</item>
+<item>
+<title>Reliability Must Be A Protocol-Level Requirement of the Agentic Web</title>
+<link>https://arxiv.org/abs/2612.16953v1</link>
+<guid isPermaLink="false">frontierfeed:1d7e7a7e7fce9e47</guid>
+<pubDate>Thu, 10 Dec 2026 15:40:47 +0000</pubDate>
+<category>research</category>
+<description>Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A.</description>
 </item>
 <item>
 <title>Our PRs doubled every 45 days. Here&#x27;s how code review kept up.</title>
@@ -774,46 +814,6 @@
 <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
 <category>note</category>
 <description>793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834</description>
-</item>
-<item>
-<title>v1.0.291</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291</link>
-<guid isPermaLink="false">frontierfeed:4f0feaf1d138035a</guid>
-<pubDate>Mon, 30 Nov 2026 22:33:25 +0000</pubDate>
-<category>claude-code</category>
-<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291</description>
-</item>
-<item>
-<title>bedrock-sdk-v1.1.4</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4</link>
-<guid isPermaLink="false">frontierfeed:e3672b50fc3f0f9a</guid>
-<pubDate>Mon, 30 Nov 2026 19:30:42 +0000</pubDate>
-<category>api</category>
-<description>### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock[&#x27;beta&#x27;]`, and reading it throws an `AnthropicError`.</description>
-</item>
-<item>
-<title>vertex-sdk-v1.1.4</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4</link>
-<guid isPermaLink="false">frontierfeed:31644a260bbc1e10</guid>
-<pubDate>Mon, 30 Nov 2026 19:30:38 +0000</pubDate>
-<category>api</category>
-<description>### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex[&#x27;beta&#x27;]`, and reading it throws an `AnthropicError`.</description>
-</item>
-<item>
-<title>sdk-v1.15.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0</link>
-<guid isPermaLink="false">frontierfeed:b98d0e2c324bc6fc</guid>
-<pubDate>Mon, 30 Nov 2026 19:30:35 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d…</description>
-</item>
-<item>
-<title>v2.15.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0</link>
-<guid isPermaLink="false">frontierfeed:011b613cedb2d547</guid>
-<pubDate>Mon, 30 Nov 2026 19:30:21 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Bug Fixes * **client:** tighten argument checks in structured o…</description>
 </item>
 </channel>
 </rss>
