@@ -9,6 +9,75 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:1d7670c619a85369",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "title": "Giving defenders the advantage in the AI transition",
+      "summary": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "content_text": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "date_published": "2026-12-12T04:17:23.951363+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:67f4f6e67f48cb2d",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298",
+      "title": "v1.0.298",
+      "summary": "## What's Changed ### Other changes * Add an approvals policy by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2155 * Stop only if config can't be restored safely from the base branch by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2139 *…",
+      "content_text": "## What's Changed ### Other changes * Add an approvals policy by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2155 * Stop only if config can't be restored safely from the base branch by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2139 *…",
+      "date_published": "2026-12-12T02:23:19+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
+      "id": "frontierfeed:bf4275fab6319049",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.297",
+      "title": "v1.0.297",
+      "summary": "## What's Changed ### Other changes * chore: bump Claude Code to 2.1.345 by @qing-ant in https://github.com/anthropics/claude-code-action/pull/2159 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.296...v1.0.297",
+      "content_text": "## What's Changed ### Other changes * chore: bump Claude Code to 2.1.345 by @qing-ant in https://github.com/anthropics/claude-code-action/pull/2159 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.296...v1.0.297",
+      "date_published": "2026-12-11T21:38:51+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "claude-code-action"
+      ]
+    },
+    {
+      "id": "frontierfeed:c91121582f50c815",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.346",
+      "title": "@anthropic-ai/claude-code 2.1.346 published",
+      "summary": "Version 2.1.346 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.346 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-11T18:45:41.515000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:48ae7bf3a44d2c9a",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "1874 points, 909 comments. Discussion: https://news.ycombinator.com/item?id=50852005",
+      "content_text": "1874 points, 909 comments. Discussion: https://news.ycombinator.com/item?id=50852005",
+      "date_published": "2026-12-11T12:28:05+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:3199f588949a0986",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -1329,76 +1398,6 @@
       "date_published": "2026-12-01T02:30:07+00:00",
       "tags": [
         "claude-code",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:29f3838dda7bf28d",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-      "content_text": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-      "date_published": "2026-12-01T02:22:56.006203+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product",
-        "opus",
-        "sonnet"
-      ]
-    },
-    {
-      "id": "frontierfeed:8140025b6e496e42",
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "title": "Claude projects are now in beta on Team and Enterprise plans",
-      "summary": "Start one conversation, and Claude runs the work in parallel threads.",
-      "content_text": "Start one conversation, and Claude runs the work in parallel threads.",
-      "date_published": "2026-12-01T02:22:56.006169+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:44a1e6748a4f52d7",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
-      "content_text": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
-      "date_published": "2026-11-30T23:00:42+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:fbd6d36568c4708e",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "summary": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "content_text": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "date_published": "2026-11-30T22:55:32+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:f229180f3d80a9b1",
-      "url": "https://cirg.org/statements/1/",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "content_text": "793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "date_published": "2026-11-30T22:55:32+00:00",
-      "tags": [
-        "note",
         "info",
         "community"
       ]
