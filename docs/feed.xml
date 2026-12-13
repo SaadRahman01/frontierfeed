@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 20:49:23 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:08:14 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -38,6 +38,14 @@
 <pubDate>Sat, 12 Dec 2026 02:23:19 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed ### Other changes * Add an approvals policy by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2155 * Stop only if config can&#x27;t be restored safely from the base branch by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2139 *…</description>
+</item>
+<item>
+<title>Ask HN: Why doesn&#x27;t Anthropic ship a software factory?</title>
+<link>https://news.ycombinator.com/item?id=50859956</link>
+<guid isPermaLink="false">frontierfeed:dd8c05f231f52bd2</guid>
+<pubDate>Fri, 11 Dec 2026 22:04:24 +0000</pubDate>
+<category>note</category>
+<description>99 points, 132 comments. Discussion: https://news.ycombinator.com/item?id=50859956</description>
 </item>
 <item>
 <title>v1.0.297</title>
@@ -806,14 +814,6 @@
 <pubDate>Tue, 01 Dec 2026 14:24:52 +0000</pubDate>
 <category>note</category>
 <description>54 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50715415</description>
-</item>
-<item>
-<title>Claude silently prevents security camera code from describing ethnicity, age</title>
-<link>https://twitter.com/anorthwall/status/2127113022972088758</link>
-<guid isPermaLink="false">frontierfeed:e1c995752ef476d9</guid>
-<pubDate>Tue, 01 Dec 2026 03:16:40 +0000</pubDate>
-<category>note</category>
-<description>43 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=50710315</description>
 </item>
 </channel>
 </rss>
