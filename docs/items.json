@@ -1,9 +1,41 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-14T01:03:42.504137+00:00",
+  "generated": "2026-12-14T15:46:14.304256+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "source": "claude-blog",
+      "published": "2026-12-14T15:46:03.460111+00:00",
+      "body": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "summary": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "enterprise"
+      ],
+      "uid": "0884e27a04fabcca"
+    },
+    {
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "source": "hackernews",
+      "published": "2026-12-13T14:22:07+00:00",
+      "body": "45 points, 82 comments. Discussion: https://news.ycombinator.com/item?id=50876719",
+      "summary": "45 points, 82 comments. Discussion: https://news.ycombinator.com/item?id=50876719",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "6dada36956815836"
+    },
     {
       "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
       "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
@@ -97,6 +129,21 @@
         "npm"
       ],
       "uid": "c91121582f50c815"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "source": "hackernews",
+      "published": "2026-12-11T15:41:03+00:00",
+      "body": "152 points, 95 comments. Discussion: https://news.ycombinator.com/item?id=50854572",
+      "summary": "152 points, 95 comments. Discussion: https://news.ycombinator.com/item?id=50854572",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "fc6f1baa9ee60f84"
     },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
@@ -4727,55 +4774,6 @@
         "community"
       ],
       "uid": "129e9309870cb696"
-    },
-    {
-      "title": "sdk-v1.7.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.7.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-09T18:52:24+00:00",
-      "body": "### Features\n\n* **api:** accept user_profile.program_status_updated on organization webhook endpoints\n* **api:** add claude-fable-5-2 and claude-mythos-5-2\n* **api:** add parent organization filtering and grouping to the usage and cost reports\n* **api:** add the sandbox_egress_restricted error to Admin API write methods\n* **api:** add the user_profile.program_status_updated webhook event\n\n\n### Bug Fixes\n\n* **client:** include the body of a failed response in debug logs\n* **helpers:** keep const and enum in structured output schemas\n\n\n### Chores\n\n* **api:** remove some error detail types and update descriptions\n* **docs:** say when a work heartbeat does not compare its value\n* **internal:** add this repository's review rules\n\n\n### Documentation\n\n* **client:** list error code types in api.md\n* **client:** say where the default logger writes and how to log to stderr\n* **helpers:** import from zod/v4 in the examples, for Zod 3.25 users\n\n\n### Refactors\n\n* **client:** declare the name of every AnthropicError subclass the same way",
-      "summary": "### Features * **api:** accept user_profile.program_status_updated on organization webhook endpoints * **api:** add claude-fable-5-2 and claude-mythos-5-2 * **api:** add parent organization filtering and grouping to the usage and cost reports * **api:** add the sandbox_egress_res\u2026",
-      "version": "sdk-v1.7.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise"
-      ],
-      "uid": "f259c136f6649edf"
-    },
-    {
-      "title": "v2.7.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.7.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-09T18:52:17+00:00",
-      "body": "### Features\n\n* **api:** accept user_profile.program_status_updated on organization webhook endpoints\n* **api:** add claude-fable-5-2 and claude-mythos-5-2\n* **api:** add parent organization filtering and grouping to the usage and cost reports\n* **api:** add the sandbox_egress_restricted error to Admin API write methods\n* **api:** add the user_profile.program_status_updated webhook event\n\n\n### Bug Fixes\n\n* **bedrock,vertex:** add the parse and count_tokens methods missing from beta.messages.with_raw_response and with_streaming_response\n* **bedrock,vertex:** send the X-Stainless-Async header and stream raw requests that name no stream class\n* **bedrock:** sign requests that have no Connection header instead of raising KeyError\n* **bedrock:** write a list in a query as a[]=1&a[]=2 on the Bedrock Mantle clients, as Anthropic does\n* **client:** allow API errors to be unpickled and copied\n* **client:** read ANTHROPIC_CUSTOM_HEADERS on the Bedrock, Bedrock Mantle and Vertex clients\n* **foundry:** stop copy, with_options and with_middleware from raising when ANTHROPIC_FOUNDRY_RESOURCE is set\n* **parse:** keep const in structured output schemas, and drop type beside const and enum\n\n\n### Chores\n\n* **api:** remove some error detail types and update descriptions\n* **docs:** say when a work heartbeat does not compare its value\n* **internal:** add this repository's review rules\n* **internal:** remove two comments from the error classes",
-      "summary": "### Features * **api:** accept user_profile.program_status_updated on organization webhook endpoints * **api:** add claude-fable-5-2 and claude-mythos-5-2 * **api:** add parent organization filtering and grouping to the usage and cost reports * **api:** add the sandbox_egress_res\u2026",
-      "version": "2.7.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "enterprise"
-      ],
-      "uid": "9bccade0da065210"
-    },
-    {
-      "title": "Magenta solar panels may be agrivoltaics' cleverest trick yet",
-      "url": "https://www.anthropocenemagazine.org/2026/10/magenta-solar-panels-may-be-agrivoltaics-cleverest-trick-yet/",
-      "source": "hackernews",
-      "published": "2026-11-09T14:31:39+00:00",
-      "body": "231 points, 134 comments. Discussion: https://news.ycombinator.com/item?id=50426175",
-      "summary": "231 points, 134 comments. Discussion: https://news.ycombinator.com/item?id=50426175",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "40bc59d7edf5d193"
     }
   ]
 }

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 01:03:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 15:46:14 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Don&#x27;t let infrastructure slow down your agent build</title>
+<link>https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build</link>
+<guid isPermaLink="false">frontierfeed:0884e27a04fabcca</guid>
+<pubDate>Mon, 14 Dec 2026 15:46:03 +0000</pubDate>
+<category>note</category>
+<description>Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.</description>
+</item>
+<item>
+<title>Ask HN: Has anyone written a complex software system with Claude?</title>
+<link>https://news.ycombinator.com/item?id=50876719</link>
+<guid isPermaLink="false">frontierfeed:6dada36956815836</guid>
+<pubDate>Sun, 13 Dec 2026 14:22:07 +0000</pubDate>
+<category>note</category>
+<description>45 points, 82 comments. Discussion: https://news.ycombinator.com/item?id=50876719</description>
+</item>
 <item>
 <title>Anthropic employees using newfound wealth to build sprawling doomsday compounds</title>
 <link>https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</link>
@@ -62,6 +78,14 @@
 <pubDate>Fri, 11 Dec 2026 18:45:41 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.346 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Show HN: A logic puzzle game where you guide lasers with mirrors and portals</title>
+<link>https://lasergrid.app/?from=rd-hn2</link>
+<guid isPermaLink="false">frontierfeed:fc6f1baa9ee60f84</guid>
+<pubDate>Fri, 11 Dec 2026 15:41:03 +0000</pubDate>
+<category>note</category>
+<description>152 points, 95 comments. Discussion: https://news.ycombinator.com/item?id=50854572</description>
 </item>
 <item>
 <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
@@ -790,30 +814,6 @@
 <pubDate>Tue, 01 Dec 2026 16:38:55 +0000</pubDate>
 <category>api</category>
 <description>### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker With a value above 1, or `None` for no limit, the calls of…</description>
-</item>
-<item>
-<title>Anthropic suspended us in the busiest week of the year</title>
-<link>https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</link>
-<guid isPermaLink="false">frontierfeed:fee4f0b1cc08e3e3</guid>
-<pubDate>Tue, 01 Dec 2026 15:41:50 +0000</pubDate>
-<category>note</category>
-<description>399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345</description>
-</item>
-<item>
-<title>Cryptopocalypse</title>
-<link>https://www.argmin.net/p/cryptopocalypse</link>
-<guid isPermaLink="false">frontierfeed:2938072ab03307c9</guid>
-<pubDate>Tue, 01 Dec 2026 15:37:49 +0000</pubDate>
-<category>note</category>
-<description>363 points, 203 comments. Discussion: https://news.ycombinator.com/item?id=50716305</description>
-</item>
-<item>
-<title>Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</title>
-<link>https://gomodel.enterpilot.io/</link>
-<guid isPermaLink="false">frontierfeed:681e9cbd9e2f6517</guid>
-<pubDate>Tue, 01 Dec 2026 14:24:52 +0000</pubDate>
-<category>note</category>
-<description>54 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50715415</description>
 </item>
 </channel>
 </rss>

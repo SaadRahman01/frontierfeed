@@ -9,6 +9,34 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:0884e27a04fabcca",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "title": "Don't let infrastructure slow down your agent build",
+      "summary": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "content_text": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "date_published": "2026-12-14T15:46:03.460111+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:6dada36956815836",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "summary": "45 points, 82 comments. Discussion: https://news.ycombinator.com/item?id=50876719",
+      "content_text": "45 points, 82 comments. Discussion: https://news.ycombinator.com/item?id=50876719",
+      "date_published": "2026-12-13T14:22:07+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:cf9de07670af5268",
       "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
       "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
@@ -88,6 +116,19 @@
         "fix",
         "release",
         "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:fc6f1baa9ee60f84",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "summary": "152 points, 95 comments. Discussion: https://news.ycombinator.com/item?id=50854572",
+      "content_text": "152 points, 95 comments. Discussion: https://news.ycombinator.com/item?id=50854572",
+      "date_published": "2026-12-11T15:41:03+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -1361,45 +1402,6 @@
         "release",
         "anthropic-sdk-python",
         "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:fee4f0b1cc08e3e3",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "summary": "399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345",
-      "content_text": "399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345",
-      "date_published": "2026-12-01T15:41:50+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:2938072ab03307c9",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "title": "Cryptopocalypse",
-      "summary": "363 points, 203 comments. Discussion: https://news.ycombinator.com/item?id=50716305",
-      "content_text": "363 points, 203 comments. Discussion: https://news.ycombinator.com/item?id=50716305",
-      "date_published": "2026-12-01T15:37:49+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:681e9cbd9e2f6517",
-      "url": "https://gomodel.enterpilot.io/",
-      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "summary": "54 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50715415",
-      "content_text": "54 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=50715415",
-      "date_published": "2026-12-01T14:24:52+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
       ]
     }
   ]
