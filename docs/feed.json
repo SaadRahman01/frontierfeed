@@ -9,6 +9,178 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:3f98ac93bbb056d6",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "title": "Introducing a model router for Claude Enterprise",
+      "summary": "Introducing a model router for Claude Enterprise",
+      "content_text": "Introducing a model router for Claude Enterprise",
+      "date_published": "2026-12-15T12:45:34.879658+00:00",
+      "tags": [
+        "launch",
+        "feature",
+        "official",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:e9f8f58f9377ce80",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "summary": "Introducing the reseller program for the Claude Partner Network",
+      "content_text": "Introducing the reseller program for the Claude Partner Network",
+      "date_published": "2026-12-15T12:45:34.879607+00:00",
+      "tags": [
+        "launch",
+        "feature",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:db58e6bc34062d82",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "title": "Make your own phone widgets with Claude",
+      "summary": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "content_text": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "date_published": "2026-12-15T12:45:34.879563+00:00",
+      "tags": [
+        "note",
+        "feature",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:a7f0f8c0f293a347",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
+      "title": "google-cloud-sdk-v1.2.1",
+      "summary": "### Chores * **internal:** tidy tests and tool configs",
+      "content_text": "### Chores * **internal:** tidy tests and tool configs",
+      "date_published": "2026-12-14T20:13:09+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:5a2a3cf0e4a33358",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.1",
+      "title": "aws-sdk-v1.2.1",
+      "summary": "### Chores * **internal:** tidy tests and tool configs",
+      "content_text": "### Chores * **internal:** tidy tests and tool configs",
+      "date_published": "2026-12-14T20:13:05+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:2bae34eebd5ab0d5",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
+      "title": "foundry-sdk-v1.2.1",
+      "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which the client would turn into a base URL that doesn't exist.",
+      "content_text": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which the client would turn into a base URL that doesn't exist.",
+      "date_published": "2026-12-14T20:13:02+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:e078be7322a4064a",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
+      "title": "bedrock-sdk-v1.3.1",
+      "summary": "### Chores * **internal:** tidy tests and tool configs",
+      "content_text": "### Chores * **internal:** tidy tests and tool configs",
+      "date_published": "2026-12-14T20:12:58+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:27c8b9d118fc74d7",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
+      "title": "vertex-sdk-v1.2.1",
+      "summary": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores * **internal:** tidy tests and tool configs",
+      "content_text": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores * **internal:** tidy tests and tool configs",
+      "date_published": "2026-12-14T20:12:54+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:0f60fccff00de865",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
+      "title": "sdk-v1.21.0",
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti…",
+      "content_text": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti…",
+      "date_published": "2026-12-14T20:12:50+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:4518159881ee1525",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+      "title": "v2.21.0",
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti…",
+      "content_text": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti…",
+      "date_published": "2026-12-14T20:12:18+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-python",
+        "enterprise",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:e9601442597600ac",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.347",
+      "title": "@anthropic-ai/claude-code 2.1.347 published",
+      "summary": "Version 2.1.347 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.347 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-14T17:01:17.947000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:b30b1fe49eab61c3",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "summary": "72 points, 42 comments. Discussion: https://news.ycombinator.com/item?id=50891739",
+      "content_text": "72 points, 42 comments. Discussion: https://news.ycombinator.com/item?id=50891739",
+      "date_published": "2026-12-14T15:50:47+00:00",
+      "tags": [
+        "note",
+        "feature",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:0884e27a04fabcca",
       "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
       "title": "Don't let infrastructure slow down your agent build",
@@ -24,6 +196,19 @@
       ]
     },
     {
+      "id": "frontierfeed:1049f7df2f1a96f1",
+      "url": "https://github.com/gnawbit/tabretake",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "summary": "46 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50890206",
+      "content_text": "46 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50890206",
+      "date_published": "2026-12-14T14:10:09+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:6dada36956815836",
       "url": "https://news.ycombinator.com/item?id=50876719",
       "title": "Ask HN: Has anyone written a complex software system with Claude?",
@@ -34,6 +219,20 @@
         "note",
         "info",
         "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:3249e4078c521b39",
+      "url": "https://arxiv.org/abs/2612.20317v1",
+      "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+      "summary": "There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour.",
+      "content_text": "There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour.",
+      "date_published": "2026-12-12T23:57:30+00:00",
+      "tags": [
+        "research",
+        "feature",
+        "research",
+        "paper"
       ]
     },
     {
@@ -1208,200 +1407,6 @@
         "feature",
         "research",
         "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:efed9e7c261d34ff",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.293",
-      "title": "v1.0.293",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.292...v1.0.293",
-      "date_published": "2026-12-03T00:20:42+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:f4ef303f240ff9fd",
-      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
-      "title": "Killed Any Mutants Lately?",
-      "summary": "40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888",
-      "content_text": "40 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50736888",
-      "date_published": "2026-12-02T21:54:41+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:7159ab6df2d1ab92",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.335",
-      "title": "@anthropic-ai/claude-code 2.1.335 published",
-      "summary": "Version 2.1.335 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.335 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-02T21:54:01.311000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:e498272b808cf621",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "summary": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
-      "content_text": "837 points, 545 comments. Discussion: https://news.ycombinator.com/item?id=50735572",
-      "date_published": "2026-12-02T20:28:54+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:43e735c932e2b0b7",
-      "url": "https://news.ycombinator.com/item?id=50734479",
-      "title": "Ask HN: Should kids today learn programming or jump to directing agents",
-      "summary": "40 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50734479",
-      "content_text": "40 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50734479",
-      "date_published": "2026-12-02T19:26:07+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:b2a22fa95bff869a",
-      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-      "summary": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
-      "content_text": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
-      "date_published": "2026-12-02T17:29:43.886413+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:c379bb282bf5cb38",
-      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-      "title": "New ways to build with Claude on AWS",
-      "summary": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
-      "content_text": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
-      "date_published": "2026-12-02T17:29:43.886392+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:213d04d6d643568a",
-      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-      "title": "Run Claude on premises via AWS AI Factories",
-      "summary": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
-      "content_text": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
-      "date_published": "2026-12-02T17:29:43.886353+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:2064fc8f477f1190",
-      "url": "https://shahidhussain.com/projects/platen-reader/",
-      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "summary": "41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254",
-      "content_text": "41 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=50729254",
-      "date_published": "2026-12-02T14:11:38+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:7dba3fc8907570d3",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292",
-      "title": "v1.0.292",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.291...v1.0.292",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.291...v1.0.292",
-      "date_published": "2026-12-01T22:20:02+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:b26e018e0a8f8383",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.334",
-      "title": "@anthropic-ai/claude-code 2.1.334 published",
-      "summary": "Version 2.1.334 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.334 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-01T18:55:49.579000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:b842021eeeb95a0f",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
-      "title": "bedrock-sdk-v1.2.0",
-      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock",
-      "content_text": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock",
-      "date_published": "2026-12-01T16:39:23+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:e8353cffdcfbb05c",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
-      "title": "sdk-v1.16.0",
-      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `maxConcurrentCalls` to the session tool runner and the environment worker With a value above 1, or `null` for no limit, the calls of d…",
-      "content_text": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `maxConcurrentCalls` to the session tool runner and the environment worker With a value above 1, or `null` for no limit, the calls of d…",
-      "date_published": "2026-12-01T16:39:20+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:10f7fb0a68f5394e",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "title": "v2.16.0",
-      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker With a value above 1, or `None` for no limit, the calls of…",
-      "content_text": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker With a value above 1, or `None` for no limit, the calls of…",
-      "date_published": "2026-12-01T16:38:55+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-python",
-        "skills"
       ]
     }
   ]

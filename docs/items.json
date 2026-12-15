@@ -1,9 +1,205 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-14T15:46:14.304256+00:00",
+  "generated": "2026-12-15T12:45:47.492700+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "source": "claude-blog",
+      "published": "2026-12-15T12:45:34.879658+00:00",
+      "body": "Introducing a model router for Claude Enterprise",
+      "summary": "Introducing a model router for Claude Enterprise",
+      "version": "",
+      "category": "launch",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product",
+        "enterprise"
+      ],
+      "uid": "3f98ac93bbb056d6"
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "source": "claude-blog",
+      "published": "2026-12-15T12:45:34.879607+00:00",
+      "body": "Introducing the reseller program for the Claude Partner Network",
+      "summary": "Introducing the reseller program for the Claude Partner Network",
+      "version": "",
+      "category": "launch",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "e9f8f58f9377ce80"
+    },
+    {
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "source": "claude-blog",
+      "published": "2026-12-15T12:45:34.879563+00:00",
+      "body": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "summary": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "db58e6bc34062d82"
+    },
+    {
+      "title": "google-cloud-sdk-v1.2.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-14T20:13:09+00:00",
+      "body": "### Chores\n\n* **internal:** tidy tests and tool configs",
+      "summary": "### Chores * **internal:** tidy tests and tool configs",
+      "version": "google-cloud-sdk-v1.2.1",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "a7f0f8c0f293a347"
+    },
+    {
+      "title": "aws-sdk-v1.2.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.1",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-14T20:13:05+00:00",
+      "body": "### Chores\n\n* **internal:** tidy tests and tool configs",
+      "summary": "### Chores * **internal:** tidy tests and tool configs",
+      "version": "aws-sdk-v1.2.1",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "5a2a3cf0e4a33358"
+    },
+    {
+      "title": "foundry-sdk-v1.2.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-14T20:13:02+00:00",
+      "body": "### Chores\n\n* **internal:** tidy tests and tool configs\n\n\n### Documentation\n\n* **readme:** pass a resource name, not a hostname, as `resource`\n\n  The examples passed a hostname, which the client would turn into a base URL that doesn't exist. The \"Using Model Deployments\" section is gone, because the client has no deployment routing.",
+      "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which the client would turn into a base URL that doesn't exist.",
+      "version": "foundry-sdk-v1.2.1",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "2bae34eebd5ab0d5"
+    },
+    {
+      "title": "bedrock-sdk-v1.3.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-14T20:12:58+00:00",
+      "body": "### Chores\n\n* **internal:** tidy tests and tool configs",
+      "summary": "### Chores * **internal:** tidy tests and tool configs",
+      "version": "bedrock-sdk-v1.3.1",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "e078be7322a4064a"
+    },
+    {
+      "title": "vertex-sdk-v1.2.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-14T20:12:54+00:00",
+      "body": "### Bug Fixes\n\n* **vertex:** avoid an unhandled rejection when Google credentials fail to load\n\n  The failure still reaches the first request as an `APIConnectionError`.\n\n\n### Chores\n\n* **internal:** tidy tests and tool configs",
+      "summary": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores * **internal:** tidy tests and tool configs",
+      "version": "ertex-sdk-v1.2.1",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "27c8b9d118fc74d7"
+    },
+    {
+      "title": "sdk-v1.21.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-14T20:12:50+00:00",
+      "body": "### Features\n\n* **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id`\n* **api:** add allow_on_chats_and_sessions to Project tag keys\n* **api:** add chat and session tags to the usage and cost reports\n* **api:** add Claude Meetings to the product filter of the usage and cost reports\n* **api:** add named resource IDs such as session_id to webhook event data and deprecate data.id\n* **api:** add read-only repositories to Claude Tag Bundles\n* **api:** add support for plugins and plugin marketplaces outside beta\n\n  The beta plugins methods and commands no longer send the\n  ce-plugins-2026-09-01 beta header, which the API no longer needs.\n\n  In the SDK libraries, for beta callers: the errors and details types for\n  plugin_name_taken, registration_pending, scan_failed, scan_pending,\n  skill_name_taken and unsupported_charset lose their Beta prefix and move out of\n  the beta namespace. Plugin types that were nested under each use are now shared\n  named types. An installation setting's target no longer has an\n  organization_member variant. Names for the gitlab\n  marketplace source and the cli component type now follow each language's\n  spelling of GitLab and CLI.\n\n  content_scan.reason is now an enum, and its values change from kebab-case to\n  snake_case: credential-exposure becomes credential_exposure. Code that\n  compares the old strings stops matching, with no error.\n\n  In the SDK libraries and the CLI, the beta method and command that write a\n  plugin's installation setting are renamed from set to update, the name they\n  have outside beta.\n\n  Names with the word sha now follow each language's spelling of SHA: commit_sha\n  and last_sync_read_sha on plugin marketplaces, and sha on the beta Managed\n  Agents commit checkout.\n\n* **api:** add telemetry_destination_id to the telemetry destination delete response and deprecate id\n* **api:** add the mcp_server_name_invalid error code\n* **api:** filter the API key list by type and principal, list Admin API keys, and add `key_type`\n* **api:** read, update and delete Admin API keys\n* **api:** report automatic approvals of spend-limit increases\n* **client:** add the refusal category to OpenTelemetry spans\n* **types:** accept a plain map for a custom tool's input schema\n\n\n### Bug Fixes\n\n* **api:** accept null traces when creating telemetry destinations\n* **api:** document the storage_quota_exceeded error on Skills uploads\n* **client:** keep the API key out of header errors\n\n  The `TypeError` for a header value with a line break or another invalid character now gives the header's name and leaves out the value.\n\n* **helpers:** keep a schema's keywords when its `type` is a list\n\n  The output format helpers treated `{ type: ['object', 'null'], properties: { ... } }` as a schema with no known type. They moved `properties`, `required`, `format` and `minItems` into the description and left out `additionalProperties: false`, so the API rejected a nullable object. Each type named in the list now gets the handling it gets on its own, and `type` is still sent as the list you wrote. Two things are handled as before: a list beside `anyOf`, `oneOf` or `allOf`, and the `items` of a list that names `array`, which stay in the description.\n\n  The schema sent for such a field changes, so answers can change. A property with no `type` under such a field now throws, as it already does under `type: 'object'`.\n\n* **streaming:** throw errors that arrive between reads when iterating MessageStream and BetaMessageStream\n* **tools:** delete `old_str` when the memory tool's `str_replace` gets no `new_str`\n* **tools:** find an `old_str` that spans lines in the memory tool's `str_replace`\n* **tools:** keep every edit when memory tool calls run at the same time\n\n  `BetaLocalFilesystemMemoryTool` now runs `create`, `str_replace`, `insert`, `delete` and `rename` one at a time, in the order they were called.\n\n* **tools:** reject an `old_str` that appears twice on one line in the memory tool's `str_replace`\n\n  It used to replace the first one. An empty `old_str` now only works on an empty file.\n\n* **tools:** reject the tool runner's done() when its loop is left over a failed stream\n\n\n### Chores\n\n* **api:** deprecate three delivery_health fields on telemetry destinations\n* **docs:** clarify when thinking deltas include estimated_tokens\n* **internal:** change how the dev container sets TLS for Node.js\n* **internal:** keep sq out of the dev container\n* **internal:** read boolean client options from the environment in one way\n* **internal:** remove an unused lint exception\n* **internal:** remove unused Deno build files\n* **internal:** rename tracing internals\n* **internal:** run the ecosystem tests workflow only in anthropics/anthropic-sdk-typescript\n* **internal:** shorten an import alias\n* **internal:** shorten two signatures in the tracing module\n* **internal:** split up long statements in the logger, tracing and tests\n* **internal:** stop a random test failure when a thread resumes as a tool call ends\n* **internal:** tidy tests and tool configs\n* **internal:** use newer TLS settings in CI\n* **internal:** use newer TLS settings in the dev container\n\n\n### Documentation\n\n* **helpers:** fix the example in the `beta.messages.parse()` doc comment",
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti\u2026",
+      "version": "sdk-v1.21.0",
+      "category": "deprecation",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "enterprise",
+        "skills"
+      ],
+      "uid": "0f60fccff00de865"
+    },
+    {
+      "title": "v2.21.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-14T20:12:18+00:00",
+      "body": "### Features\n\n* **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id`\n* **api:** add allow_on_chats_and_sessions to Project tag keys\n* **api:** add chat and session tags to the usage and cost reports\n* **api:** add Claude Meetings to the product filter of the usage and cost reports\n* **api:** add named resource IDs such as session_id to webhook event data and deprecate data.id\n* **api:** add read-only repositories to Claude Tag Bundles\n* **api:** add support for plugins and plugin marketplaces outside beta\n\n  The beta plugins methods and commands no longer send the\n  ce-plugins-2026-09-01 beta header, which the API no longer needs.\n\n  In the SDK libraries, for beta callers: the errors and details types for\n  plugin_name_taken, registration_pending, scan_failed, scan_pending,\n  skill_name_taken and unsupported_charset lose their Beta prefix and move out of\n  the beta namespace. Plugin types that were nested under each use are now shared\n  named types. An installation setting's target no longer has an\n  organization_member variant. Names for the gitlab\n  marketplace source and the cli component type now follow each language's\n  spelling of GitLab and CLI.\n\n  content_scan.reason is now an enum, and its values change from kebab-case to\n  snake_case: credential-exposure becomes credential_exposure. Code that\n  compares the old strings stops matching, with no error.\n\n  In the SDK libraries and the CLI, the beta method and command that write a\n  plugin's installation setting are renamed from set to update, the name they\n  have outside beta.\n\n  Names with the word sha now follow each language's spelling of SHA: commit_sha\n  and last_sync_read_sha on plugin marketplaces, and sha on the beta Managed\n  Agents commit checkout.\n\n* **api:** add telemetry_destination_id to the telemetry destination delete response and deprecate id\n* **api:** add the mcp_server_name_invalid error code\n* **api:** filter the API key list by type and principal, list Admin API keys, and add `key_type`\n* **api:** read, update and delete Admin API keys\n* **api:** report automatic approvals of spend-limit increases\n* **client:** add the refusal category to OpenTelemetry spans\n* **types:** accept a plain map for a custom tool's input schema\n\n\n### Bug Fixes\n\n* **api:** accept null traces when creating telemetry destinations\n* **api:** document the storage_quota_exceeded error on Skills uploads\n* **aws:** fall back to the AWS profile's region in `AnthropicAWS` and `AnthropicBedrockMantle`\n\n  With no `aws_region` argument and no `AWS_REGION` or `AWS_DEFAULT_REGION` variable, `AnthropicAWS`, `AnthropicBedrockMantle` and their async clients now use the region of the AWS profile (`aws_profile`, `AWS_PROFILE` or the default profile), as `AnthropicBedrock` already does. They used to raise `No AWS region was provided`, and still do when the profile has no region or doesn't exist. The lookup needs `boto3`. A client that needs no region, such as one with an API key and its own `base_url`, doesn't read the profile.\n\n* **bedrock:** convert streams to SSE on clients that have middleware\n* **files:** stop modifying the headers passed in a file tuple\n* **parsing:** accept `cache_control`, `container`, `inference_geo`, `user_profile_id` and `workspace_id` in `messages.parse()`\n* **parsing:** accept a JSON schema whose `type` is a list of types\n\n  `transform_schema()`, and so `messages.parse()` and `output_format`, raised `AssertionError` on a schema such as `{\"type\": [\"string\", \"null\"]}`. The list is now sent as written, and the schema's other keywords are handled as they are for each type in the list. A type name the SDK doesn't know is also sent as written, for the API to reject, where it used to raise `AssertionError`.\n\n* **tools:** say which arguments are invalid when a function tool rejects its input\n\n  When Claude calls a `beta_tool` or `beta_async_tool` function with input that doesn't fit the function's signature, the error now names each argument and what is wrong with it, for example `Invalid arguments for function get_weather: location: Missing required argument; units: Input should be 'c' or 'f'`. The tool runner sends that text to Claude in the `is_error` tool result, so Claude can correct the call. It used to read only `Invalid arguments for function get_weather`. Pydantic's copy of the rejected input is left out.\n\n\n### Performance Improvements\n\n* **threads:** spend less time checking `system` and `tools` on each turn\n\n  An object that reports `dict` as its class without being one, such as a wrapping or lazy proxy, is now compared as a mapping, so an equal one passed on a later turn continues the thread instead of being refused.\n\n\n### Chores\n\n* **api:** deprecate three delivery_health fields on telemetry destinations\n* **docs:** clarify when thinking deltas include estimated_tokens\n* **docs:** note deprecated fields in doc comments and help text\n* **internal:** change how the dev container sets TLS for Node.js\n* **internal:** keep sq out of the dev container\n* **internal:** read boolean client options from the environment in one way\n* **internal:** rename tracing internals\n* **internal:** say which files of the Bedrock client are generated\n* **internal:** tidy imports and layout of generated code\n* **internal:** use newer TLS settings in the dev container\n\n\n### Documentation\n\n* **tools:** correct the examples in the abstract memory tools' docstrings",
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti\u2026",
+      "version": "2.21.0",
+      "category": "deprecation",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "enterprise",
+        "skills"
+      ],
+      "uid": "4518159881ee1525"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.347 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.347",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-14T17:01:17.947000+00:00",
+      "body": "Version 2.1.347 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.347 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.347",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "e9601442597600ac"
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "source": "hackernews",
+      "published": "2026-12-14T15:50:47+00:00",
+      "body": "72 points, 42 comments. Discussion: https://news.ycombinator.com/item?id=50891739",
+      "summary": "72 points, 42 comments. Discussion: https://news.ycombinator.com/item?id=50891739",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "community"
+      ],
+      "uid": "b30b1fe49eab61c3"
+    },
     {
       "title": "Don't let infrastructure slow down your agent build",
       "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
@@ -22,6 +218,21 @@
       "uid": "0884e27a04fabcca"
     },
     {
+      "title": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "source": "hackernews",
+      "published": "2026-12-14T14:10:09+00:00",
+      "body": "46 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50890206",
+      "summary": "46 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50890206",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "1049f7df2f1a96f1"
+    },
+    {
       "title": "Ask HN: Has anyone written a complex software system with Claude?",
       "url": "https://news.ycombinator.com/item?id=50876719",
       "source": "hackernews",
@@ -35,6 +246,22 @@
         "community"
       ],
       "uid": "6dada36956815836"
+    },
+    {
+      "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+      "url": "https://arxiv.org/abs/2612.20317v1",
+      "source": "arxiv",
+      "published": "2026-12-12T23:57:30+00:00",
+      "body": "There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour. Much prior work has relied on prompting LLMs to explain jokes or generate humorous content, yielding mixed evidence of comprehension versus surface-level pattern matching. We introduce a novel methodology that sidesteps explicit explanation: we assess whether LLMs' implicit similarity judgements between anchor jokes and systematic variants align with human judgements, using the General Theory of Verbal Humour (GTVH) framework (Attardo & Raskin, 1991). Models rated anchor-variant pairs (1-4 scale) across six Knowledge Resources (Language, Narrative Strategy, Target, Situation, Logical Mechanism, Script Opposition) in three joke families. We compared 13 frontier LLMs (from OpenAI, Anthropic, xAI, Google, Qwen) against two published human benchmarks: professional comedians (Cain et al., 2024) and non-expert controls (Ruch et al., 1993). State-of-the-art models achieved high alignment with comedians (Spearman $\u03c1$ = 0.94-0.97), substantially outperforming earlier generations ($\u03c1\\approx$ 0.76). Generational analysis revealed strong improvement in comedian alignment ($\u03b2$ = 0.09, p < 0.001), with early models recapitulating the shallower similarity judgement pattern of controls. Given the particular snapshot of models available in early 2026, the generational effect is only present when alignment is measured against comedians rather than controls. These findings suggest that the newer models' design, training, or scale increasingly captures the model of hierarchical structure of verbal humour as understood by expert humans.",
+      "summary": "There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour.",
+      "version": "",
+      "category": "research",
+      "impact": "feature",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "3249e4078c521b39"
     },
     {
       "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
@@ -4551,229 +4778,6 @@
         "haiku"
       ],
       "uid": "23fa2649b89e980c"
-    },
-    {
-      "title": "Claude can design electronic prototypes from start to finish",
-      "url": "https://www.anthropic.com/research/claude-electronics-design",
-      "source": "claude-blog",
-      "published": "2026-11-10T04:39:03.933117+00:00",
-      "body": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
-      "summary": "We asked Claude to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. The prototypes worked without any fixes to their circuitry.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "2a19bf57afe2a2f5"
-    },
-    {
-      "title": "v1.0.271",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.271",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-10T02:32:58+00:00",
-      "body": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.270...v1.0.271",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.270...v1.0.271",
-      "version": "1.0.271",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "b7a0cb4f411f7df7"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.322 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.322",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-10T01:58:41.811000+00:00",
-      "body": "Version 2.1.322 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.322 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.322",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "8effbfca24e592ff"
-    },
-    {
-      "title": "Living constitutions: Participatory alignment for sovereign foundation models",
-      "url": "https://arxiv.org/abs/2611.13402v1",
-      "source": "arxiv",
-      "published": "2026-11-10T00:32:24+00:00",
-      "body": "In Constitutional AI, a plain-text \"constitution\" encodes values and gets incorporated into a model via post-training. However, the procedure for creating such a constitution poses significant challenges: who contributes, who decides which norms are included, and to what extent must the process be participatory or democratic? These challenges can be paralyzing. Yet, we argue that taking action is essential: without a deliberate constitution, sovereign models would risk misalignment or default to norms set by frontier model providers. We propose treating the development of a constitution as an evolving, participatory process akin to citizen science, iteratively drafted, tested, and refined. We therefore formulate five desirable principles: iterative, modular, justifiable, positional, and legitimate. We further argue that such a document must remain responsive not only over time but across the people it governs, and propose that provisions be marked as settled, contested, or underdetermined, so that durable disagreement is recorded in the constitution rather than resolved away. Empirically, we show via agent-based modelling that proposed process for maintaining living constitutions is robust against 50% bad actors among citizens - assuming a share of 75% participants with good intent in the deliberative body. This indicates that the proposed process tolerates a substantial share of adversarial participants.",
-      "summary": "In Constitutional AI, a plain-text \"constitution\" encodes values and gets incorporated into a model via post-training.",
-      "version": "",
-      "category": "research",
-      "impact": "fix",
-      "tags": [
-        "research",
-        "paper"
-      ],
-      "uid": "ca407302fccf1505"
-    },
-    {
-      "title": "Enforcing Axioms for AI Alignment under Loss-Based Rules",
-      "url": "https://arxiv.org/abs/2611.13369v1",
-      "source": "arxiv",
-      "published": "2026-11-09T23:44:36+00:00",
-      "body": "Many alignment methods, most notably reinforcement learning from human feedback (RLHF), train reward models by minimizing a loss on pairwise comparisons of model responses. Inspired by principle-guided methods such as Constitutional AI, we treat each principle as a voter that compares responses according to that principle, for example, preferring the more helpful or less toxic response. We represent these voters as linear directions in a fixed embedding space, a simplifying assumption motivated by the Linear Representation Hypothesis. In this linear social choice model, Ge et al. (2024) showed that an optimal linear reward model can violate Pareto optimality (PO): From the principles-as-voters lens, this means a response A can be less helpful and more toxic than B, yet still receive a higher reward. We ask whether richer reward models or changes to comparison data can recover PO within loss-based training. We show that PO can still fail for polynomials of any fixed degree and one-hidden-layer ReLU multilayer perceptrons (MLPs) of any fixed width $ d\\ge 2 $ with suitable finite parameter bounds. We then recover PO for loss-based training of linear rewards under suitable assumptions in an idealized setting with uniform comparison directions and equal comparison lengths. These results motivate dataset design as an approach to recovering PO in constitutional-style alignment while retaining loss-based training.",
-      "summary": "Many alignment methods, most notably reinforcement learning from human feedback (RLHF), train reward models by minimizing a loss on pairwise comparisons of model responses.",
-      "version": "",
-      "category": "research",
-      "impact": "info",
-      "tags": [
-        "research",
-        "paper"
-      ],
-      "uid": "08da365591c10bdc"
-    },
-    {
-      "title": "Barclays scales Claude to upgrade operations and improve client experience",
-      "url": "https://www.anthropic.com/news/barclays-scales-claude",
-      "source": "anthropic-news",
-      "published": "2026-11-09T22:26:43.990322+00:00",
-      "body": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
-      "summary": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news",
-        "enterprise"
-      ],
-      "uid": "d811cc8071495c64"
-    },
-    {
-      "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-      "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "source": "anthropic-news",
-      "published": "2026-11-09T22:26:43.990306+00:00",
-      "body": "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.",
-      "summary": "Anthropic is investing $100 million in Claude Frontier Academy to train 10,000 Frontier Deployed Engineers by the end of 2027, with cohorts from Accenture, Bain, CBA, Deloitte, McKinsey, Morgan Stanley and Novo Nordisk already underway.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news",
-        "enterprise"
-      ],
-      "uid": "4692dab6f141f9c0"
-    },
-    {
-      "title": "Expanding the Cyber Verification Program",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
-      "source": "anthropic-news",
-      "published": "2026-11-09T22:26:43.990289+00:00",
-      "body": "We\u2019re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-      "summary": "We\u2019re launching a new, expanded version of our Cyber Verification Program, which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "e310eaf6de303cba"
-    },
-    {
-      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "source": "anthropic-news",
-      "published": "2026-11-09T22:26:43.989963+00:00",
-      "body": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-      "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-      "version": "",
-      "category": "model-release",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "e6608e83977b381d"
-    },
-    {
-      "title": "A year after the 100% AI mandate nobody understands our code",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
-      "source": "hackernews",
-      "published": "2026-11-09T22:19:12+00:00",
-      "body": "116 points, 144 comments. Discussion: https://news.ycombinator.com/item?id=50433079",
-      "summary": "116 points, 144 comments. Discussion: https://news.ycombinator.com/item?id=50433079",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "e8d841d2949fceb6"
-    },
-    {
-      "title": "Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far",
-      "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-      "source": "hackernews",
-      "published": "2026-11-09T20:04:55+00:00",
-      "body": "160 points, 90 comments. Discussion: https://news.ycombinator.com/item?id=50431144",
-      "summary": "160 points, 90 comments. Discussion: https://news.ycombinator.com/item?id=50431144",
-      "version": "",
-      "category": "model-release",
-      "impact": "feature",
-      "tags": [
-        "community"
-      ],
-      "uid": "cb26527cd7b74d6b"
-    },
-    {
-      "title": "v1.0.270",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.270",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-09T19:25:00+00:00",
-      "body": "## What's Changed\n* release: push tags with the release deploy key (enables tag-ruleset enforcement) by @chrnorm in https://github.com/anthropics/claude-code-action/pull/1650\n\n## New Contributors\n* @chrnorm made their first contribution in https://github.com/anthropics/claude-code-action/pull/1650\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.269...v1.0.270",
-      "summary": "## What's Changed * release: push tags with the release deploy key (enables tag-ruleset enforcement) by @chrnorm in https://github.com/anthropics/claude-code-action/pull/1650 ## New Contributors * @chrnorm made their first contribution in https://github.com/anthropics/claude-code\u2026",
-      "version": "1.0.270",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "0f7d19beee14d06f"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.321 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.321",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-09T19:02:47.641000+00:00",
-      "body": "Version 2.1.321 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.321 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.321",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "ad25a351f6254127"
-    },
-    {
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "source": "hackernews",
-      "published": "2026-11-09T18:56:29+00:00",
-      "body": "777 points, 455 comments. Discussion: https://news.ycombinator.com/item?id=50429906",
-      "summary": "777 points, 455 comments. Discussion: https://news.ycombinator.com/item?id=50429906",
-      "version": "",
-      "category": "model-release",
-      "impact": "feature",
-      "tags": [
-        "community"
-      ],
-      "uid": "129e9309870cb696"
     }
   ]
 }

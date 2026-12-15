@@ -2,52 +2,52 @@
   "http://export.arxiv.org/api/query?search_query=all%3A%22Anthropic%22+AND+cat%3Acs.CL&sortBy=submittedDate&sortOrder=descending&max_results=10": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797263170.9807177
+    "seen": 1797338743.9383485
   },
   "http://export.arxiv.org/api/query?search_query=all%3A%22constitutional+AI%22&sortBy=submittedDate&sortOrder=descending&max_results=10": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797263174.2652574
+    "seen": 1797338747.4496496
   },
   "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=10": {
-    "etag": "W/\"b78e90c4d775c1a4e74710be7f5005ac9ecb43691ad299aeef481982b87786d5\"",
+    "etag": "W/\"14ac48a468a1ffbd0d14d7ae7f08f6bad316188a38d16fbc4a7269670e814dbf\"",
     "last_modified": null,
-    "seen": 1797263154.911448
+    "seen": 1797338726.4321666
   },
   "https://api.github.com/repos/anthropics/anthropic-sdk-typescript/releases?per_page=10": {
-    "etag": "W/\"4f210add88d4451ceda6cbe83d5ccebee9c7f77e689f15e0d0a44ebb923985a4\"",
+    "etag": "W/\"0cddc253dc34b4d7eebd107c25b7d47e00f5bd9dc8853f91a1b4ca2d31028bd7\"",
     "last_modified": null,
-    "seen": 1797263156.2284653
+    "seen": 1797338727.735222
   },
   "https://api.github.com/repos/anthropics/claude-code-action/releases?per_page=10": {
-    "etag": "W/\"8229aa578160ecb114f3c92fa933f5fbf625631e375c3185c585f82fd1c6c48c\"",
+    "etag": "W/\"d77e8fc32d2001208d5043d50e7d9fc31190e2c457ece3a13255b150eed850db\"",
     "last_modified": null,
-    "seen": 1797263157.5511706
+    "seen": 1797338729.056211
   },
   "https://api.github.com/repos/modelcontextprotocol/servers/releases?per_page=10": {
-    "etag": "W/\"f964782f28b95bf89c4c8e15f02c259bab0a67a7aa6cc29f0d89048396547b23\"",
+    "etag": "W/\"3609a9fd5810d320102dd52de573ae91b7ca79eb1975de450a24782892cf2b25\"",
     "last_modified": null,
-    "seen": 1797263158.9243395
+    "seen": 1797338730.4310215
   },
   "https://docs.claude.com/en/release-notes/claude-code.rss": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797263160.2130065
+    "seen": 1797338731.6990306
   },
   "https://hn.algolia.com/api/v1/search_by_date?query=Anthropic&tags=story&numericFilters=points%3E%3D40&hitsPerPage=20": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797263164.8232179
+    "seen": 1797338736.693506
   },
   "https://hn.algolia.com/api/v1/search_by_date?query=Claude+Code&tags=story&numericFilters=points%3E%3D40&hitsPerPage=20": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797263166.1805742
+    "seen": 1797338738.1846988
   },
   "https://hn.algolia.com/api/v1/search_by_date?query=Claude+Opus&tags=story&numericFilters=points%3E%3D40&hitsPerPage=20": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797263167.4958692
+    "seen": 1797338740.0496495
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml": {
     "etag": "W/\"66b7d5483527e2dcab35e32044b0fc7dd7e2789af78f347bb45328aaaa639cb9\"",
@@ -60,13 +60,13 @@
     "seen": 1796984435.2648156
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml": {
-    "etag": "W/\"c01a31f669bcb0378833aaba53e5ca837def24af2a370756ac6042d2f1803ad2\"",
+    "etag": "W/\"fc7134588a869f94ee1535a5dfd0ee07b573608078fd4e8a6df747cc6c7f7406\"",
     "last_modified": null,
-    "seen": 1797263163.3631396
+    "seen": 1797338734.766283
   },
   "https://registry.npmjs.org/@anthropic-ai%2Fclaude-code": {
-    "etag": "W/\"316f8e4d89ab0199a17f30ed26602386\"",
-    "last_modified": "Sat, 12 Dec 2026 01:24:45 GMT",
-    "seen": 1797049034.238541
+    "etag": "W/\"ddcbc55bcf4e07ff9b15a7ad9db95e6f\"",
+    "last_modified": "Mon, 14 Dec 2026 20:01:43 GMT",
+    "seen": 1797338724.8123705
   }
 }

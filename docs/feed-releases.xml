@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, model releases only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:46:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:45:47 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-releases.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed — model releases</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Introducing a model router for Claude Enterprise</title>
+<link>https://claude.com/resources/articles/auto-model-router</link>
+<guid isPermaLink="false">frontierfeed:3f98ac93bbb056d6</guid>
+<pubDate>Tue, 15 Dec 2026 12:45:34 +0000</pubDate>
+<category>launch</category>
+<description>Introducing a model router for Claude Enterprise</description>
+</item>
+<item>
+<title>Introducing the reseller program for the Claude Partner Network</title>
+<link>https://claude.com/resources/articles/introducing-reseller-program</link>
+<guid isPermaLink="false">frontierfeed:e9f8f58f9377ce80</guid>
+<pubDate>Tue, 15 Dec 2026 12:45:34 +0000</pubDate>
+<category>launch</category>
+<description>Introducing the reseller program for the Claude Partner Network</description>
+</item>
 <item>
 <title>Introducing Claude Sonnet 5.5</title>
 <link>https://www.anthropic.com/claude-sonnet-5-5</link>
@@ -70,30 +86,6 @@
 <pubDate>Tue, 10 Nov 2026 13:31:30 +0000</pubDate>
 <category>launch</category>
 <description>We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.</description>
-</item>
-<item>
-<title>Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-<guid isPermaLink="false">frontierfeed:e6608e83977b381d</guid>
-<pubDate>Mon, 09 Nov 2026 22:26:43 +0000</pubDate>
-<category>model-release</category>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
-</item>
-<item>
-<title>Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far</title>
-<link>https://artificialanalysis.ai/models/claude-fable-5-2</link>
-<guid isPermaLink="false">frontierfeed:cb26527cd7b74d6b</guid>
-<pubDate>Mon, 09 Nov 2026 20:04:55 +0000</pubDate>
-<category>model-release</category>
-<description>160 points, 90 comments. Discussion: https://news.ycombinator.com/item?id=50431144</description>
-</item>
-<item>
-<title>Claude Fable 5.2 and Mythos 5.2</title>
-<link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-<guid isPermaLink="false">frontierfeed:129e9309870cb696</guid>
-<pubDate>Mon, 09 Nov 2026 18:56:29 +0000</pubDate>
-<category>model-release</category>
-<description>777 points, 455 comments. Discussion: https://news.ycombinator.com/item?id=50429906</description>
 </item>
 </channel>
 </rss>

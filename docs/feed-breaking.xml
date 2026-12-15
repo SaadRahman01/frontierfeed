@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, breaking changes only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:46:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:45:47 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-breaking.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed — breaking changes</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>[breaking] sdk-v1.21.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0</link>
+<guid isPermaLink="false">frontierfeed:0f60fccff00de865</guid>
+<pubDate>Mon, 14 Dec 2026 20:12:50 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti…</description>
+</item>
+<item>
+<title>[breaking] v2.21.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0</link>
+<guid isPermaLink="false">frontierfeed:4518159881ee1525</guid>
+<pubDate>Mon, 14 Dec 2026 20:12:18 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project tag keys * **api:** add chat and session tags to the usage and cost reports * **api:** add Claude Meeti…</description>
+</item>
 <item>
 <title>[breaking] sdk-v1.20.0</title>
 <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0</link>
