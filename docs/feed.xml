@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:45:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:37:31 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,70 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Making Claude Science easier to use and share</title>
+<link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
+<guid isPermaLink="false">frontierfeed:4ff3aae9f73fd160</guid>
+<pubDate>Wed, 16 Dec 2026 06:37:21 +0000</pubDate>
+<category>note</category>
+<description>Researchers can now use Claude Science alongside their other projects and tools in Claude.</description>
+</item>
+<item>
+<title>Bringing Salesforce into Claude</title>
+<link>https://claude.com/resources/articles/salesforce-in-claude</link>
+<guid isPermaLink="false">frontierfeed:aacfdc201afa1180</guid>
+<pubDate>Wed, 16 Dec 2026 06:37:21 +0000</pubDate>
+<category>note</category>
+<description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
+</item>
+<item>
+<title>Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+<guid isPermaLink="false">frontierfeed:e6608e83977b381d</guid>
+<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
+<category>model-release</category>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+</item>
+<item>
+<title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="false">frontierfeed:21f1964dd01dfd84</guid>
+<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
+<category>note</category>
+<description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
+</item>
+<item>
+<title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+<link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+<guid isPermaLink="false">frontierfeed:f0744f55ed139668</guid>
+<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
+<category>note</category>
+<description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+</item>
+<item>
+<title>Disrupting Claude&#x27;s use in a deceptive recruitment operation for Russia&#x27;s war</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="false">frontierfeed:9adcdf1adf860dc1</guid>
+<pubDate>Tue, 15 Dec 2026 17:29:55 +0000</pubDate>
+<category>note</category>
+<description>43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50907830</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.348 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.348</link>
+<guid isPermaLink="false">frontierfeed:26d7d3a849977596</guid>
+<pubDate>Tue, 15 Dec 2026 17:10:04 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.348 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</title>
+<link>https://jo3-l.dev/posts/chonky-sdk/</link>
+<guid isPermaLink="false">frontierfeed:5b77a73a2fcf1b94</guid>
+<pubDate>Tue, 15 Dec 2026 16:19:24 +0000</pubDate>
+<category>note</category>
+<description>196 points, 113 comments. Discussion: https://news.ycombinator.com/item?id=50906767</description>
+</item>
 <item>
 <title>Introducing a model router for Claude Enterprise</title>
 <link>https://claude.com/resources/articles/auto-model-router</link>
@@ -38,6 +102,14 @@
 <pubDate>Tue, 15 Dec 2026 12:45:34 +0000</pubDate>
 <category>note</category>
 <description>You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.</description>
+</item>
+<item>
+<title>TIME&#x27;s CEO Invested in Anthropic Before Amodei Named &quot;Person of the Year&quot;</title>
+<link>https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant</link>
+<guid isPermaLink="false">frontierfeed:5274d7ea8db4006e</guid>
+<pubDate>Tue, 15 Dec 2026 07:26:51 +0000</pubDate>
+<category>note</category>
+<description>46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955</description>
 </item>
 <item>
 <title>google-cloud-sdk-v1.2.1</title>
@@ -568,6 +640,14 @@
 <description>Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare &quot;Hi.&quot;, or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.</description>
 </item>
 <item>
+<title>When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs</title>
+<link>https://arxiv.org/abs/2612.09633v2</link>
+<guid isPermaLink="false">frontierfeed:30b485bdf6301021</guid>
+<pubDate>Sun, 06 Dec 2026 11:20:15 +0000</pubDate>
+<category>research</category>
+<description>Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare &quot;Hi.&quot;, or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.</description>
+</item>
+<item>
 <title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
 <link>https://ghollbeck.github.io/claude-coke-blog/</link>
 <guid isPermaLink="false">frontierfeed:39934d3c255e424a</guid>
@@ -734,86 +814,6 @@
 <pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
 <category>note</category>
 <description>Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.</description>
-</item>
-<item>
-<title>Donating Agent Skills to the Agentic AI Foundation</title>
-<link>https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation</link>
-<guid isPermaLink="false">frontierfeed:d9b5ef0e7d125d65</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>note</category>
-<description>We’re donating Agent Skills, the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation.</description>
-</item>
-<item>
-<title>Open call for guest investigators in the life sciences</title>
-<link>https://www.anthropic.com/news/open-call-guest-investigators-life-sciences</link>
-<guid isPermaLink="false">frontierfeed:2a50ec3e7aca0d2d</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>note</category>
-<description>Today, we’re inviting members of the life sciences community to apply to work with us on special projects.</description>
-</item>
-<item>
-<title>Anthropic files S-1 with the SEC for proposed initial public offering</title>
-<link>https://www.anthropic.com/news/s1-sec</link>
-<guid isPermaLink="false">frontierfeed:28711e2b7dea3d56</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>note</category>
-<description>Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.</description>
-</item>
-<item>
-<title>Joint statement on transition to post-quantum cryptography</title>
-<link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
-<guid isPermaLink="false">frontierfeed:85004f94e1442dc9</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>note</category>
-<description>Joint statement on transition to post-quantum cryptography</description>
-</item>
-<item>
-<title>v2.17.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0</link>
-<guid isPermaLink="false">frontierfeed:fa8d53833eb70e9b</guid>
-<pubDate>Thu, 03 Dec 2026 18:31:03 +0000</pubDate>
-<category>api</category>
-<description>### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code ### Bug Fixes * **client:** do not retry a dropped response body when x-should-retry is false If the connection drops or ti…</description>
-</item>
-<item>
-<title>bedrock-sdk-v1.2.1</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1</link>
-<guid isPermaLink="false">frontierfeed:2e746620beba7b3c</guid>
-<pubDate>Thu, 03 Dec 2026 18:31:02 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **tests:** check that an API error names the URL that the Bedrock client requested</description>
-</item>
-<item>
-<title>vertex-sdk-v1.1.5</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5</link>
-<guid isPermaLink="false">frontierfeed:fef35385ba10c039</guid>
-<pubDate>Thu, 03 Dec 2026 18:30:59 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **tests:** check that an API error names the URL that the Vertex client requested</description>
-</item>
-<item>
-<title>sdk-v1.17.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0</link>
-<guid isPermaLink="false">frontierfeed:febb3e6e405d3fa6</guid>
-<pubDate>Thu, 03 Dec 2026 18:30:56 +0000</pubDate>
-<category>api</category>
-<description>### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code * **client:** throw CredentialsError when no credentials are found ### Bug Fixes * **client:** name the host, cause and tim…</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.336 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.336</link>
-<guid isPermaLink="false">frontierfeed:4cd60a628ca0ed33</guid>
-<pubDate>Thu, 03 Dec 2026 18:09:26 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.336 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</title>
-<link>https://arxiv.org/abs/2612.05675v1</link>
-<guid isPermaLink="false">frontierfeed:23c150b86c1f20d2</guid>
-<pubDate>Thu, 03 Dec 2026 13:26:12 +0000</pubDate>
-<category>research</category>
-<description>Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design.</description>
 </item>
 </channel>
 </rss>

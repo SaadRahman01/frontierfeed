@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, model releases only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:45:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:37:31 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-releases.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed — model releases</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
+<link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+<guid isPermaLink="false">frontierfeed:e6608e83977b381d</guid>
+<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
+<category>model-release</category>
+<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
+</item>
 <item>
 <title>Introducing a model router for Claude Enterprise</title>
 <link>https://claude.com/resources/articles/auto-model-router</link>
@@ -78,14 +86,6 @@
 <pubDate>Tue, 10 Nov 2026 20:51:50 +0000</pubDate>
 <category>launch</category>
 <description>Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.</description>
-</item>
-<item>
-<title>Introducing the Anthropic Cyber Mission</title>
-<link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
-<guid isPermaLink="false">frontierfeed:f3cce56885ad0f5c</guid>
-<pubDate>Tue, 10 Nov 2026 13:31:30 +0000</pubDate>
-<category>launch</category>
-<description>We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.</description>
 </item>
 </channel>
 </rss>

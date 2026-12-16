@@ -1,9 +1,136 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-15T12:45:47.492700+00:00",
+  "generated": "2026-12-16T06:37:31.951561+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Making Claude Science easier to use and share",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "source": "claude-blog",
+      "published": "2026-12-16T06:37:21.120585+00:00",
+      "body": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+      "summary": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "4ff3aae9f73fd160"
+    },
+    {
+      "title": "Bringing Salesforce into Claude",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "source": "claude-blog",
+      "published": "2026-12-16T06:37:21.120563+00:00",
+      "body": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
+      "summary": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "skills"
+      ],
+      "uid": "aacfdc201afa1180"
+    },
+    {
+      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "source": "anthropic-news",
+      "published": "2026-12-16T06:37:18.988135+00:00",
+      "body": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+      "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+      "version": "",
+      "category": "model-release",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "e6608e83977b381d"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia\u2019s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "anthropic-news",
+      "published": "2026-12-16T06:37:18.988050+00:00",
+      "body": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia\u2019s war against Ukraine, and how we responded.",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia\u2019s war against Ukraine, and how we responded.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "21f1964dd01dfd84"
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": "anthropic-news",
+      "published": "2026-12-16T06:37:18.988024+00:00",
+      "body": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "f0744f55ed139668"
+    },
+    {
+      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "hackernews",
+      "published": "2026-12-15T17:29:55+00:00",
+      "body": "43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50907830",
+      "summary": "43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50907830",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "9adcdf1adf860dc1"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.348 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.348",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-15T17:10:04.356000+00:00",
+      "body": "Version 2.1.348 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.348 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.348",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "26d7d3a849977596"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hackernews",
+      "published": "2026-12-15T16:19:24+00:00",
+      "body": "196 points, 113 comments. Discussion: https://news.ycombinator.com/item?id=50906767",
+      "summary": "196 points, 113 comments. Discussion: https://news.ycombinator.com/item?id=50906767",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "5b77a73a2fcf1b94"
+    },
     {
       "title": "Introducing a model router for Claude Enterprise",
       "url": "https://claude.com/resources/articles/auto-model-router",
@@ -52,6 +179,21 @@
         "product"
       ],
       "uid": "db58e6bc34062d82"
+    },
+    {
+      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+      "source": "hackernews",
+      "published": "2026-12-15T07:26:51+00:00",
+      "body": "46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955",
+      "summary": "46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "5274d7ea8db4006e"
     },
     {
       "title": "google-cloud-sdk-v1.2.1",
@@ -1110,6 +1252,22 @@
         "paper"
       ],
       "uid": "ae54ac8eb190707e"
+    },
+    {
+      "title": "When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs",
+      "url": "https://arxiv.org/abs/2612.09633v2",
+      "source": "arxiv",
+      "published": "2026-12-06T11:20:15+00:00",
+      "body": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration. We call this the default assistant mode, and we show it is not a vague intuition but a measurable, causally load-bearing direction in the residual stream. Across four instruction-tuned models (Qwen2.5 0.5B/3B/7B, Llama-3.2-3B) plus base-weight controls, states under eight heterogeneous null inputs (empty strings, multilingual greetings, whitespace, emoji, gibberish) are linearly separable from task states with leave-one-out accuracy 1.0 (reproduced at Qwen3.5-9B, LOO 1.0 at the final layer) -- and the separation survives length matching, is not the attention sink, and is absent in raw-text mode (the chat protocol elicits it even from base weights). The mode is causally load-bearing: patching it into a task context flips the output from structured code to \"Hello! How can I help you with writing...\"; ablating it removes the contraction that steering toward rest produces. The mode deepens with scale: rest-ness grows +0.14 -> +0.27 -> +0.28 across 0.5B/3B/7B (peaking at +0.48 mid-layer on Llama-3B). A deployment-time gauge built from turn-1 rest-ness predicts subsequent drift at r = -0.83 to -0.87 (n=24 per model); a knob built from the direction contracts or extends responses without changing a prompt token -- but does not improve arithmetic accuracy (a null we report). Anthropic has documented a \"spiritual bliss attractor\" in Claude-to-Claude dialogue; across twelve 48-turn open self-dialogues, we find no Qwen model approaches the resting manifold, while Llama-3B hugs the boundary (2/3 dialogues marginally crossing). The attractor, if real, is not a property of open models at or below 7B.",
+      "summary": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
+      "version": "",
+      "category": "research",
+      "impact": "fix",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "30b485bdf6301021"
     },
     {
       "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
@@ -4614,170 +4772,6 @@
         "anthropic-sdk-typescript"
       ],
       "uid": "a3e3890c611f7d88"
-    },
-    {
-      "title": "vertex-sdk-v1.1.3",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.3",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-10T16:33:35+00:00",
-      "body": "### Bug Fixes\n\n* **vertex:** send a `;` in the model as `%3B`\n* **vertex:** throw an `AnthropicError` for a project ID, region or model such as `;x`, `.;x` or `..;x`",
-      "summary": "### Bug Fixes * **vertex:** send a `;` in the model as `%3B` * **vertex:** throw an `AnthropicError` for a project ID, region or model such as `;x`, `.;x` or `..;x`",
-      "version": "ertex-sdk-v1.1.3",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "072e60b1077d5af0"
-    },
-    {
-      "title": "sdk-v1.8.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.8.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-10T16:33:32+00:00",
-      "body": "### Features\n\n* **api:** add Claude Tag metrics to the analytics summaries and users reports\n* **api:** add reply_mode to Claude Tag Slack channel settings\n\n\n### Chores\n\n* **docs:** clarify display_name for RBAC Roles created by Anthropic\n* **docs:** clarify plugin delete and skill name conflict descriptions\n* **docs:** clarify when to omit user_profile_id on external keys\n* **docs:** note that Claude Tag settings accept self-hosted runner pools\n\n\n### Documentation\n\n* **examples:** show multiagent when creating a Managed Agents agent",
-      "summary": "### Features * **api:** add Claude Tag metrics to the analytics summaries and users reports * **api:** add reply_mode to Claude Tag Slack channel settings ### Chores * **docs:** clarify display_name for RBAC Roles created by Anthropic * **docs:** clarify plugin delete and skill n\u2026",
-      "version": "sdk-v1.8.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
-      ],
-      "uid": "57b9dfdcec6a5dce"
-    },
-    {
-      "title": "v2.8.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-10T16:32:58+00:00",
-      "body": "### Features\n\n* **api:** add Claude Tag metrics to the analytics summaries and users reports\n* **api:** add reply_mode to Claude Tag Slack channel settings\n\n\n### Bug Fixes\n\n* **bedrock:** send \";\" in a model ID as is, and refuse a model ID whose part before the first \";\" is empty, \".\" or \"..\"\n* **google-cloud:** percent-encode the project, location and workspace ID in the workspace and organization base URL paths\n* **google-cloud:** refuse an empty project, location or workspace ID that would be written into a derived base URL\n* **vertex:** refuse an empty model, project ID or region instead of writing it into the request path\n* **vertex:** send \";\" in the model as %3B in the request path\n\n\n### Chores\n\n* **docs:** clarify display_name for RBAC Roles created by Anthropic\n* **docs:** clarify plugin delete and skill name conflict descriptions\n* **docs:** clarify when to omit user_profile_id on external keys\n* **docs:** note that Claude Tag settings accept self-hosted runner pools\n* **internal:** make three timing tests tolerate slow test machines\n* **internal:** remove a redundant import from the message types\n\n\n### Documentation\n\n* **examples:** show multiagent when creating a Managed Agents agent",
-      "summary": "### Features * **api:** add Claude Tag metrics to the analytics summaries and users reports * **api:** add reply_mode to Claude Tag Slack channel settings ### Bug Fixes * **bedrock:** send \";\" in a model ID as is, and refuse a model ID whose part before the first \";\" is empty, \".\u2026",
-      "version": "2.8.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ],
-      "uid": "5b9f43ace5b32aeb"
-    },
-    {
-      "title": "Introducing the Anthropic Cyber Mission",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "source": "anthropic-news",
-      "published": "2026-11-10T13:31:30.747274+00:00",
-      "body": "We\u2019re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
-      "summary": "We\u2019re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "f3cce56885ad0f5c"
-    },
-    {
-      "title": "Building on our commitment to American scientific discovery",
-      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "source": "anthropic-news",
-      "published": "2026-11-10T13:31:30.747261+00:00",
-      "body": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-      "summary": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "e45ff35d76d66b2e"
-    },
-    {
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "source": "anthropic-news",
-      "published": "2026-11-10T13:31:30.747022+00:00",
-      "body": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "b86054c135082f11"
-    },
-    {
-      "title": "Anthropic to Seek $1.3T Valuation in IPO",
-      "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
-      "source": "hackernews",
-      "published": "2026-11-10T12:49:32+00:00",
-      "body": "56 points, 77 comments. Discussion: https://news.ycombinator.com/item?id=50439616",
-      "summary": "56 points, 77 comments. Discussion: https://news.ycombinator.com/item?id=50439616",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "95755d3934b85a58"
-    },
-    {
-      "title": "JPMorganChase expands Claude Code to more employees across the firm",
-      "url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
-      "source": "claude-blog",
-      "published": "2026-11-10T04:39:03.933190+00:00",
-      "body": "JPMorganChase expands Claude Code to more employees across the firm",
-      "summary": "JPMorganChase expands Claude Code to more employees across the firm",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "624d11cb47b9fac7"
-    },
-    {
-      "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
-      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
-      "source": "claude-blog",
-      "published": "2026-11-10T04:39:03.933178+00:00",
-      "body": "How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.",
-      "summary": "How a team of 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem with general tools, a shared database, and layered safety controls.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "48eb1031afe99dbd"
-    },
-    {
-      "title": "Which Claude model should you build with?",
-      "url": "https://claude.dev/blog/which-claude-model-should-you-build-with/",
-      "source": "claude-blog",
-      "published": "2026-11-10T04:39:03.933165+00:00",
-      "body": "How to choose between Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 by task, cost, and effort level.",
-      "summary": "How to choose between Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 by task, cost, and effort level.",
-      "version": "",
-      "category": "pricing",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "opus",
-        "sonnet",
-        "haiku"
-      ],
-      "uid": "23fa2649b89e980c"
     }
   ]
 }
