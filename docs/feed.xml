@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:37:31 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:01:59 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,118 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Let users sign up and connect to your plugin with their Claude account</title>
+<link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
+<guid isPermaLink="false">frontierfeed:e22503829bee4298</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:40 +0000</pubDate>
+<category>note</category>
+<description>Developers can now add Claude as a sign in option for their plugin. Available today in beta.</description>
+</item>
+<item>
+<title>Introducing the Anthropic Cyber Mission</title>
+<link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
+<guid isPermaLink="false">frontierfeed:f3cce56885ad0f5c</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
+<category>launch</category>
+<description>We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.</description>
+</item>
+<item>
+<title>Building on our commitment to American scientific discovery</title>
+<link>https://www.anthropic.com/news/genesis-mission-commitment</link>
+<guid isPermaLink="false">frontierfeed:e45ff35d76d66b2e</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
+<category>note</category>
+<description>Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.</description>
+</item>
+<item>
+<title>Anthropic launches roadshow for proposed initial public offering</title>
+<link>https://www.anthropic.com/news/roadshow-launch</link>
+<guid isPermaLink="false">frontierfeed:b86054c135082f11</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
+<category>note</category>
+<description>Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.</description>
+</item>
+<item>
+<title>Advancing the Model Hardware Standard with Arm</title>
+<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+<guid isPermaLink="false">frontierfeed:d034fefdf8d3d758</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
+<category>note</category>
+<description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
+</item>
+<item>
+<title>I Believe Anthropic Is Not Trustworthy</title>
+<link>https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy</link>
+<guid isPermaLink="false">frontierfeed:5bc0b89cc66e4f6c</guid>
+<pubDate>Wed, 16 Dec 2026 17:29:10 +0000</pubDate>
+<category>note</category>
+<description>49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761</description>
+</item>
+<item>
+<title>google-cloud-sdk-v1.2.2</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2</link>
+<guid isPermaLink="false">frontierfeed:baeeb3eaa42a96f7</guid>
+<pubDate>Wed, 16 Dec 2026 16:44:10 +0000</pubDate>
+<category>api</category>
+<description>### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies</description>
+</item>
+<item>
+<title>aws-sdk-v1.2.2</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2</link>
+<guid isPermaLink="false">frontierfeed:41272e5729e99065</guid>
+<pubDate>Wed, 16 Dec 2026 16:44:06 +0000</pubDate>
+<category>api</category>
+<description>### Bug Fixes * **aws:** don&#x27;t reuse fallback credentials in place of a named profile&#x27;s * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata…</description>
+</item>
+<item>
+<title>foundry-sdk-v1.2.2</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2</link>
+<guid isPermaLink="false">frontierfeed:8eb4c604adabb02b</guid>
+<pubDate>Wed, 16 Dec 2026 16:44:02 +0000</pubDate>
+<category>api</category>
+<description>### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies</description>
+</item>
+<item>
+<title>bedrock-sdk-v1.4.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0</link>
+<guid isPermaLink="false">frontierfeed:153042cf0e8665a8</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:59 +0000</pubDate>
+<category>api</category>
+<description>### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO,…</description>
+</item>
+<item>
+<title>vertex-sdk-v1.2.2</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2</link>
+<guid isPermaLink="false">frontierfeed:b1a0f67c33705c8a</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:55 +0000</pubDate>
+<category>api</category>
+<description>### Chores * **internal:** remove unused dev dependencies</description>
+</item>
+<item>
+<title>[breaking] sdk-v1.22.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0</link>
+<guid isPermaLink="false">frontierfeed:5876553c0eefcd7f</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:51 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…</description>
+</item>
+<item>
+<title>[breaking] v2.22.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0</link>
+<guid isPermaLink="false">frontierfeed:9560c7768e501d40</guid>
+<pubDate>Wed, 16 Dec 2026 16:42:17 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.349 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349</link>
+<guid isPermaLink="false">frontierfeed:14d0cf2da361757a</guid>
+<pubDate>Wed, 16 Dec 2026 15:17:50 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
 <item>
 <title>Making Claude Science easier to use and share</title>
 <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
@@ -702,118 +814,6 @@
 <pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
 <category>note</category>
 <description>We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards.</description>
-</item>
-<item>
-<title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-<link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
-<guid isPermaLink="false">frontierfeed:cdce9bc75ad3c88a</guid>
-<pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
-<category>note</category>
-<description>87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658</description>
-</item>
-<item>
-<title>Nepotism at Anthropic</title>
-<link>https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/</link>
-<guid isPermaLink="false">frontierfeed:7aaa0bdce2816026</guid>
-<pubDate>Sat, 05 Dec 2026 15:16:06 +0000</pubDate>
-<category>note</category>
-<description>43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350</description>
-</item>
-<item>
-<title>v2.7.0</title>
-<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0</link>
-<guid isPermaLink="false">frontierfeed:01249ae8b3152de4</guid>
-<pubDate>Sat, 05 Dec 2026 09:05:24 +0000</pubDate>
-<category>pricing</category>
-<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** | | `@modelcontextprotocol/server-mem…</description>
-</item>
-<item>
-<title>Measuring model capabilities for pacing the frontier</title>
-<link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-<guid isPermaLink="false">frontierfeed:1476af2aa72c8f8c</guid>
-<pubDate>Fri, 04 Dec 2026 19:32:35 +0000</pubDate>
-<category>note</category>
-<description>140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700</description>
-</item>
-<item>
-<title>v1.0.295</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295</link>
-<guid isPermaLink="false">frontierfeed:15cdcff12567b852</guid>
-<pubDate>Fri, 04 Dec 2026 19:28:05 +0000</pubDate>
-<category>claude-code</category>
-<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295</description>
-</item>
-<item>
-<title>Containing AI agents with honeytokens</title>
-<link>https://www.anthropic.com/research/honeytokens</link>
-<guid isPermaLink="false">frontierfeed:0193e35332ba5f83</guid>
-<pubDate>Fri, 04 Dec 2026 19:15:03 +0000</pubDate>
-<category>note</category>
-<description>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</description>
-</item>
-<item>
-<title>Claude still falls for old jailbreak exploits</title>
-<link>https://spectrum.ieee.org/anthropic-ipo-security</link>
-<guid isPermaLink="false">frontierfeed:8634dac868fce64c</guid>
-<pubDate>Fri, 04 Dec 2026 18:03:19 +0000</pubDate>
-<category>note</category>
-<description>85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.337 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.337</link>
-<guid isPermaLink="false">frontierfeed:633642917339f265</guid>
-<pubDate>Fri, 04 Dec 2026 17:10:04 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>OpenAI trails internal targets in year-end push to increase revenue</title>
-<link>https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56</link>
-<guid isPermaLink="false">frontierfeed:cfbc0e32ffd4a1cd</guid>
-<pubDate>Fri, 04 Dec 2026 11:26:34 +0000</pubDate>
-<category>note</category>
-<description>54 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50759372</description>
-</item>
-<item>
-<title>v1.0.294</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294</link>
-<guid isPermaLink="false">frontierfeed:aa80548cd40cf749</guid>
-<pubDate>Thu, 03 Dec 2026 20:18:28 +0000</pubDate>
-<category>claude-code</category>
-<description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.293...v1.0.294</description>
-</item>
-<item>
-<title>Understanding the business value of Claude Code</title>
-<link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
-<guid isPermaLink="false">frontierfeed:3dd3388135d77ca0</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:34 +0000</pubDate>
-<category>claude-code</category>
-<description>We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.</description>
-</item>
-<item>
-<title>Introducing Claude Sonnet 5.5</title>
-<link>https://www.anthropic.com/claude-sonnet-5-5</link>
-<guid isPermaLink="false">frontierfeed:361da431c7af83fe</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>model-release</category>
-<description>Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.</description>
-</item>
-<item>
-<title>Introducing Claude Haiku 5.5</title>
-<link>https://www.anthropic.com/claude-haiku-5-5</link>
-<guid isPermaLink="false">frontierfeed:903a41d0fe841e64</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>model-release</category>
-<description>Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.</description>
-</item>
-<item>
-<title>Physicist Christopher Stubbs joins Anthropic&#x27;s Long-Term Benefit Trust</title>
-<link>https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust</link>
-<guid isPermaLink="false">frontierfeed:aa9fefa2be90e4ed</guid>
-<pubDate>Thu, 03 Dec 2026 19:34:32 +0000</pubDate>
-<category>note</category>
-<description>Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.</description>
 </item>
 </channel>
 </rss>

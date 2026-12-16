@@ -9,6 +9,204 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:e22503829bee4298",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "content_text": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "date_published": "2026-12-16T18:01:40.285027+00:00",
+      "tags": [
+        "note",
+        "feature",
+        "official",
+        "product",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:f3cce56885ad0f5c",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "title": "Introducing the Anthropic Cyber Mission",
+      "summary": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+      "content_text": "We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+      "date_published": "2026-12-16T18:01:38.139465+00:00",
+      "tags": [
+        "launch",
+        "feature",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:e45ff35d76d66b2e",
+      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+      "title": "Building on our commitment to American scientific discovery",
+      "summary": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "content_text": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "date_published": "2026-12-16T18:01:38.139451+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:b86054c135082f11",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "content_text": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "date_published": "2026-12-16T18:01:38.139245+00:00",
+      "tags": [
+        "note",
+        "feature",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:d034fefdf8d3d758",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "content_text": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "date_published": "2026-12-16T18:01:38.139089+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:5bc0b89cc66e4f6c",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "title": "I Believe Anthropic Is Not Trustworthy",
+      "summary": "49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "content_text": "49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "date_published": "2026-12-16T17:29:10+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:baeeb3eaa42a96f7",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
+      "title": "google-cloud-sdk-v1.2.2",
+      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
+      "content_text": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
+      "date_published": "2026-12-16T16:44:10+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:41272e5729e99065",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2",
+      "title": "aws-sdk-v1.2.2",
+      "summary": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata…",
+      "content_text": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata…",
+      "date_published": "2026-12-16T16:44:06+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:8eb4c604adabb02b",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
+      "title": "foundry-sdk-v1.2.2",
+      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
+      "content_text": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
+      "date_published": "2026-12-16T16:44:02+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:153042cf0e8665a8",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
+      "title": "bedrock-sdk-v1.4.0",
+      "summary": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO,…",
+      "content_text": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO,…",
+      "date_published": "2026-12-16T16:43:59+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:b1a0f67c33705c8a",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+      "title": "vertex-sdk-v1.2.2",
+      "summary": "### Chores * **internal:** remove unused dev dependencies",
+      "content_text": "### Chores * **internal:** remove unused dev dependencies",
+      "date_published": "2026-12-16T16:43:55+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript"
+      ]
+    },
+    {
+      "id": "frontierfeed:5876553c0eefcd7f",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+      "title": "sdk-v1.22.0",
+      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
+      "content_text": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
+      "date_published": "2026-12-16T16:43:51+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-typescript",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:9560c7768e501d40",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "title": "v2.22.0",
+      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
+      "content_text": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
+      "date_published": "2026-12-16T16:42:17+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-python",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:14d0cf2da361757a",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349",
+      "title": "@anthropic-ai/claude-code 2.1.349 published",
+      "summary": "Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-16T15:17:50.010000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
       "id": "frontierfeed:4ff3aae9f73fd160",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
       "title": "Making Claude Science easier to use and share",
@@ -1205,200 +1403,6 @@
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "content_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "date_published": "2026-12-05T19:20:26.357900+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:cdce9bc75ad3c88a",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658",
-      "content_text": "87 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50775658",
-      "date_published": "2026-12-05T17:24:50+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:7aaa0bdce2816026",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-      "title": "Nepotism at Anthropic",
-      "summary": "43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350",
-      "content_text": "43 points, 18 comments. Discussion: https://news.ycombinator.com/item?id=50774350",
-      "date_published": "2026-12-05T15:16:06+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:01249ae8b3152de4",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
-      "title": "v2.7.0",
-      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** | | `@modelcontextprotocol/server-mem…",
-      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** | | `@modelcontextprotocol/server-mem…",
-      "date_published": "2026-12-05T09:05:24+00:00",
-      "tags": [
-        "pricing",
-        "feature",
-        "release",
-        "servers",
-        "mcp"
-      ]
-    },
-    {
-      "id": "frontierfeed:1476af2aa72c8f8c",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "summary": "140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700",
-      "content_text": "140 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50765700",
-      "date_published": "2026-12-04T19:32:35+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:15cdcff12567b852",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.295",
-      "title": "v1.0.295",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.294...v1.0.295",
-      "date_published": "2026-12-04T19:28:05+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:0193e35332ba5f83",
-      "url": "https://www.anthropic.com/research/honeytokens",
-      "title": "Containing AI agents with honeytokens",
-      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
-      "content_text": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
-      "date_published": "2026-12-04T19:15:03.610292+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:8634dac868fce64c",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475",
-      "content_text": "85 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=50764475",
-      "date_published": "2026-12-04T18:03:19+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:633642917339f265",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.337",
-      "title": "@anthropic-ai/claude-code 2.1.337 published",
-      "summary": "Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.337 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-04T17:10:04.750000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:cfbc0e32ffd4a1cd",
-      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-      "title": "OpenAI trails internal targets in year-end push to increase revenue",
-      "summary": "54 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50759372",
-      "content_text": "54 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50759372",
-      "date_published": "2026-12-04T11:26:34+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:aa80548cd40cf749",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.294",
-      "title": "v1.0.294",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.293...v1.0.294",
-      "content_text": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.293...v1.0.294",
-      "date_published": "2026-12-03T20:18:28+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:3dd3388135d77ca0",
-      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-      "title": "Understanding the business value of Claude Code",
-      "summary": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
-      "content_text": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
-      "date_published": "2026-12-03T19:34:34.336999+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:361da431c7af83fe",
-      "url": "https://www.anthropic.com/claude-sonnet-5-5",
-      "title": "Introducing Claude Sonnet 5.5",
-      "summary": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
-      "content_text": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
-      "date_published": "2026-12-03T19:34:32.261884+00:00",
-      "tags": [
-        "model-release",
-        "feature",
-        "official",
-        "news",
-        "sonnet"
-      ]
-    },
-    {
-      "id": "frontierfeed:903a41d0fe841e64",
-      "url": "https://www.anthropic.com/claude-haiku-5-5",
-      "title": "Introducing Claude Haiku 5.5",
-      "summary": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
-      "content_text": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
-      "date_published": "2026-12-03T19:34:32.261835+00:00",
-      "tags": [
-        "model-release",
-        "feature",
-        "official",
-        "news",
-        "haiku"
-      ]
-    },
-    {
-      "id": "frontierfeed:aa9fefa2be90e4ed",
-      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-      "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
-      "content_text": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
-      "date_published": "2026-12-03T19:34:32.261745+00:00",
       "tags": [
         "note",
         "info",

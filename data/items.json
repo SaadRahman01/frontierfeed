@@ -1,6 +1,232 @@
 {
   "items": [
     {
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "source": "claude-blog",
+      "published": "2026-12-16T18:01:40.285027+00:00",
+      "body": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product",
+        "skills"
+      ],
+      "uid": "e22503829bee4298"
+    },
+    {
+      "title": "Introducing the Anthropic Cyber Mission",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "source": "anthropic-news",
+      "published": "2026-12-16T18:01:38.139465+00:00",
+      "body": "We\u2019re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+      "summary": "We\u2019re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.",
+      "version": "",
+      "category": "launch",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "f3cce56885ad0f5c"
+    },
+    {
+      "title": "Building on our commitment to American scientific discovery",
+      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+      "source": "anthropic-news",
+      "published": "2026-12-16T18:01:38.139451+00:00",
+      "body": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "summary": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "e45ff35d76d66b2e"
+    },
+    {
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "source": "anthropic-news",
+      "published": "2026-12-16T18:01:38.139245+00:00",
+      "body": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "b86054c135082f11"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "anthropic-news",
+      "published": "2026-12-16T18:01:38.139089+00:00",
+      "body": "We\u2019re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "summary": "We\u2019re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "d034fefdf8d3d758"
+    },
+    {
+      "title": "I Believe Anthropic Is Not Trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "source": "hackernews",
+      "published": "2026-12-16T17:29:10+00:00",
+      "body": "49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "summary": "49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "5bc0b89cc66e4f6c"
+    },
+    {
+      "title": "google-cloud-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-16T16:44:10+00:00",
+      "body": "### Chores\n\n* **internal:** generate the clients for other platforms\n* **internal:** remove unused dev dependencies",
+      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
+      "version": "google-cloud-sdk-v1.2.2",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "baeeb3eaa42a96f7"
+    },
+    {
+      "title": "aws-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-16T16:44:06+00:00",
+      "body": "### Bug Fixes\n\n* **aws:** don't reuse fallback credentials in place of a named profile's\n* **aws:** reuse temporary AWS credentials across requests\n\n  `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata endpoint, or `credential_process` each time. Credentials from the default chain that have an expiry are now kept on the client until five minutes before they expire, and shared with `withOptions()` copies that use the same profile. They are also dropped after a 401 or 403 response: that request still fails, and the next one looks them up again. Requests that start within ten seconds of a pending lookup wait for it.\n\n  A change to `AWS_PROFILE`, `AWS_ROLE_ARN` or similar variables now takes effect at the next lookup, or on a new client. Keys in `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` are still read for every request, and credentials with no expiry are not kept. To control caching yourself, pass `providerChainResolver`, which is still called for every request.\n\n\n### Chores\n\n* **deps:** update the AWS dependencies of the Bedrock and AWS packages\n* **internal:** remove unused dev dependencies",
+      "summary": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata\u2026",
+      "version": "aws-sdk-v1.2.2",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "41272e5729e99065"
+    },
+    {
+      "title": "foundry-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-16T16:44:02+00:00",
+      "body": "### Chores\n\n* **internal:** generate the clients for other platforms\n* **internal:** remove unused dev dependencies",
+      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
+      "version": "foundry-sdk-v1.2.2",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "8eb4c604adabb02b"
+    },
+    {
+      "title": "bedrock-sdk-v1.4.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-16T16:43:59+00:00",
+      "body": "### Features\n\n* **bedrock:** support token counting on the Bedrock client\n\n\n### Bug Fixes\n\n* **bedrock:** reuse temporary AWS credentials across requests\n\n  `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata endpoint, or `credential_process` each time. Credentials from the default chain that have an expiry are now kept on the client until five minutes before they expire, and shared with `withOptions()` copies that use the same profile. They are also dropped after a 401 or 403 response: that request still fails, and the next one looks them up again. Requests that start within ten seconds of a pending lookup wait for it.\n\n  A change to `AWS_PROFILE`, `AWS_ROLE_ARN` or similar variables now takes effect at the next lookup, or on a new client. Keys in `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` are still read for every request, and credentials with no expiry are not kept. To control caching yourself, pass `providerChainResolver`, which is still called for every request.\n\n\n### Chores\n\n* **deps:** update the AWS dependencies of the Bedrock and AWS packages\n* **internal:** remove unused dev dependencies",
+      "summary": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO,\u2026",
+      "version": "bedrock-sdk-v1.4.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "153042cf0e8665a8"
+    },
+    {
+      "title": "vertex-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-16T16:43:55+00:00",
+      "body": "### Chores\n\n* **internal:** remove unused dev dependencies",
+      "summary": "### Chores * **internal:** remove unused dev dependencies",
+      "version": "ertex-sdk-v1.2.2",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript"
+      ],
+      "uid": "b1a0f67c33705c8a"
+    },
+    {
+      "title": "sdk-v1.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-16T16:43:51+00:00",
+      "body": "### Features\n\n* **api:** add IAM user and root user caller types for Amazon Bedrock\n* **api:** add plugin IDs to organization plugin analytics\n* **api:** add support for telemetry destinations outside beta\n* **api:** remove deprecated fields from beta telemetry destinations\n\n  The beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally available API.\n\n  Read `last_error`, `last_error_at` and `last_success_at` under `delivery_health.traces` instead of directly under `delivery_health`. The API's response to a delete has `telemetry_destination_id` instead of `id`.\n\n\n### Bug Fixes\n\n* **aws:** don't reuse fallback credentials in place of a named profile's\n* **client:** correct the token usage reported for server-side and streamed fallbacks, including on OpenTelemetry spans\n\n\n### Chores\n\n* **deps:** bump vite and cross-spawn in the dev lockfile\n* **deps:** update the AWS dependencies of the Bedrock and AWS packages\n* **docs:** clarify when Compliance Access Keys are accepted\n* **docs:** describe plugin retry codes, scan findings and rate limits\n* **docs:** name flat fees as a case where the Analytics API model field is null\n* **docs:** update field descriptions for Amazon Bedrock\n* **docs:** use us-east-1 in the External Storage region examples\n* **internal:** add a cache for temporary credentials\n* **internal:** add a script that updates the lockfile\n* **internal:** generate the clients for other platforms\n* **internal:** remove unused dev dependencies\n* **internal:** set up the dev container's TLS before its features\n* **internal:** update code owners\n* **internal:** update what the dev container installs\n\n\n### Documentation\n\n* **api:** clarify compaction block descriptions",
+      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be\u2026",
+      "version": "sdk-v1.22.0",
+      "category": "deprecation",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "skills"
+      ],
+      "uid": "5876553c0eefcd7f"
+    },
+    {
+      "title": "v2.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-16T16:42:17+00:00",
+      "body": "### Features\n\n* **api:** add IAM user and root user caller types for Amazon Bedrock\n* **api:** add plugin IDs to organization plugin analytics\n* **api:** add support for telemetry destinations outside beta\n* **api:** remove deprecated fields from beta telemetry destinations\n\n  The beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally available API.\n\n  Read `last_error`, `last_error_at` and `last_success_at` under `delivery_health.traces` instead of directly under `delivery_health`. The API's response to a delete has `telemetry_destination_id` instead of `id`.\n\n* **bedrock:** support token counting on the Bedrock client\n\n\n### Bug Fixes\n\n* **client:** correct the token usage reported for server-side and streamed fallbacks, including on OpenTelemetry spans\n* **client:** count a fallback during a stream as a resend on OpenTelemetry spans\n* **client:** trim the API key and keep it out of header errors\n\n  An API key or auth token that starts or ends with a line break, or ends in a space, now works. For one with a line break inside, the traceback of the `APIConnectionError` no longer contains the key.\n\n\n### Chores\n\n* **docs:** clarify when Compliance Access Keys are accepted\n* **docs:** describe plugin retry codes, scan findings and rate limits\n* **docs:** name flat fees as a case where the Analytics API model field is null\n* **docs:** update field descriptions for Amazon Bedrock\n* **docs:** use us-east-1 in the External Storage region examples\n* **internal:** generate the platform clients\n* **internal:** keep a blank credential header when trimming\n* **internal:** load the platform clients' modules in lib with the package\n* **internal:** set up the dev container's TLS before its features\n* **internal:** stop two random failures of the session tool runner property tests\n* **internal:** update code owners\n* **internal:** use newer TLS settings for Python in the dev container\n\n\n### Documentation\n\n* **api:** clarify compaction block descriptions",
+      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be\u2026",
+      "version": "2.22.0",
+      "category": "deprecation",
+      "impact": "breaking",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "skills"
+      ],
+      "uid": "9560c7768e501d40"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.349 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-16T15:17:50.010000+00:00",
+      "body": "Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.349",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "14d0cf2da361757a"
+    },
+    {
       "title": "Making Claude Science easier to use and share",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
       "source": "claude-blog",
@@ -4548,226 +4774,6 @@
         "community"
       ],
       "uid": "246469d1ce7c3da6"
-    },
-    {
-      "title": "Show HN: Klad, a paint app your coding agent can drive (source-available)",
-      "url": "https://github.com/klad-app/klad",
-      "source": "hackernews",
-      "published": "2026-11-11T16:00:50+00:00",
-      "body": "67 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50454951",
-      "summary": "67 points, 28 comments. Discussion: https://news.ycombinator.com/item?id=50454951",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "83be31095076e215"
-    },
-    {
-      "title": "Show HN: Yogurt \u2013 Free, private, open-source alternative to Granola",
-      "url": "https://github.com/FrigadeHQ/yogurt",
-      "source": "hackernews",
-      "published": "2026-11-11T15:33:06+00:00",
-      "body": "139 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50454625",
-      "summary": "139 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50454625",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ab87b30e0032c54a"
-    },
-    {
-      "title": "v2.4.0",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0",
-      "source": "github:modelcontextprotocol/servers",
-      "published": "2026-11-11T07:07:16+00:00",
-      "body": "## Security fixes\n\nv2.4.0 fixes six vulnerabilities in three servers. Upgrade `@modelcontextprotocol/server-filesystem` to 2.3.0,\nand `mcp-server-git` and `mcp-server-fetch` to 2026.11.11.\n\n| Package | Affected | Fixed in |\n| --- | --- | --- |\n| `@modelcontextprotocol/server-filesystem` | all versions before 2.3.0, and date versions 2025.1.14 through 2026.8.31 | 2.3.0 |\n| `mcp-server-git` | through 2026.11.4 | 2026.11.11 |\n| `mcp-server-fetch` | through 2026.11.4 | 2026.11.11 |\n\n### `@modelcontextprotocol/server-filesystem` 2.3.0\n\n* **Reads stay with the file that was checked** (Linux and macOS). The read tools and file resources now open a file relative to the directory that was checked, as writes already did, so a directory swapped for a symlink between the access check and the read can no longer return a file from outside the allowed directories. A FIFO, socket or device is refused rather than read. **On Windows this narrows the race without closing it**, as for writes (#5260) ([GHSA-p9cv-8g75-4xcg](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-p9cv-8g75-4xcg))\n* **`move_file` moves only the source it checked.** A move within one device first takes the source out of its own checked directory under a fresh name, so a source directory swapped for a symlink can no longer bring an outside file into the allowed directories, where it would become readable ([GHSA-7m4x-rv66-mxhh](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-7m4x-rv66-mxhh))\n\n### `mcp-server-git` 2026.11.11\n\n* **A repository's own Git configuration can no longer make the server run a program.** A read-only call such as `git_status` on an untrusted repository used to run a command named in its `.git/config` (`core.fsmonitor`, `diff.external`, hooks, filter and merge drivers, signing) with the server's privileges. Every Git command now overrides those settings, and a Git older than 2.31, which would ignore the overrides, is refused ([GHSA-6hqx-gqrx-c5r2](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6hqx-gqrx-c5r2))\n* **`--repository` confinement covers alternate object stores, linked worktrees and links in the Git directory.** A repository inside the allowed one could read another repository's objects through `objects/info/alternates`, or pass a linked worktree's Git directory off as the allowed repository's. Both are refused, as is a symlink in a Git directory that leads outside the allowed repository. **On Windows a directory junction is not yet covered** (#5520) ([GHSA-q74p-4wrc-q7w6](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6))\n\n### `mcp-server-fetch` 2026.11.11\n\n* **IPv6 site-local addresses are private.** The private-address guard read `fec0::/10` as public. It is now refused, and so is any IPv6 address outside global unicast (`2000::/3`) that does not carry an IPv4 address ([GHSA-3rxj-6jhw-qfv7](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3rxj-6jhw-qfv7))\n* **robots.txt is matched against the path the site will resolve**, as well as the path as written, so `//private` or `/x/../private` can no longer get past `Disallow: /private` ([GHSA-f9hh-cmx9-2f23](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f9hh-cmx9-2f23))\n\n### Upgrading from a date-versioned npm release\n\nThe TypeScript servers moved from date versions (2025.x, 2026.x) to semantic versions in 1.0.0. Package managers rank 2.3.0 below every 2025.x and 2026.x version, so they won't offer it as an upgrade. If you are on a date version of `@modelcontextprotocol/server-filesystem`, install 2.3.0 explicitly: `npm install @modelcontextprotocol/server-filesystem@2.3.0`.\n\n## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.3.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-filesystem` | `2.3.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.1.1` | npm | **published** |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.1.1` | npm | unchanged |\r\n| `mcp-server-fetch` | `2026.11.11` | PyPI | **published** |\r\n| `mcp-server-git` | `2026.11.11` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.11.11` | PyPI | **published** |\r\n\r\nRelease ledger: [v2/chore/5509-release-v2.4.0](https://claude.ai/artifact/Wdm6VAnQ7tXoNmVKZPQsDf)\r\n\r\n## @modelcontextprotocol/server-everything 2.3.0\r\n\r\n### What's Changed\r\n\r\n* fix(everything): count tasks/update answers in UTF-8 bytes by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5449\r\n* everything: bind the HTTP transports to loopback by default, with HOST to widen by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5452\r\n* feat: describe every tool input property (#3669) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5475\r\n* chore(deps): monthly dependency refresh (November 2026) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5476\r\n* fix(docker): run every server image as its non-root user by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5473\r\n* chore(everything): drop the unused jszip dependency by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5478\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5470\r\n* Release v2.4.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5518\r\n\r\n## @modelcontextprotocol/server-filesystem 2.3.0\r\n\r\n### What's Changed\r\n\r\n* chore(docker): build filesystem, memory and sequentialthinking from the workspace lockfile by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5469\r\n* feat: describe every tool input property (#3669) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5475\r\n* feat(filesystem, memory): say when to use each list and delete tool by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5460\r\n* fix(docker): run every server image as its non-root user by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5473\r\n* fix(filesystem): read search_files excludePatterns like directory_tree by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5446\r\n* fix(filesystem): an excludePatterns glob ending in \"/**\" prunes the directory it names by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5456\r\n* fix(filesystem): match edit_file oldText that ends with a newline by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5447\r\n* fix(filesystem): report a missing parent directory, not a raw chdir error by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5448\r\n* feat(filesystem): refuse NTFS alternate-data-stream paths on Windows by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5450\r\n* feat(filesystem): refuse Windows device names and trailing dots/spaces in paths by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5458\r\n* filesystem: per-directory read-only access with --read-only-dir by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5451\r\n* fix(filesystem): GHSA-p9cv-8g75-4xcg by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5516\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5470\r\n* Release v2.4.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5518\r\n\r\n## @modelcontextprotocol/server-memory 2.1.1\r\n\r\n### What's Changed\r\n\r\n* chore(docker): build filesystem, memory and sequentialthinking from the workspace lockfile by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5469\r\n* feat: describe every tool input property (#3669) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5475\r\n* feat(filesystem, m",
-      "summary": "## Security fixes v2.4.0 fixes six vulnerabilities in three servers. Upgrade `@modelcontextprotocol/server-filesystem` to 2.3.0, and `mcp-server-git` and `mcp-server-fetch` to 2026.11.11.",
-      "version": "2.4.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "servers",
-        "mcp"
-      ],
-      "uid": "3db837a6b7c3f5e4"
-    },
-    {
-      "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS",
-      "url": "https://github.com/adrbn/bo2-mac",
-      "source": "hackernews",
-      "published": "2026-11-11T04:56:47+00:00",
-      "body": "100 points, 45 comments. Discussion: https://news.ycombinator.com/item?id=50449891",
-      "summary": "100 points, 45 comments. Discussion: https://news.ycombinator.com/item?id=50449891",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "8331b94d07541176"
-    },
-    {
-      "title": "Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen",
-      "url": "https://arxiv.org/abs/2611.14935v1",
-      "source": "arxiv",
-      "published": "2026-11-11T02:35:53+00:00",
-      "body": "Racial and ethnic minority patients receive less pain treatment than non-Hispanic White patients, and large language models (LLMs) used as medical AI could reproduce that bias. Prior audits tested a few proprietary models, stated race explicitly and rarely measured the models' own response instability. In exploratory, non-preregistered analyses, Study 1 had four open-weight LLMs assess six acute-pain vignettes in every combination of four races and two sexes, with identity stated or cued only by a name (two names per group), comparing each identity with a White male reference on the same case and sampling seed. In Study 2, 24 configurations of 17 models, including OpenAI's GPT-4.1 mini and gpt-oss, Anthropic's Claude Haiku 4.5, Google's Gemini 2.5 Flash, Meta's Llama, DeepSeek and Qwen, with reasoning on and off and at two precisions, answered the same vignettes and the 50 clinician-written Q-Pain cases. In this single-prompt, JSON-constrained task, no difference survived correction in Study 1, none of 1,386 comparisons survived the false discovery rate in Study 2, and every pain-severity difference was equivalent to zero within one point on a 0-10 scale (within a quarter point for 237 of 238 Q-Pain comparisons). Opioid decisions were bounded less precisely (Study 1 could not exclude differences of about 20 percentage points), so they show no detected difference, not proof of none. The few differences surviving correction within a model favoured Black patients. Models differed far more from one another and across their own settings than between patients (the reference patient received the high opioid dose in 6% to 93% of responses), although serving software, provider and prompt format also differed. Fairness audits of clinical AI should use several names per group, pair comparisons on the seed, report the noise floor and test each deployed configuration.",
-      "summary": "Racial and ethnic minority patients receive less pain treatment than non-Hispanic White patients, and large language models (LLMs) used as medical AI could reproduce that bias.",
-      "version": "",
-      "category": "research",
-      "impact": "info",
-      "tags": [
-        "research",
-        "paper",
-        "haiku"
-      ],
-      "uid": "8203470605ce5b76"
-    },
-    {
-      "title": "After 7 months, Glasswing overwelms maintainers with underwhelming findings",
-      "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-      "source": "hackernews",
-      "published": "2026-11-10T22:17:56+00:00",
-      "body": "174 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50447074",
-      "summary": "174 points, 68 comments. Discussion: https://news.ycombinator.com/item?id=50447074",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "9ada84a1fc3ca691"
-    },
-    {
-      "title": "Tracking Anthropic-discovered vulnerabilities",
-      "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
-      "source": "hackernews",
-      "published": "2026-11-10T22:17:56+00:00",
-      "body": "390 points, 180 comments. Discussion: https://news.ycombinator.com/item?id=50447074",
-      "summary": "390 points, 180 comments. Discussion: https://news.ycombinator.com/item?id=50447074",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "dc92c6bf09174766"
-    },
-    {
-      "title": "How Curative is building a national provider network with agents on Claude",
-      "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-      "source": "claude-blog",
-      "published": "2026-11-10T20:51:50.948240+00:00",
-      "body": "Curative\u2019s deal-making agent negotiates 2,000+ provider contracts a week.",
-      "summary": "Curative\u2019s deal-making agent negotiates 2,000+ provider contracts a week.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "010ad6feeea6633c"
-    },
-    {
-      "title": "Your apps can now open in Claude, and Claude can work in them",
-      "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
-      "source": "claude-blog",
-      "published": "2026-11-10T20:51:50.948215+00:00",
-      "body": "Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.",
-      "summary": "Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "3564ee9f6a36316f"
-    },
-    {
-      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-      "source": "claude-blog",
-      "published": "2026-11-10T20:51:50.948185+00:00",
-      "body": "Work at the speed of thought",
-      "summary": "Work at the speed of thought",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "0a0eaf5b41558fa7"
-    },
-    {
-      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-      "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-      "source": "claude-blog",
-      "published": "2026-11-10T20:51:50.948135+00:00",
-      "body": "Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.",
-      "summary": "Now you can brainstorm on whiteboards, build sheets, and share data directly in Claude.",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "ea4105b0561fd254"
-    },
-    {
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance",
-      "source": "hackernews",
-      "published": "2026-11-10T18:01:15+00:00",
-      "body": "139 points, 39 comments. Discussion: https://news.ycombinator.com/item?id=50443812",
-      "summary": "139 points, 39 comments. Discussion: https://news.ycombinator.com/item?id=50443812",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "fb31fadf9837c805"
-    },
-    {
-      "title": "google-cloud-sdk-v1.1.4",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.4",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-10T16:33:40+00:00",
-      "body": "### Bug Fixes\n\n* **google-cloud:** throw an `AnthropicError` for a project, location or workspace ID such as `;x`, `.;x` or `..;x`",
-      "summary": "### Bug Fixes * **google-cloud:** throw an `AnthropicError` for a project, location or workspace ID such as `;x`, `.;x` or `..;x`",
-      "version": "google-cloud-sdk-v1.1.4",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "da3160e618747fcb"
-    },
-    {
-      "title": "bedrock-sdk-v1.1.2",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.2",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-10T16:33:38+00:00",
-      "body": "### Bug Fixes\n\n* **bedrock:** throw an `AnthropicError` for a model such as `;x`, `.;x` or `..;x`",
-      "summary": "### Bug Fixes * **bedrock:** throw an `AnthropicError` for a model such as `;x`, `.;x` or `..;x`",
-      "version": "bedrock-sdk-v1.1.2",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "a3e3890c611f7d88"
     }
   ]
 }
