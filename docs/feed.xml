@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:14:40 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:06:14 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Condemn Alpöge and Anthropic&#x27;s anti-scientific behavior</title>
+<link>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</link>
+<guid isPermaLink="false">frontierfeed:96caa7d7c9b0885b</guid>
+<pubDate>Thu, 17 Dec 2026 04:20:49 +0000</pubDate>
+<category>note</category>
+<description>88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674</description>
+</item>
 <item>
 <title>Advancing Claude for Microsoft 365</title>
 <link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
@@ -38,6 +46,14 @@
 <pubDate>Thu, 17 Dec 2026 00:14:28 +0000</pubDate>
 <category>claude-code</category>
 <description>Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.</description>
+</item>
+<item>
+<title>Show HN: I&#x27;m 80 and built a wisdom playground with AI</title>
+<link>https://wisdomtable.ai/</link>
+<guid isPermaLink="false">frontierfeed:edc7c7c6a55cb7a0</guid>
+<pubDate>Wed, 16 Dec 2026 23:02:25 +0000</pubDate>
+<category>note</category>
+<description>219 points, 46 comments. Discussion: https://news.ycombinator.com/item?id=50927560</description>
 </item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.351 published</title>
@@ -184,6 +200,14 @@
 <description>Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.</description>
 </item>
 <item>
+<title>What the block-level entropy production of language models leaves out: the reversal-symmetric part of arrangement profiles</title>
+<link>https://arxiv.org/abs/2612.26012v1</link>
+<guid isPermaLink="false">frontierfeed:814ea7ecb74b590e</guid>
+<pubDate>Wed, 16 Dec 2026 06:55:27 +0000</pubDate>
+<category>research</category>
+<description>Sagawa&#x27;s block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.</description>
+</item>
+<item>
 <title>Making Claude Science easier to use and share</title>
 <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
 <guid isPermaLink="false">frontierfeed:4ff3aae9f73fd160</guid>
@@ -222,6 +246,14 @@
 <pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
 <category>note</category>
 <description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+</item>
+<item>
+<title>When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding</title>
+<link>https://arxiv.org/abs/2612.25450v1</link>
+<guid isPermaLink="false">frontierfeed:4200b58d63c309d7</guid>
+<pubDate>Tue, 15 Dec 2026 20:33:19 +0000</pubDate>
+<category>research</category>
+<description>Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?</description>
 </item>
 <item>
 <title>Disrupting Claude&#x27;s use in a deceptive recruitment operation for Russia&#x27;s war</title>
@@ -782,38 +814,6 @@
 <pubDate>Mon, 07 Dec 2026 18:38:07 +0000</pubDate>
 <category>claude-code</category>
 <description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
-</item>
-<item>
-<title>[breaking] v2.18.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0</link>
-<guid isPermaLink="false">frontierfeed:9611b235e664756a</guid>
-<pubDate>Mon, 07 Dec 2026 18:36:26 +0000</pubDate>
-<category>claude-code</category>
-<description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
-</item>
-<item>
-<title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
-<link>https://twitter.com/game00dev/status/2129709935953076495</link>
-<guid isPermaLink="false">frontierfeed:eda87a47c4b8474a</guid>
-<pubDate>Sun, 06 Dec 2026 22:53:09 +0000</pubDate>
-<category>note</category>
-<description>130 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50788769</description>
-</item>
-<item>
-<title>When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs</title>
-<link>https://arxiv.org/abs/2612.09633v1</link>
-<guid isPermaLink="false">frontierfeed:ae54ac8eb190707e</guid>
-<pubDate>Sun, 06 Dec 2026 11:20:15 +0000</pubDate>
-<category>research</category>
-<description>Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare &quot;Hi.&quot;, or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.</description>
-</item>
-<item>
-<title>When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs</title>
-<link>https://arxiv.org/abs/2612.09633v2</link>
-<guid isPermaLink="false">frontierfeed:30b485bdf6301021</guid>
-<pubDate>Sun, 06 Dec 2026 11:20:15 +0000</pubDate>
-<category>research</category>
-<description>Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare &quot;Hi.&quot;, or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.</description>
 </item>
 </channel>
 </rss>

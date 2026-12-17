@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "source": "hackernews",
+      "published": "2026-12-17T04:20:49+00:00",
+      "body": "88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674",
+      "summary": "88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "96caa7d7c9b0885b"
+    },
+    {
       "title": "Advancing Claude for Microsoft 365",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
       "source": "claude-blog",
@@ -47,6 +62,21 @@
         "product"
       ],
       "uid": "5384dcf6221a2b40"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "hackernews",
+      "published": "2026-12-16T23:02:25+00:00",
+      "body": "219 points, 46 comments. Discussion: https://news.ycombinator.com/item?id=50927560",
+      "summary": "219 points, 46 comments. Discussion: https://news.ycombinator.com/item?id=50927560",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "edc7c7c6a55cb7a0"
     },
     {
       "title": "@anthropic-ai/claude-code 2.1.351 published",
@@ -337,6 +367,22 @@
       "uid": "14d0cf2da361757a"
     },
     {
+      "title": "What the block-level entropy production of language models leaves out: the reversal-symmetric part of arrangement profiles",
+      "url": "https://arxiv.org/abs/2612.26012v1",
+      "source": "arxiv",
+      "published": "2026-12-16T06:55:27+00:00",
+      "body": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts. Like the quantity $\u03c3$, which compares two unmasking orders of a masked language model, it uses only part of the values that a model gives for a text. We treat the log-probabilities per token of all 24 arrangements of the four sentences A, B, C and D of a written text as an arrangement profile, and split the profiles of autoregressive and masked language models into four parts by the exchange of the unmasking order and by the reversal of the arrangement. Every quantity made from the block-level entropy production uses only the reversal-antisymmetric parts, and the reversal-symmetric parts correspond to the frenesy of stochastic thermodynamics. In the reversal-antisymmetric parts, the cyclic contrast, which measures directed adjacency of the sentences, carried most of the separation of causal texts from non-causal texts. The reversal-symmetric parts separated them nearly as well, also across corpus groups, through the adjacency of consecutive sentences and the splitting of sentences B, C and D by sentence A. Separating causal texts from non-causal texts is therefore not specific to the part that the entropy production uses. Word overlap between sentences did not explain the adjacency of consecutive sentences, but it alone separated the causal and the non-causal texts of one of the corpora almost perfectly, so that such a control without a language model should accompany any quantity proposed to separate causal texts from non-causal texts.",
+      "summary": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "814ea7ecb74b590e"
+    },
+    {
       "title": "Making Claude Science easier to use and share",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
       "source": "claude-blog",
@@ -416,6 +462,22 @@
         "news"
       ],
       "uid": "f0744f55ed139668"
+    },
+    {
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "url": "https://arxiv.org/abs/2612.25450v1",
+      "source": "arxiv",
+      "published": "2026-12-15T20:33:19+00:00",
+      "body": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a benchmark (CE-Agree) consisting of sentences with double center embeddings (CE2) to test three potential agreement sites. We use a minimal pair completion task where verbs either agree or disagree in number with the controlling noun and compare critical-region likelihoods for eleven dense, open-weight autoregressive base models (124M-72B parameters). The eleven models are all least accurate at the middle verb (V2), whose controller is the second noun phrase, NP2. All eleven are more accurate when the first noun phrase matches the controller in number (averaging over the two cases where the noun nearest to V2 (NP3) either agrees or disagrees in number with the controller). The 95% bootstrap interval excludes zero for ten of the eleven models. In some cases, accuracy falls below chance when only the first noun mismatches: the controller and the nearest noun both favor the grammatical form. Larger models often do better when the nearest noun matches the controller, but greater size does not consistently improve accuracy when it mismatches. We also used a counterbalanced A/B forced-choice task, based on the minimal pair task, on seven proprietary systems from OpenAI and Anthropic. Six tests provided useful responses, and both sets of models continued to demonstrate less accurate agreement under conflict.",
+      "summary": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "research",
+        "paper"
+      ],
+      "uid": "4200b58d63c309d7"
     },
     {
       "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
@@ -4710,71 +4772,6 @@
         "claude-code-action"
       ],
       "uid": "fc43c3b01663e77e"
-    },
-    {
-      "title": "v1.0.274",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.274",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-12T22:15:12+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.274 -->\n\n## What's Changed\n### Other changes\n* Let Claude read CI results on outside pull requests by @qing-ant in https://github.com/anthropics/claude-code-action/pull/2009\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.273...v1.0.274\n",
-      "summary": "## What's Changed ### Other changes * Let Claude read CI results on outside pull requests by @qing-ant in https://github.com/anthropics/claude-code-action/pull/2009 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.273...v1.0.274",
-      "version": "1.0.274",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "5a13820b1840158c"
-    },
-    {
-      "title": "Introducing Claude for Manufacturing",
-      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
-      "source": "claude-blog",
-      "published": "2026-11-12T20:52:26.295452+00:00",
-      "body": "A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
-      "summary": "A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product",
-        "skills"
-      ],
-      "uid": "09e1544c981add7d"
-    },
-    {
-      "title": "The Claude Tag guide for startups",
-      "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-      "source": "claude-blog",
-      "published": "2026-11-12T20:52:26.295435+00:00",
-      "body": "How leading startups use Claude Tag to ship faster and scale operations",
-      "summary": "How leading startups use Claude Tag to ship faster and scale operations",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "c2eed48552767e9d"
-    },
-    {
-      "title": "J. Crew brings its signature approach to styling to life with Claude",
-      "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-      "source": "claude-blog",
-      "published": "2026-11-12T20:52:26.295415+00:00",
-      "body": "J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.",
-      "summary": "J.Crew's new Style Advisor uses Claude to offer a more personalized way to shop online, with complete looks instead of individual products.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "385287c52b4a6b7d"
     }
   ]
 }

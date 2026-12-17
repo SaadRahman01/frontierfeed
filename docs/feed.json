@@ -9,6 +9,19 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:96caa7d7c9b0885b",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary": "88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674",
+      "content_text": "88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674",
+      "date_published": "2026-12-17T04:20:49+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:3bad440729b24fd3",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
       "title": "Advancing Claude for Microsoft 365",
@@ -48,6 +61,19 @@
         "info",
         "official",
         "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:edc7c7c6a55cb7a0",
+      "url": "https://wisdomtable.ai/",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "219 points, 46 comments. Discussion: https://news.ycombinator.com/item?id=50927560",
+      "content_text": "219 points, 46 comments. Discussion: https://news.ycombinator.com/item?id=50927560",
+      "date_published": "2026-12-16T23:02:25+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -303,6 +329,20 @@
       ]
     },
     {
+      "id": "frontierfeed:814ea7ecb74b590e",
+      "url": "https://arxiv.org/abs/2612.26012v1",
+      "title": "What the block-level entropy production of language models leaves out: the reversal-symmetric part of arrangement profiles",
+      "summary": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.",
+      "content_text": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.",
+      "date_published": "2026-12-16T06:55:27+00:00",
+      "tags": [
+        "research",
+        "info",
+        "research",
+        "paper"
+      ]
+    },
+    {
       "id": "frontierfeed:4ff3aae9f73fd160",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
       "title": "Making Claude Science easier to use and share",
@@ -371,6 +411,20 @@
         "info",
         "official",
         "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:4200b58d63c309d7",
+      "url": "https://arxiv.org/abs/2612.25450v1",
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "summary": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?",
+      "content_text": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?",
+      "date_published": "2026-12-15T20:33:19+00:00",
+      "tags": [
+        "research",
+        "info",
+        "research",
+        "paper"
       ]
     },
     {
@@ -1351,62 +1405,6 @@
         "release",
         "anthropic-sdk-typescript",
         "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:9611b235e664756a",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
-      "title": "v2.18.0",
-      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
-      "content_text": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
-      "date_published": "2026-12-07T18:36:26+00:00",
-      "tags": [
-        "claude-code",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:eda87a47c4b8474a",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "130 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50788769",
-      "content_text": "130 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50788769",
-      "date_published": "2026-12-06T22:53:09+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:ae54ac8eb190707e",
-      "url": "https://arxiv.org/abs/2612.09633v1",
-      "title": "When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs",
-      "summary": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
-      "content_text": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
-      "date_published": "2026-12-06T11:20:15+00:00",
-      "tags": [
-        "research",
-        "fix",
-        "research",
-        "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:30b485bdf6301021",
-      "url": "https://arxiv.org/abs/2612.09633v2",
-      "title": "When There Is No Task: The Default Assistant Mode of Instruction-Tuned LLMs",
-      "summary": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
-      "content_text": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.",
-      "date_published": "2026-12-06T11:20:15+00:00",
-      "tags": [
-        "research",
-        "fix",
-        "research",
-        "paper"
       ]
     }
   ]
