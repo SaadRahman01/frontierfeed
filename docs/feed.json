@@ -9,6 +9,89 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:3bad440729b24fd3",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "title": "Advancing Claude for Microsoft 365",
+      "summary": "Advancing Claude for Microsoft 365",
+      "content_text": "Advancing Claude for Microsoft 365",
+      "date_published": "2026-12-17T00:14:28.896773+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:8b7a571e880d920d",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "title": "How the Claude Code team uses Artifacts",
+      "summary": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "content_text": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "date_published": "2026-12-17T00:14:28.896743+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:5384dcf6221a2b40",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "title": "Rethinking Claude Code best practices",
+      "summary": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "content_text": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "date_published": "2026-12-17T00:14:28.896705+00:00",
+      "tags": [
+        "claude-code",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:9efc453ea2b68a94",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351",
+      "title": "@anthropic-ai/claude-code 2.1.351 published",
+      "summary": "Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-16T22:48:43.441000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:6bd895b131ed8d11",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.350",
+      "title": "@anthropic-ai/claude-code 2.1.350 published",
+      "summary": "Version 2.1.350 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.350 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-16T19:16:30.877000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:7c7dcd3e185dc74d",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "summary": "46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471",
+      "content_text": "46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471",
+      "date_published": "2026-12-16T18:13:35+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:e22503829bee4298",
       "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
       "title": "Let users sign up and connect to your plugin with their Claude account",
@@ -85,6 +168,19 @@
       "title": "I Believe Anthropic Is Not Trustworthy",
       "summary": "49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
       "content_text": "49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "date_published": "2026-12-16T17:29:10+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:7bc883b938f83605",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "summary": "122 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "content_text": "122 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
       "date_published": "2026-12-16T17:29:10+00:00",
       "tags": [
         "note",
@@ -1311,103 +1407,6 @@
         "fix",
         "research",
         "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:39934d3c255e424a",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "summary": "81 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50779417",
-      "content_text": "81 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50779417",
-      "date_published": "2026-12-06T00:06:27+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:5884c0afe2e19087",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296",
-      "title": "v1.0.296",
-      "summary": "## What's Changed ### Other changes * Update dependencies with published advisories by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2131 * Restore config with the base branch's .gitattributes by @mhegazy in https://github.com/anthropics/claude-code-action/pul…",
-      "content_text": "## What's Changed ### Other changes * Update dependencies with published advisories by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2131 * Restore config with the base branch's .gitattributes by @mhegazy in https://github.com/anthropics/claude-code-action/pul…",
-      "date_published": "2026-12-05T23:25:30+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "claude-code-action"
-      ]
-    },
-    {
-      "id": "frontierfeed:7f0f4d3fd0ae8577",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "title": "Anthropic is not living up to its ideals",
-      "summary": "274 points, 183 comments. Discussion: https://news.ycombinator.com/item?id=50777628",
-      "content_text": "274 points, 183 comments. Discussion: https://news.ycombinator.com/item?id=50777628",
-      "date_published": "2026-12-05T20:43:01+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:9fa32717fb2b1b74",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "summary": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
-      "content_text": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
-      "date_published": "2026-12-05T19:20:26.358029+00:00",
-      "tags": [
-        "api",
-        "info",
-        "official",
-        "news",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:dce6c34913ef5473",
-      "url": "https://www.anthropic.com/research/early-progress-drug-development",
-      "title": "Early progress on accelerating drug development with Claude",
-      "summary": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
-      "content_text": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
-      "date_published": "2026-12-05T19:20:26.358017+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:07933cd124cd3bd2",
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "title": "AI for Science expands to foundations and research institutions",
-      "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
-      "content_text": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
-      "date_published": "2026-12-05T19:20:26.358005+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:83713c686cfbd0a7",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "content_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "date_published": "2026-12-05T19:20:26.357900+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
       ]
     }
   ]

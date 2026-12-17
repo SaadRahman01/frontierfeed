@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 18:01:59 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:14:40 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,54 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Advancing Claude for Microsoft 365</title>
+<link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
+<guid isPermaLink="false">frontierfeed:3bad440729b24fd3</guid>
+<pubDate>Thu, 17 Dec 2026 00:14:28 +0000</pubDate>
+<category>note</category>
+<description>Advancing Claude for Microsoft 365</description>
+</item>
+<item>
+<title>How the Claude Code team uses Artifacts</title>
+<link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
+<guid isPermaLink="false">frontierfeed:8b7a571e880d920d</guid>
+<pubDate>Thu, 17 Dec 2026 00:14:28 +0000</pubDate>
+<category>claude-code</category>
+<description>Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.</description>
+</item>
+<item>
+<title>Rethinking Claude Code best practices</title>
+<link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+<guid isPermaLink="false">frontierfeed:5384dcf6221a2b40</guid>
+<pubDate>Thu, 17 Dec 2026 00:14:28 +0000</pubDate>
+<category>claude-code</category>
+<description>Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.351 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351</link>
+<guid isPermaLink="false">frontierfeed:9efc453ea2b68a94</guid>
+<pubDate>Wed, 16 Dec 2026 22:48:43 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.350 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.350</link>
+<guid isPermaLink="false">frontierfeed:6bd895b131ed8d11</guid>
+<pubDate>Wed, 16 Dec 2026 19:16:30 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.350 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Anthropic Economic Index report: Undercurrents</title>
+<link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
+<guid isPermaLink="false">frontierfeed:7c7dcd3e185dc74d</guid>
+<pubDate>Wed, 16 Dec 2026 18:13:35 +0000</pubDate>
+<category>note</category>
+<description>46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471</description>
+</item>
 <item>
 <title>Let users sign up and connect to your plugin with their Claude account</title>
 <link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
@@ -62,6 +110,14 @@
 <pubDate>Wed, 16 Dec 2026 17:29:10 +0000</pubDate>
 <category>note</category>
 <description>49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761</description>
+</item>
+<item>
+<title>Why I believe Anthropic is not trustworthy</title>
+<link>https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy</link>
+<guid isPermaLink="false">frontierfeed:7bc883b938f83605</guid>
+<pubDate>Wed, 16 Dec 2026 17:29:10 +0000</pubDate>
+<category>note</category>
+<description>122 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50922761</description>
 </item>
 <item>
 <title>google-cloud-sdk-v1.2.2</title>
@@ -758,62 +814,6 @@
 <pubDate>Sun, 06 Dec 2026 11:20:15 +0000</pubDate>
 <category>research</category>
 <description>Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare &quot;Hi.&quot;, or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration.</description>
-</item>
-<item>
-<title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
-<link>https://ghollbeck.github.io/claude-coke-blog/</link>
-<guid isPermaLink="false">frontierfeed:39934d3c255e424a</guid>
-<pubDate>Sun, 06 Dec 2026 00:06:27 +0000</pubDate>
-<category>note</category>
-<description>81 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=50779417</description>
-</item>
-<item>
-<title>v1.0.296</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296</link>
-<guid isPermaLink="false">frontierfeed:5884c0afe2e19087</guid>
-<pubDate>Sat, 05 Dec 2026 23:25:30 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Update dependencies with published advisories by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2131 * Restore config with the base branch&#x27;s .gitattributes by @mhegazy in https://github.com/anthropics/claude-code-action/pul…</description>
-</item>
-<item>
-<title>Anthropic is not living up to its ideals</title>
-<link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
-<guid isPermaLink="false">frontierfeed:7f0f4d3fd0ae8577</guid>
-<pubDate>Sat, 05 Dec 2026 20:43:01 +0000</pubDate>
-<category>note</category>
-<description>274 points, 183 comments. Discussion: https://news.ycombinator.com/item?id=50777628</description>
-</item>
-<item>
-<title>Expanding our partnership with GSA to bring Claude to all levels of government</title>
-<link>https://www.anthropic.com/news/expanding-partnership-gsa</link>
-<guid isPermaLink="false">frontierfeed:9fa32717fb2b1b74</guid>
-<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
-<category>api</category>
-<description>We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.</description>
-</item>
-<item>
-<title>Early progress on accelerating drug development with Claude</title>
-<link>https://www.anthropic.com/research/early-progress-drug-development</link>
-<guid isPermaLink="false">frontierfeed:dce6c34913ef5473</guid>
-<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
-<category>note</category>
-<description>We&#x27;re at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.</description>
-</item>
-<item>
-<title>AI for Science expands to foundations and research institutions</title>
-<link>https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</link>
-<guid isPermaLink="false">frontierfeed:07933cd124cd3bd2</guid>
-<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
-<category>note</category>
-<description>We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.</description>
-</item>
-<item>
-<title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-<guid isPermaLink="false">frontierfeed:83713c686cfbd0a7</guid>
-<pubDate>Sat, 05 Dec 2026 19:20:26 +0000</pubDate>
-<category>note</category>
-<description>We&#x27;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&#x27;s call to move quickly to post-quantum standards.</description>
 </item>
 </channel>
 </rss>

@@ -1,6 +1,101 @@
 {
   "items": [
     {
+      "title": "Advancing Claude for Microsoft 365",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "source": "claude-blog",
+      "published": "2026-12-17T00:14:28.896773+00:00",
+      "body": "Advancing Claude for Microsoft 365",
+      "summary": "Advancing Claude for Microsoft 365",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "3bad440729b24fd3"
+    },
+    {
+      "title": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "source": "claude-blog",
+      "published": "2026-12-17T00:14:28.896743+00:00",
+      "body": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "summary": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "version": "",
+      "category": "claude-code",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "8b7a571e880d920d"
+    },
+    {
+      "title": "Rethinking Claude Code best practices",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "source": "claude-blog",
+      "published": "2026-12-17T00:14:28.896705+00:00",
+      "body": "Our best practices moved from the prompt to your setup. Here\u2019s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "summary": "Our best practices moved from the prompt to your setup. Here\u2019s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "version": "",
+      "category": "claude-code",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "5384dcf6221a2b40"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.351 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-16T22:48:43.441000+00:00",
+      "body": "Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.351",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "9efc453ea2b68a94"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.350 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.350",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-16T19:16:30.877000+00:00",
+      "body": "Version 2.1.350 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.350 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.350",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "6bd895b131ed8d11"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "hackernews",
+      "published": "2026-12-16T18:13:35+00:00",
+      "body": "46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471",
+      "summary": "46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "7c7dcd3e185dc74d"
+    },
+    {
       "title": "Let users sign up and connect to your plugin with their Claude account",
       "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
       "source": "claude-blog",
@@ -95,6 +190,21 @@
         "community"
       ],
       "uid": "5bc0b89cc66e4f6c"
+    },
+    {
+      "title": "Why I believe Anthropic is not trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "source": "hackernews",
+      "published": "2026-12-16T17:29:10+00:00",
+      "body": "122 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "summary": "122 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50922761",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "7bc883b938f83605"
     },
     {
       "title": "google-cloud-sdk-v1.2.2",
@@ -4665,115 +4775,6 @@
         "product"
       ],
       "uid": "385287c52b4a6b7d"
-    },
-    {
-      "title": "Operate Claude Managed Agents inside your security perimeter",
-      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-      "source": "claude-blog",
-      "published": "2026-11-12T20:52:26.295373+00:00",
-      "body": "Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that\u2019s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.",
-      "summary": "Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that\u2019s in your own cloud or on-premise. You host the agents, credentials, and session history, and choose where requests to Claude are sent.",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "408356026979f707"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.323 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.323",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-12T20:29:28.626000+00:00",
-      "body": "Version 2.1.323 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.323 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.323",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "c35e1e8657c3a3a7"
-    },
-    {
-      "title": "v1.0.273 (breaking changes)",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.273",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-12T19:05:05+00:00",
-      "body": "## What's Changed\n### \u26a0\ufe0f Breaking changes\n* Deny code-running commands on PRs from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2001\n* Run sessions in auto mode by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2004\n* Keep the token out of .git/config when bots are allowed by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2005\n* Stop a session from leaving programs for later steps to run by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2003\n* Keep fork branch names away from this repository's branches by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2007\n* Stop forced pushes and file reads through the git allow rules by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2006\n* Only trust text and runs from the person who passed the write check by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2002\n### Other changes\n* Call out breaking changes in release notes and titles by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2013\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.272...v1.0.273\n\n## \u26a0\ufe0f Upgrade notes: new security defaults\n\nThis release tightens what a Claude session can do, especially on content from people without write access. Workflows on `@v1` get these changes automatically. Most keep working as they are, but check the items below if yours runs tests on outside pull requests, uses later steps after the action, or relies on `--allowedTools` as a strict list.\n\n### Sessions start in auto mode\nA safety review now decides tool calls that no allow rule covers. Calls that used to be denied can run if the review passes, so `--allowedTools` is no longer a strict list. Workflows with a `prompt` can also edit workspace files without an allow rule.\n\n**Opt out:** set the earlier mode in `claude_args`: `--permission-mode acceptEdits` for `@claude` mentions, or `--permission-mode default` for workflows with a `prompt`.\n\nSessions keep the earlier defaults if you set `allowed_non_write_users`, `allowed_bots`, a custom `ANTHROPIC_BASE_URL` or `path_to_claude_code_executable`. The same applies if your `settings` input is a file path, or sets a base URL or another permission mode.\n\n### Code-running commands are denied on outside pull requests\nIf a pull request's author doesn't have write access, common commands such as `npm test` and `bun install` are denied, even if `claude_args` allows them. The run still succeeds, so check the log for a warning.\n\n**Opt out:** `restrict_untrusted_prs: false`. This lets code from that pull request run in a job that holds your workflow's tokens.\n\n### Only trusted text and runs start a session\n- Slash commands and the trusted request come only from text the person who triggered the run wrote. Claude still reads a labeled or assigned issue's body for context.\n- Editing or deleting someone else's comment or review no longer starts a run.\n- With `prompt` and `track_progress`, `label_trigger` and `assignee_trigger` now apply.\n- `workflow_run` also checks the owner of the fork the run came from.\n- A run started by a bot's activity on a pull request also needs that pull request's author to have write access or be an allowed bot.\n\n**Adjust:**\n- If your workflow filters labels itself, set `label_trigger` to your label, or to `\"\"` to accept any label.\n- For `workflow_run` on outside contributions, add those users to `allowed_non_write_users` and pass `github_token`.\n\nThere's no opt-out for the rest.\n\n### A session can't leave anything behind for later steps\n`GITHUB_ENV`, `GITHUB_PATH` and git config are restored when the session ends, so a session's changes to them no longer reach later steps. Token revocation also ignores `~/.curlrc`, including a proxy set there.\n\nGit hooks are also off from before the checkout on pull requests covered by `restrict_untrusted_prs`, so a push Claude makes on one of those won't upload Git LFS objects.\n\n**Adjust:** pass values to later steps with `GITHUB_OUTPUT` or `--json-schema`. There's no opt-out.\n\n### No token in `.git/config` when `allowed_bots` is set\nThese workflows now use the same credential helper as `allowed_non_write_users`, and it only answers for your GitHub server.\n\n**Adjust:** a later step that pushes through `origin`, or fetches from it on a private repository, needs its own credentials: `GH_TOKEN`, `GIT_ASKPASS`, a credential saved for the username `x-access-token`, or its own remote URL. There's no opt-out.\n\n### Stricter git commands in `@claude` runs\n- Commits go through a wrapper that rejects flags outside a short list, including `--amend`, `--no-verify`, `--author` and flags that read a file.\n- Pushes can't be forced and only update the branch the session was set up on: a new branch, or the open pull request's branch.\n- A deny rule for `git commit` or `git push` must be in `claude_args` to cover these wrappers. One in a settings file doesn't.\n\n**Opt out:** add your own rule in `claude_args`, such as `Bash(git commit:*)` or `Bash(git push:*)`. This brings back what the wrappers block for that workflow.\n\n### Signed commits from `prompt` runs go to their own branch\nWith `use_commit_signing`, a run on an issue now commits to `issue-N`. A run on a pull request commits to its branch, or to `pr-N` if that branch isn't known to be in this repository. They used to reach the default branch or a branch named by a fork.\n\n**Opt out:** set `CLAUDE_BRANCH` in the step's `env` to choose the branch.\n",
-      "summary": "## What's Changed ### \u26a0\ufe0f Breaking changes * Deny code-running commands on PRs from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2001 * Run sessions in auto mode by default by @mhegazy in https://github.com/anthropics/claude-cod\u2026",
-      "version": "1.0.273",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "f629ec1492bbd99b"
-    },
-    {
-      "title": "Show HN: AgentRun \u2013 open-source, Self-improving Managed Agents",
-      "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
-      "source": "hackernews",
-      "published": "2026-11-12T18:15:48+00:00",
-      "body": "48 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50471650",
-      "summary": "48 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50471650",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ee4e541e0dd56eed"
-    },
-    {
-      "title": "v1.0.272",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.272",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-12T17:13:23+00:00",
-      "body": "## What's Changed\n* Pass structured output to shell steps through env by @bogini in https://github.com/anthropics/claude-code-action/pull/1963\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.271...v1.0.272",
-      "summary": "## What's Changed * Pass structured output to shell steps through env by @bogini in https://github.com/anthropics/claude-code-action/pull/1963 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.271...v1.0.272",
-      "version": "1.0.272",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "b67ed9554b65ca56"
-    },
-    {
-      "title": "Anthropic IPO",
-      "url": "https://ipo.anthropic.com/us/",
-      "source": "hackernews",
-      "published": "2026-11-12T11:46:41+00:00",
-      "body": "112 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=50465829",
-      "summary": "112 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=50465829",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "ce0b747cb609dd19"
-    },
-    {
-      "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-      "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
-      "source": "hackernews",
-      "published": "2026-11-12T05:29:24+00:00",
-      "body": "82 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50463399",
-      "summary": "82 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50463399",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "246469d1ce7c3da6"
     }
   ]
 }
