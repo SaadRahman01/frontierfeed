@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "source": "claude-blog",
+      "published": "2026-12-17T22:51:25.924493+00:00",
+      "body": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "summary": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "version": "",
+      "category": "note",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "1dc97d1bc7c9dec3"
+    },
+    {
+      "title": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "source": "claude-blog",
+      "published": "2026-12-17T22:51:25.924475+00:00",
+      "body": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "version": "",
+      "category": "pricing",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "f59888e1f0ab064b"
+    },
+    {
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "source": "claude-blog",
+      "published": "2026-12-17T22:51:25.924458+00:00",
+      "body": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "summary": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "enterprise"
+      ],
+      "uid": "d400c27d74825296"
+    },
+    {
       "title": "Talk instead of type with Claude in more apps and languages",
       "url": "https://claude.com/resources/articles/talk-instead-of-type",
       "source": "claude-blog",
@@ -4723,54 +4772,6 @@
         "engineering"
       ],
       "uid": "d2c2cd55f5ba4b37"
-    },
-    {
-      "title": "v1.0.276",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.276",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-13T20:47:21+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.276 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.275...v1.0.276\n",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.275...v1.0.276",
-      "version": "1.0.276",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "8761c2f861671379"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.325 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.325",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-13T20:07:25.823000+00:00",
-      "body": "Version 2.1.325 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.325 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.325",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "2530404692abfaf3"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.324 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.324",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-13T18:42:36.300000+00:00",
-      "body": "Version 2.1.324 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.324 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.324",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "9bf882507dc3b1c0"
     }
   ]
 }

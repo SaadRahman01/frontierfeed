@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:04:40 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:51:36 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,30 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>How T-Mobile uses Claude to reimagine the customer experience</title>
+<link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
+<guid isPermaLink="false">frontierfeed:1dc97d1bc7c9dec3</guid>
+<pubDate>Thu, 17 Dec 2026 22:51:25 +0000</pubDate>
+<category>note</category>
+<description>From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.</description>
+</item>
+<item>
+<title>How to evaluate new models: four best practices from six teams</title>
+<link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
+<guid isPermaLink="false">frontierfeed:f59888e1f0ab064b</guid>
+<pubDate>Thu, 17 Dec 2026 22:51:25 +0000</pubDate>
+<category>pricing</category>
+<description>Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.</description>
+</item>
+<item>
+<title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
+<link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
+<guid isPermaLink="false">frontierfeed:d400c27d74825296</guid>
+<pubDate>Thu, 17 Dec 2026 22:51:25 +0000</pubDate>
+<category>note</category>
+<description>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</description>
+</item>
 <item>
 <title>Talk instead of type with Claude in more apps and languages</title>
 <link>https://claude.com/resources/articles/talk-instead-of-type</link>
@@ -790,30 +814,6 @@
 <pubDate>Tue, 08 Dec 2026 20:08:00 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.340 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Senators at Jensen Huang&#x27;s Hearing Got $1.2M in Anthropic-Related Donations</title>
-<link>https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380</link>
-<guid isPermaLink="false">frontierfeed:bd8d8fce6b5ac3d8</guid>
-<pubDate>Tue, 08 Dec 2026 18:09:27 +0000</pubDate>
-<category>note</category>
-<description>542 points, 283 comments. Discussion: https://news.ycombinator.com/item?id=50812001</description>
-</item>
-<item>
-<title>Anthropic makes first payment in record £1.1B settlement</title>
-<link>https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</link>
-<guid isPermaLink="false">frontierfeed:86c5d370cdbf3214</guid>
-<pubDate>Tue, 08 Dec 2026 15:34:23 +0000</pubDate>
-<category>note</category>
-<description>143 points, 96 comments. Discussion: https://news.ycombinator.com/item?id=50809692</description>
-</item>
-<item>
-<title>Show HN: Minimail – A Gmail client for multiple accounts and AI agents</title>
-<link>https://github.com/riseandignite/minimail</link>
-<guid isPermaLink="false">frontierfeed:6e2326ef84aa19a0</guid>
-<pubDate>Tue, 08 Dec 2026 12:47:36 +0000</pubDate>
-<category>note</category>
-<description>46 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=50807502</description>
 </item>
 </channel>
 </rss>
