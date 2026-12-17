@@ -1,6 +1,85 @@
 {
   "items": [
     {
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "source": "claude-blog",
+      "published": "2026-12-17T19:04:30.106677+00:00",
+      "body": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "summary": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "23c957586a5706fa"
+    },
+    {
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "source": "claude-blog",
+      "published": "2026-12-17T19:04:30.106632+00:00",
+      "body": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "summary": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product"
+      ],
+      "uid": "49c09831c87d9d3a"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "anthropic-news",
+      "published": "2026-12-17T19:04:27.971632+00:00",
+      "body": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we\u2019re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
+      "version": "",
+      "category": "launch",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "news"
+      ],
+      "uid": "6b449efe1965ceb7"
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "hackernews",
+      "published": "2026-12-17T17:05:34+00:00",
+      "body": "197 points, 83 comments. Discussion: https://news.ycombinator.com/item?id=50938868",
+      "summary": "197 points, 83 comments. Discussion: https://news.ycombinator.com/item?id=50938868",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "5c9faeb99df3aaf1"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.352 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-17T15:32:57.374000+00:00",
+      "body": "Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.352",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "b6537ca90d6f739f"
+    },
+    {
       "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
       "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "source": "hackernews",
@@ -4692,86 +4771,6 @@
         "npm"
       ],
       "uid": "9bf882507dc3b1c0"
-    },
-    {
-      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-      "url": "https://status.claude.com/incidents/nn11wk485zfn",
-      "source": "hackernews",
-      "published": "2026-11-13T10:18:13+00:00",
-      "body": "437 points, 355 comments. Discussion: https://news.ycombinator.com/item?id=50481187",
-      "summary": "437 points, 355 comments. Discussion: https://news.ycombinator.com/item?id=50481187",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "89c4d55a83126d9f"
-    },
-    {
-      "title": "GDP.xlsx: Benchmarking Frontier Models on Professional Workbooks",
-      "url": "https://arxiv.org/abs/2611.17766v1",
-      "source": "arxiv",
-      "published": "2026-11-13T05:24:50+00:00",
-      "body": "We introduce GDP_xlsx, a benchmark of 70 realistic workplace requests written by professionals in 13 domains, each paired with an expert rubric of binary criteria and with the complete workbook or CSV file it refers to. Together the files hold 2.18 million populated cells, and the rubrics 791 criteria. Agents work in a container with spreadsheet tools, and an agentic judge that can open the file applies the rubric. Completeness and exclusivity criteria require set-valued answers to be found in full and with nothing extra. We rank models by strict pass@1, the share of attempts that meet every criterion. Across 20 model configurations, including frontier models from Google, Anthropic, and OpenAI, the top-scoring one, Gemini 4 Argon, passes only 38.3% of attempts, and the median score is 19.3%, leaving wide headroom. We release the evaluation harness and three public tasks; the other 67 are held out to protect the leaderboard from contamination.",
-      "summary": "We introduce GDP_xlsx, a benchmark of 70 realistic workplace requests written by professionals in 13 domains, each paired with an expert rubric of binary criteria and with the complete workbook or CSV file it refers to.",
-      "version": "",
-      "category": "research",
-      "impact": "feature",
-      "tags": [
-        "research",
-        "paper"
-      ],
-      "uid": "8a2ca7e30685ad0a"
-    },
-    {
-      "title": "Introducing Claude Meetings",
-      "url": "https://claude.com/resources/articles/claude-meetings",
-      "source": "claude-blog",
-      "published": "2026-11-13T01:52:54.999262+00:00",
-      "body": "Add Claude to your video call and get the work started while you talk",
-      "summary": "Add Claude to your video call and get the work started while you talk",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "a58c6fc4dc497e9f"
-    },
-    {
-      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
-      "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-      "source": "claude-blog",
-      "published": "2026-11-13T01:52:54.999167+00:00",
-      "body": "Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.",
-      "summary": "Opus 5.5 is the default model in Claude on Pro, Max, Ultra, and Team plans. Here's how it compares with our other models, and how to get the most from it for knowledge work.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "opus"
-      ],
-      "uid": "7695cb6b9d29f5c4"
-    },
-    {
-      "title": "v1.0.275",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.275",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-12T23:14:27+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.275 -->\n\n## What's Changed\n### Other changes\n* Make the git wrappers independent of the session's environment by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2018\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.274...v1.0.275\n",
-      "summary": "## What's Changed ### Other changes * Make the git wrappers independent of the session's environment by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2018 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.274...v1.0.275",
-      "version": "1.0.275",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "fc43c3b01663e77e"
     }
   ]
 }

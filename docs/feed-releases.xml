@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, model releases only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:18:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:04:40 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-releases.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed — model releases</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Introducing Claude Conjectures</title>
+<link>https://www.anthropic.com/conjectures</link>
+<guid isPermaLink="false">frontierfeed:6b449efe1965ceb7</guid>
+<pubDate>Thu, 17 Dec 2026 19:04:27 +0000</pubDate>
+<category>launch</category>
+<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.</description>
+</item>
 <item>
 <title>Introducing the Anthropic Cyber Mission</title>
 <link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
@@ -70,14 +78,6 @@
 <pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
 <category>launch</category>
 <description>Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team&#x27;s policy allows.</description>
-</item>
-<item>
-<title>Introducing Claude Meetings</title>
-<link>https://claude.com/resources/articles/claude-meetings</link>
-<guid isPermaLink="false">frontierfeed:a58c6fc4dc497e9f</guid>
-<pubDate>Fri, 13 Nov 2026 01:52:54 +0000</pubDate>
-<category>launch</category>
-<description>Add Claude to your video call and get the work started while you talk</description>
 </item>
 </channel>
 </rss>

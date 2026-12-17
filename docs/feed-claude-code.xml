@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:18:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:04:40 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed — Claude Code</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>@anthropic-ai/claude-code 2.1.352 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352</link>
+<guid isPermaLink="false">frontierfeed:b6537ca90d6f739f</guid>
+<pubDate>Thu, 17 Dec 2026 15:32:57 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
 <item>
 <title>How the Claude Code team uses Artifacts</title>
 <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
@@ -518,22 +526,6 @@
 <pubDate>Fri, 13 Nov 2026 18:42:36 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.324 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Elevated errors on claude.ai, Claude Code, and platform.claude.com</title>
-<link>https://status.claude.com/incidents/nn11wk485zfn</link>
-<guid isPermaLink="false">frontierfeed:89c4d55a83126d9f</guid>
-<pubDate>Fri, 13 Nov 2026 10:18:13 +0000</pubDate>
-<category>claude-code</category>
-<description>437 points, 355 comments. Discussion: https://news.ycombinator.com/item?id=50481187</description>
-</item>
-<item>
-<title>v1.0.275</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.275</link>
-<guid isPermaLink="false">frontierfeed:fc43c3b01663e77e</guid>
-<pubDate>Thu, 12 Nov 2026 23:14:27 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Make the git wrappers independent of the session&#x27;s environment by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2018 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.274...v1.0.275</description>
 </item>
 </channel>
 </rss>

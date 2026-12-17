@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:18:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:04:40 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,46 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Talk instead of type with Claude in more apps and languages</title>
+<link>https://claude.com/resources/articles/talk-instead-of-type</link>
+<guid isPermaLink="false">frontierfeed:23c957586a5706fa</guid>
+<pubDate>Thu, 17 Dec 2026 19:04:30 +0000</pubDate>
+<category>note</category>
+<description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
+</item>
+<item>
+<title>The path to an AI-native SDLC: where and how to start</title>
+<link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
+<guid isPermaLink="false">frontierfeed:49c09831c87d9d3a</guid>
+<pubDate>Thu, 17 Dec 2026 19:04:30 +0000</pubDate>
+<category>note</category>
+<description>The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.</description>
+</item>
+<item>
+<title>Introducing Claude Conjectures</title>
+<link>https://www.anthropic.com/conjectures</link>
+<guid isPermaLink="false">frontierfeed:6b449efe1965ceb7</guid>
+<pubDate>Thu, 17 Dec 2026 19:04:27 +0000</pubDate>
+<category>launch</category>
+<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.</description>
+</item>
+<item>
+<title>Claude Conjectures</title>
+<link>https://www.anthropic.com/conjectures</link>
+<guid isPermaLink="false">frontierfeed:5c9faeb99df3aaf1</guid>
+<pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate>
+<category>note</category>
+<description>197 points, 83 comments. Discussion: https://news.ycombinator.com/item?id=50938868</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.352 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352</link>
+<guid isPermaLink="false">frontierfeed:b6537ca90d6f739f</guid>
+<pubDate>Thu, 17 Dec 2026 15:32:57 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
 <item>
 <title>Condemn Alpöge and Anthropic&#x27;s anti-scientific behavior</title>
 <link>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</link>
@@ -774,46 +814,6 @@
 <pubDate>Tue, 08 Dec 2026 12:47:36 +0000</pubDate>
 <category>note</category>
 <description>46 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=50807502</description>
-</item>
-<item>
-<title>How Anthropic&#x27;s engineers turn ideas into AI agents</title>
-<link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
-<guid isPermaLink="false">frontierfeed:5105c3ac5cc13833</guid>
-<pubDate>Tue, 08 Dec 2026 02:11:46 +0000</pubDate>
-<category>note</category>
-<description>The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.</description>
-</item>
-<item>
-<title>Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
-<link>https://getfrostbyte.dev/?via=hn</link>
-<guid isPermaLink="false">frontierfeed:68d51f68eb6999e3</guid>
-<pubDate>Mon, 07 Dec 2026 23:38:36 +0000</pubDate>
-<category>claude-code</category>
-<description>45 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50802246</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.339 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339</link>
-<guid isPermaLink="false">frontierfeed:fd1a9b1a37cba56e</guid>
-<pubDate>Mon, 07 Dec 2026 19:41:41 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>google-cloud-sdk-v1.1.5</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5</link>
-<guid isPermaLink="false">frontierfeed:1dc513e6546967a7</guid>
-<pubDate>Mon, 07 Dec 2026 18:38:11 +0000</pubDate>
-<category>api</category>
-<description>### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library&#x27;s `GaxiosError` when its connection dropped.</description>
-</item>
-<item>
-<title>[breaking] sdk-v1.18.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0</link>
-<guid isPermaLink="false">frontierfeed:2b0c2eae4cd733ff</guid>
-<pubDate>Mon, 07 Dec 2026 18:38:07 +0000</pubDate>
-<category>claude-code</category>
-<description>### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…</description>
 </item>
 </channel>
 </rss>

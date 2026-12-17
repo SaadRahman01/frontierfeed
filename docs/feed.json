@@ -9,6 +9,75 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:23c957586a5706fa",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "summary": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "content_text": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "date_published": "2026-12-17T19:04:30.106677+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:49c09831c87d9d3a",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "summary": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "content_text": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "date_published": "2026-12-17T19:04:30.106632+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:6b449efe1965ceb7",
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
+      "content_text": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
+      "date_published": "2026-12-17T19:04:27.971632+00:00",
+      "tags": [
+        "launch",
+        "feature",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:5c9faeb99df3aaf1",
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Claude Conjectures",
+      "summary": "197 points, 83 comments. Discussion: https://news.ycombinator.com/item?id=50938868",
+      "content_text": "197 points, 83 comments. Discussion: https://news.ycombinator.com/item?id=50938868",
+      "date_published": "2026-12-17T17:05:34+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:b6537ca90d6f739f",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352",
+      "title": "@anthropic-ai/claude-code 2.1.352 published",
+      "summary": "Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-17T15:32:57.374000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
       "id": "frontierfeed:96caa7d7c9b0885b",
       "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
@@ -1335,76 +1404,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:5105c3ac5cc13833",
-      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-      "title": "How Anthropic's engineers turn ideas into AI agents",
-      "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
-      "content_text": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
-      "date_published": "2026-12-08T02:11:46.570492+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:68d51f68eb6999e3",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "summary": "45 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50802246",
-      "content_text": "45 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=50802246",
-      "date_published": "2026-12-07T23:38:36+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:fd1a9b1a37cba56e",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339",
-      "title": "@anthropic-ai/claude-code 2.1.339 published",
-      "summary": "Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.339 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-07T19:41:41.406000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:1dc513e6546967a7",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
-      "title": "google-cloud-sdk-v1.1.5",
-      "summary": "### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.",
-      "content_text": "### Bug Fixes * **client:** raise APIConnectionError when a Google token request loses its connection A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.",
-      "date_published": "2026-12-07T18:38:11+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:2b0c2eae4cd733ff",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
-      "title": "sdk-v1.18.0",
-      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
-      "content_text": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resourc…",
-      "date_published": "2026-12-07T18:38:07+00:00",
-      "tags": [
-        "claude-code",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
       ]
     }
   ]
