@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 16:19:22 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:12:16 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -16,12 +16,60 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
 <item>
+<title>Salesforce’s Meir Amiel on why safeguards belong in architecture</title>
+<link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
+<guid isPermaLink="false">frontierfeed:65443defcc729611</guid>
+<pubDate>Fri, 18 Dec 2026 21:12:04 +0000</pubDate>
+<category>note</category>
+<description>Salesforce&#x27;s Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.</description>
+</item>
+<item>
+<title>Seven security projects for defenders to start now</title>
+<link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+<guid isPermaLink="false">frontierfeed:037f585dc9180b10</guid>
+<pubDate>Fri, 18 Dec 2026 21:12:04 +0000</pubDate>
+<category>note</category>
+<description>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.</description>
+</item>
+<item>
+<title>[breaking] sdk-v1.23.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0</link>
+<guid isPermaLink="false">frontierfeed:8c0ee5fb9839a53e</guid>
+<pubDate>Fri, 18 Dec 2026 18:43:18 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user&#x27;s tagged request count to the analytics users report * **api:** add images in MCP too…</description>
+</item>
+<item>
+<title>[breaking] v2.23.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0</link>
+<guid isPermaLink="false">frontierfeed:3712752574848dda</guid>
+<pubDate>Fri, 18 Dec 2026 18:43:12 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user&#x27;s tagged request count to the analytics users report * **api:** add images in MCP too…</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.353 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353</link>
+<guid isPermaLink="false">frontierfeed:2b0f8bfd3695cdbb</guid>
+<pubDate>Fri, 18 Dec 2026 17:37:34 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.353 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
 <title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
 <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
 <guid isPermaLink="false">frontierfeed:818198b0aab2f9ee</guid>
 <pubDate>Fri, 18 Dec 2026 16:19:11 +0000</pubDate>
 <category>note</category>
 <description>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</description>
+</item>
+<item>
+<title>Anthropic&#x27;s Rattle Language</title>
+<link>https://github.com/anthropics/rattle</link>
+<guid isPermaLink="false">frontierfeed:abf6fac8b0d346d9</guid>
+<pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
+<category>note</category>
+<description>429 points, 305 comments. Discussion: https://news.ycombinator.com/item?id=50953345</description>
 </item>
 <item>
 <title>v2.9.0</title>
@@ -766,54 +814,6 @@
 <pubDate>Wed, 09 Dec 2026 18:49:16 +0000</pubDate>
 <category>deprecation</category>
 <description>### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.</description>
-</item>
-<item>
-<title>Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</title>
-<link>https://twitter.com/i/trending/2130681329087906197</link>
-<guid isPermaLink="false">frontierfeed:8964f535dfd75fcc</guid>
-<pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
-<category>note</category>
-<description>1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.341 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341</link>
-<guid isPermaLink="false">frontierfeed:88e7b25f347570e9</guid>
-<pubDate>Wed, 09 Dec 2026 18:20:46 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs</title>
-<link>https://arxiv.org/abs/2612.15368v1</link>
-<guid isPermaLink="false">frontierfeed:e18bdf00f7fecf86</guid>
-<pubDate>Wed, 09 Dec 2026 17:46:31 +0000</pubDate>
-<category>research</category>
-<description>Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into…</description>
-</item>
-<item>
-<title>Anthropic tries to block Claude from being used to crack security systems</title>
-<link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
-<guid isPermaLink="false">frontierfeed:8520b9092110c9e2</guid>
-<pubDate>Wed, 09 Dec 2026 17:06:21 +0000</pubDate>
-<category>note</category>
-<description>215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328</description>
-</item>
-<item>
-<title>Our policy now prohibits using Claude to research ways to break cryptography</title>
-<link>https://www.anthropic.com/legal/aup</link>
-<guid isPermaLink="false">frontierfeed:40ff4ed363a809aa</guid>
-<pubDate>Wed, 09 Dec 2026 06:18:25 +0000</pubDate>
-<category>note</category>
-<description>53 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50819079</description>
-</item>
-<item>
-<title>Claude Tag is now generally available in Slack</title>
-<link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
-<guid isPermaLink="false">frontierfeed:5edc69d03c04af91</guid>
-<pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
-<category>note</category>
-<description>Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.</description>
 </item>
 </channel>
 </rss>

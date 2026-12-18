@@ -9,6 +9,80 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:65443defcc729611",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "summary": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "content_text": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "date_published": "2026-12-18T21:12:04.159010+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:037f585dc9180b10",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "title": "Seven security projects for defenders to start now",
+      "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "content_text": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "date_published": "2026-12-18T21:12:04.158965+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:8c0ee5fb9839a53e",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "title": "sdk-v1.23.0",
+      "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
+      "content_text": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
+      "date_published": "2026-12-18T18:43:18+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-typescript",
+        "mcp",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:3712752574848dda",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "title": "v2.23.0",
+      "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
+      "content_text": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
+      "date_published": "2026-12-18T18:43:12+00:00",
+      "tags": [
+        "deprecation",
+        "breaking",
+        "release",
+        "anthropic-sdk-python",
+        "mcp",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:2b0f8bfd3695cdbb",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353",
+      "title": "@anthropic-ai/claude-code 2.1.353 published",
+      "summary": "Version 2.1.353 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.353 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-18T17:37:34.129000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
       "id": "frontierfeed:818198b0aab2f9ee",
       "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
       "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
@@ -20,6 +94,19 @@
         "info",
         "official",
         "product"
+      ]
+    },
+    {
+      "id": "frontierfeed:abf6fac8b0d346d9",
+      "url": "https://github.com/anthropics/rattle",
+      "title": "Anthropic's Rattle Language",
+      "summary": "429 points, 305 comments. Discussion: https://news.ycombinator.com/item?id=50953345",
+      "content_text": "429 points, 305 comments. Discussion: https://news.ycombinator.com/item?id=50953345",
+      "date_published": "2026-12-18T16:15:01+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -1325,87 +1412,6 @@
         "anthropic-sdk-python",
         "enterprise",
         "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:8964f535dfd75fcc",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "summary": "1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766",
-      "content_text": "1112 points, 632 comments. Discussion: https://news.ycombinator.com/item?id=50826766",
-      "date_published": "2026-12-09T18:43:50+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:88e7b25f347570e9",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341",
-      "title": "@anthropic-ai/claude-code 2.1.341 published",
-      "summary": "Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.341 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-09T18:20:46.534000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:e18bdf00f7fecf86",
-      "url": "https://arxiv.org/abs/2612.15368v1",
-      "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
-      "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into…",
-      "content_text": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into…",
-      "date_published": "2026-12-09T17:46:31+00:00",
-      "tags": [
-        "research",
-        "feature",
-        "research",
-        "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:8520b9092110c9e2",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "summary": "215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328",
-      "content_text": "215 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=50825328",
-      "date_published": "2026-12-09T17:06:21+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:40ff4ed363a809aa",
-      "url": "https://www.anthropic.com/legal/aup",
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "summary": "53 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50819079",
-      "content_text": "53 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50819079",
-      "date_published": "2026-12-09T06:18:25+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:5edc69d03c04af91",
-      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-      "title": "Claude Tag is now generally available in Slack",
-      "summary": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
-      "content_text": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
-      "date_published": "2026-12-09T00:48:13.787401+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
       ]
     }
   ]
