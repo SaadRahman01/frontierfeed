@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "title": "v2.9.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "source": "github:modelcontextprotocol/servers",
+      "published": "2026-12-18T07:16:33+00:00",
+      "body": "## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.2.4` | npm | **published** |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.2.2` | npm | **published** |\r\n| `mcp-server-fetch` | `2026.12.18` | PyPI | **published** |\r\n| `mcp-server-git` | `2026.12.18` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.12.18` | PyPI | **published** |\r\n\r\nRelease ledger: [v2/chore/5982-release-v2.9.0](https://claude.ai/artifact/JjVzQKbMNrSktV5RXrfrfe)\r\n\r\n## Security fixes\r\n\r\nv2.9.0 fixes one vulnerability in `@modelcontextprotocol/server-filesystem` and one in `mcp-server-git`. Upgrade `@modelcontextprotocol/server-filesystem` to 2.5.0 and `mcp-server-git` to 2026.12.18.\r\n\r\n| Package | Affected | Fixed in |\r\n| --- | --- | --- |\r\n| `@modelcontextprotocol/server-filesystem` | through 2.4.3 | 2.5.0 |\r\n| `mcp-server-git` | 2026.11.4 through 2026.12.11 | 2026.12.18 |\r\n\r\n### `@modelcontextprotocol/server-filesystem` 2.5.0\r\n\r\n* **`read_text_file` with `head` or `tail` now takes time proportional to the file's size, not its square.** `head` searched everything it had read so far for a line break after every 1 KiB read, and `tail` inserted each 1 KiB chunk at the front of its list, so a file with very long lines, or none at all, held the server at 100% CPU: about 35 seconds for `head: 3` on an 8 MiB file with no line break. Both now read in 64 KiB chunks and look at each chunk only once. What they return is unchanged ([GHSA-rppc-7pwm-qf4p](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rppc-7pwm-qf4p))\r\n\r\n### `mcp-server-git` 2026.12.18\r\n\r\n* **`git_remote` no longer returns the command line of an `ext::` remote.** Credential redaction handled the URL after a `<transport>::` prefix, but an `ext::` remote carries a shell command rather than a URL, so no URL pattern matched it, and its command line, with any token on it, was returned to the model as configured. An address after `<transport>::` that is not a URL is now shown as `<transport>::<redacted>`, and a scheme-relative address (`//user:token@host/...`) is redacted like a URL ([GHSA-3vc8-qc33-7g2j](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3vc8-qc33-7g2j))\r\n\r\n### Upgrading from a date-versioned npm release\r\n\r\nThe TypeScript servers moved from date versions (2025.x, 2026.x) to semantic versions in 1.0.0. Package managers rank 2.5.0 below every 2025.x and 2026.x version, so they won't offer it as an upgrade. If you are on a date version of `@modelcontextprotocol/server-filesystem`, install the new version explicitly: `npm install @modelcontextprotocol/server-filesystem@2.5.0`.\r\n\r\n## @modelcontextprotocol/server-everything 2.5.0\r\n\r\n### What's Changed\r\n\r\n* test(everything): keep the short gzip fetch deadline off fetches that should complete by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5964\r\n* fix(everything): answer resource-prompt's rejected argument values with -32602 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5938\r\n* test(everything): pin the at-limit side of the size caps by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5941\r\n* fix(everything): keep a session while a request it accepted is still running by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5952\r\n* feat(everything): serve Events webhook delivery to authenticated principals by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5966\r\n* chore(deps): upgrade vitest and @vitest/coverage-v8 to 5 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5965\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5953\r\n* Release v2.9.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5987\r\n\r\n## @modelcontextprotocol/server-filesystem 2.5.0\r\n\r\n### What's Changed\r\n\r\n* fix(filesystem): describe read_text_file as UTF-8 only by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5943\r\n* fix(filesystem): label a symlink to an allowed directory [DIR] in listings by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5948\r\n* feat(filesystem): recognize more file types in read_media_file by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5950\r\n* fix(filesystem): refuse edit_file on a file that is not valid UTF-8 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5955\r\n* fix(filesystem): keep the file's content when an overwrite fails by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5958\r\n* fix(filesystem): search_files leaves out links to outside targets on a Linux SMB mount by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5962\r\n* feat(filesystem): add delete_file and delete_directory, confirmed by the user by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5961\r\n* chore(filesystem): upgrade diff to 9 and drop @types/diff by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5951\r\n* chore(deps): upgrade vitest and @vitest/coverage-v8 to 5 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5965\r\n* fix(filesystem): GHSA-rppc-7pwm-qf4p by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5981\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5953\r\n* Release v2.9.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5987\r\n\r\n## @modelcontextprotocol/server-memory 2.2.4\r\n\r\n### What's Changed\r\n\r\n* fix(memory): count each distinct name once in delete_entities' message by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5939\r\n* fix(memory): skip the save when a delete matches nothing by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5949\r\n* fix(memory): expand ~\\ in MEMORY_FILE_PATH on Windows by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5942\r\n* fix(memory): say in add_observations' description that a missing entity fails the whole call by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5945\r\n* fix(memory): describe read_graph's filtered and overview reads by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5946\r\n* chore(deps): upgrade vitest and @vitest/coverage-v8 to 5 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5965\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5953\r\n* Release v2.9.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5987\r\n\r\n## @modelcontextprotocol/server-sequential-thinking 2.2.2\r\n\r\n### What's Changed\r\n\r\n* chore(sequentialthinking): upgrade chalk to 6 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5947\r\n* chore(deps): upgrade vitest and @vitest/coverage-v8 to 5 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5965\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/5953\r\n* Release v2.9.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5987\r\n\r\n## mcp-server-fetch 2026.12.18\r\n\r\n### What's Changed\r\n\r\n* feat(fetch): say in the raw description that no page JavaScript runs by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5944\r\n* fix(fetch): return the title once, as the heading, without Node.js by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5957\r\n* fix(fetch): stop the extraction when a fetch is cancelled by @cliffhall in https://github.com/modelcontextprot",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem\u2026",
+      "version": "2.9.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "servers",
+        "mcp"
+      ],
+      "uid": "2388aa6d7bb5d4cf"
+    },
+    {
       "title": "How T-Mobile uses Claude to reimagine the customer experience",
       "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
       "source": "claude-blog",
@@ -48,6 +65,21 @@
         "enterprise"
       ],
       "uid": "d400c27d74825296"
+    },
+    {
+      "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "source": "hackernews",
+      "published": "2026-12-17T19:35:30+00:00",
+      "body": "49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50941287",
+      "summary": "49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50941287",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "c7b948205e008213"
     },
     {
       "title": "Talk instead of type with Claude in more apps and languages",
@@ -4740,37 +4772,6 @@
         "community"
       ],
       "uid": "4248006dec44e5e5"
-    },
-    {
-      "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
-      "url": "https://claude.com/resources/articles/projects-redesigned",
-      "source": "hackernews",
-      "published": "2026-11-14T00:28:11+00:00",
-      "body": "76 points, 73 comments. Discussion: https://news.ycombinator.com/item?id=50492141",
-      "summary": "76 points, 73 comments. Discussion: https://news.ycombinator.com/item?id=50492141",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "34b30555727e97ec"
-    },
-    {
-      "title": "Building always-on agents",
-      "url": "https://claude.com/resources/articles/building-always-on-agents",
-      "source": "claude-blog",
-      "published": "2026-11-13T23:37:58.119282+00:00",
-      "body": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
-      "summary": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "022806f74fc92769"
     }
   ]
 }

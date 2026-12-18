@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 02:26:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:45:39 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>v2.9.0</title>
+<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0</link>
+<guid isPermaLink="false">frontierfeed:2388aa6d7bb5d4cf</guid>
+<pubDate>Fri, 18 Dec 2026 07:16:33 +0000</pubDate>
+<category>api</category>
+<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem…</description>
+</item>
 <item>
 <title>How T-Mobile uses Claude to reimagine the customer experience</title>
 <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
@@ -38,6 +46,14 @@
 <pubDate>Thu, 17 Dec 2026 22:51:25 +0000</pubDate>
 <category>note</category>
 <description>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</description>
+</item>
+<item>
+<title>Show HN: Whiteboard (YC W26) – code review for the 10k-line PR</title>
+<link>https://whiteboard.build/</link>
+<guid isPermaLink="false">frontierfeed:c7b948205e008213</guid>
+<pubDate>Thu, 17 Dec 2026 19:35:30 +0000</pubDate>
+<category>note</category>
+<description>49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50941287</description>
 </item>
 <item>
 <title>Talk instead of type with Claude in more apps and languages</title>
@@ -798,22 +814,6 @@
 <pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
 <category>note</category>
 <description>Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they&#x27;re saved.</description>
-</item>
-<item>
-<title>Workload Authorization Grant: an open standard for secure agent access</title>
-<link>https://claude.com/resources/articles/workload-authorization-grant</link>
-<guid isPermaLink="false">frontierfeed:53e389874b904fe0</guid>
-<pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
-<category>note</category>
-<description>Workload Authorization Grant: an open standard for secure agent access</description>
-</item>
-<item>
-<title>KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression</title>
-<link>https://arxiv.org/abs/2612.14019v1</link>
-<guid isPermaLink="false">frontierfeed:950eba259dfd5934</guid>
-<pubDate>Tue, 08 Dec 2026 21:54:31 +0000</pubDate>
-<category>research</category>
-<description>Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.</description>
 </item>
 </channel>
 </rss>

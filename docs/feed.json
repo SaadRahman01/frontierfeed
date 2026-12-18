@@ -9,6 +9,21 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:2388aa6d7bb5d4cf",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "title": "v2.9.0",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem…",
+      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem…",
+      "date_published": "2026-12-18T07:16:33+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "servers",
+        "mcp"
+      ]
+    },
+    {
       "id": "frontierfeed:1dc97d1bc7c9dec3",
       "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
       "title": "How T-Mobile uses Claude to reimagine the customer experience",
@@ -49,6 +64,19 @@
         "official",
         "product",
         "enterprise"
+      ]
+    },
+    {
+      "id": "frontierfeed:c7b948205e008213",
+      "url": "https://whiteboard.build/",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "summary": "49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50941287",
+      "content_text": "49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50941287",
+      "date_published": "2026-12-17T19:35:30+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -1379,34 +1407,6 @@
         "official",
         "product",
         "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:53e389874b904fe0",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant",
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "summary": "Workload Authorization Grant: an open standard for secure agent access",
-      "content_text": "Workload Authorization Grant: an open standard for secure agent access",
-      "date_published": "2026-12-09T00:48:13.787346+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:950eba259dfd5934",
-      "url": "https://arxiv.org/abs/2612.14019v1",
-      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-      "summary": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.",
-      "content_text": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns.",
-      "date_published": "2026-12-08T21:54:31+00:00",
-      "tags": [
-        "research",
-        "info",
-        "research",
-        "paper"
       ]
     }
   ]
