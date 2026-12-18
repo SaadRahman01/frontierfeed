@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 09:45:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:19:22 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
+<link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
+<guid isPermaLink="false">frontierfeed:818198b0aab2f9ee</guid>
+<pubDate>Fri, 18 Dec 2026 16:19:11 +0000</pubDate>
+<category>note</category>
+<description>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</description>
+</item>
 <item>
 <title>v2.9.0</title>
 <link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0</link>
@@ -806,14 +814,6 @@
 <pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
 <category>note</category>
 <description>Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.</description>
-</item>
-<item>
-<title>Bringing QuickBooks Financial Platform into Claude</title>
-<link>https://claude.com/resources/articles/intuit-quickbooks-in-claude</link>
-<guid isPermaLink="false">frontierfeed:a1b001b65353ca26</guid>
-<pubDate>Wed, 09 Dec 2026 00:48:13 +0000</pubDate>
-<category>note</category>
-<description>Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they&#x27;re saved.</description>
 </item>
 </channel>
 </rss>
