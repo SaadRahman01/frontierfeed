@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:12:16 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:36:29 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -486,14 +486,6 @@
 <pubDate>Mon, 16 Nov 2026 22:14:53 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed ### Other changes * Read the run step&#x27;s script whole and turn off Bun&#x27;s transpiler cache by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2060 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.277...v1.0.278</description>
-</item>
-<item>
-<title>v1.0.277 (breaking changes)</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.277</link>
-<guid isPermaLink="false">frontierfeed:e8cffd4f65e7de3c</guid>
-<pubDate>Mon, 16 Nov 2026 19:05:07 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### ⚠️ Breaking changes * Use the base branch&#x27;s AGENTS.md on pull requests by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2059 ### Other changes * Use the base branch&#x27;s npm and Bun config on outside pull requests by @mhegazy in https://gith…</description>
 </item>
 </channel>
 </rss>

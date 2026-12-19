@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "hackernews",
+      "published": "2026-12-18T23:17:24+00:00",
+      "body": "126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822",
+      "summary": "126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "02bb27370e098731"
+    },
+    {
       "title": "Salesforce\u2019s Meir Amiel on why safeguards belong in architecture",
       "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
       "source": "claude-blog",
@@ -4759,22 +4774,6 @@
         "claude-code-action"
       ],
       "uid": "e3ed5c263b6b5d6c"
-    },
-    {
-      "title": "v1.0.277 (breaking changes)",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.277",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-16T19:05:07+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.277 -->\n\n## What's Changed\n### \u26a0\ufe0f Breaking changes\n* Use the base branch's AGENTS.md on pull requests by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2059\n### Other changes\n* Use the base branch's npm and Bun config on outside pull requests by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2020\n* Start Bun with the action's own tsconfig again by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2058\n* Close gaps in using the base branch's npm and Bun config by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2026\n* Keep deny rules that hold commas or parentheses by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2033\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.276...v1.0.277\n",
-      "summary": "## What's Changed ### \u26a0\ufe0f Breaking changes * Use the base branch's AGENTS.md on pull requests by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2059 ### Other changes * Use the base branch's npm and Bun config on outside pull requests by @mhegazy in https://gith\u2026",
-      "version": "1.0.277",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "e8cffd4f65e7de3c"
     }
   ]
 }

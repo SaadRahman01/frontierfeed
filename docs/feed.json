@@ -9,6 +9,19 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:02bb27370e098731",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822",
+      "content_text": "126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822",
+      "date_published": "2026-12-18T23:17:24+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:65443defcc729611",
       "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
       "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
@@ -1394,22 +1407,6 @@
         "breaking",
         "release",
         "anthropic-sdk-typescript",
-        "enterprise",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:fb8e1f80290f12ad",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
-      "title": "v2.19.0",
-      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
-      "content_text": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
-      "date_published": "2026-12-09T18:49:16+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
         "enterprise",
         "skills"
       ]

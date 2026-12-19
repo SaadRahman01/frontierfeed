@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:12:16 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:36:29 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Three bugs in Anthropic&#x27;s verified Rattle parser</title>
+<link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
+<guid isPermaLink="false">frontierfeed:02bb27370e098731</guid>
+<pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
+<category>note</category>
+<description>126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822</description>
+</item>
 <item>
 <title>Salesforce’s Meir Amiel on why safeguards belong in architecture</title>
 <link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
@@ -804,14 +812,6 @@
 <link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0</link>
 <guid isPermaLink="false">frontierfeed:eb99e86a6fa0c2e2</guid>
 <pubDate>Wed, 09 Dec 2026 18:49:25 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.</description>
-</item>
-<item>
-<title>[breaking] v2.19.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0</link>
-<guid isPermaLink="false">frontierfeed:fb8e1f80290f12ad</guid>
-<pubDate>Wed, 09 Dec 2026 18:49:16 +0000</pubDate>
 <category>deprecation</category>
 <description>### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.</description>
 </item>
