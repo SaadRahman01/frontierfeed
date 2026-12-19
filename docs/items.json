@@ -1,9 +1,54 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-19T13:19:05.039474+00:00",
+  "generated": "2026-12-19T18:30:25.810936+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hackernews",
+      "published": "2026-12-19T16:14:51+00:00",
+      "body": "638 points, 197 comments. Discussion: https://news.ycombinator.com/item?id=50966598",
+      "summary": "638 points, 197 comments. Discussion: https://news.ycombinator.com/item?id=50966598",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "6d11e4efc06202f1"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "hackernews",
+      "published": "2026-12-19T14:06:24+00:00",
+      "body": "992 points, 387 comments. Discussion: https://news.ycombinator.com/item?id=50965083",
+      "summary": "992 points, 387 comments. Discussion: https://news.ycombinator.com/item?id=50965083",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "9b7d836c9ed6c6a6"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "hackernews",
+      "published": "2026-12-19T13:39:22+00:00",
+      "body": "267 points, 167 comments. Discussion: https://news.ycombinator.com/item?id=50964854",
+      "summary": "267 points, 167 comments. Discussion: https://news.ycombinator.com/item?id=50964854",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "884308fee8a3c555"
+    },
     {
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -4730,53 +4775,6 @@
         "community"
       ],
       "uid": "b685bce7cd294872"
-    },
-    {
-      "title": "How the Claude Code team thinks about verification",
-      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-      "source": "hackernews",
-      "published": "2026-11-17T10:20:40+00:00",
-      "body": "85 points, 102 comments. Discussion: https://news.ycombinator.com/item?id=50529612",
-      "summary": "85 points, 102 comments. Discussion: https://news.ycombinator.com/item?id=50529612",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "8c4dfeaa7974dc3c"
-    },
-    {
-      "title": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-      "source": "hackernews",
-      "published": "2026-11-17T01:35:16+00:00",
-      "body": "49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50526264",
-      "summary": "49 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=50526264",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "fc12a1a6d9d9b167"
-    },
-    {
-      "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-      "url": "https://arxiv.org/abs/2611.22017v1",
-      "source": "arxiv",
-      "published": "2026-11-17T00:12:40+00:00",
-      "body": "Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the task and the agent starts from a blank slate. Neither holds in deployment, where an agent chooses from whatever library happens to be installed and frequently carries memory from earlier work. We present SkillBuffBench, a benchmark and paired evaluation protocol that treats Skill access as a three-level factor (no Skill, a curated Skill, and automatic invocation from an installed library), crosses it with memory (off and on), with four agent harnesses and with multiple models (the state-of-the-art proprietary models from Anthropic, Google and OpenAI, and the state-of-the-art open-weight models from Chinese providers), every model being run under every harness, and evaluates the result on research tasks contributed by domain experts together with the Skills they use, currently in materials science and biology, with the suite extended on a rolling basis. Every run is marked by a deterministic verifier; uncertainty is reported with a paired, task-level bootstrap; and cost, agent rounds and wall-clock time are reported alongside the score rather than folded into it. This version of the paper describes the design of the benchmark, its evaluation protocol and its current tasks and Skills. The evaluation is in progress: results will be added once the runs are complete, and the task suite, results and analysis will continue to be updated on a rolling basis.",
-      "summary": "Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the\u2026",
-      "version": "",
-      "category": "research",
-      "impact": "info",
-      "tags": [
-        "research",
-        "paper",
-        "skills"
-      ],
-      "uid": "8aca54bd6b2fe7c7"
     }
   ]
 }

@@ -9,6 +9,45 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:6d11e4efc06202f1",
+      "url": "https://github.com/the-shop/mitnc",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "summary": "638 points, 197 comments. Discussion: https://news.ycombinator.com/item?id=50966598",
+      "content_text": "638 points, 197 comments. Discussion: https://news.ycombinator.com/item?id=50966598",
+      "date_published": "2026-12-19T16:14:51+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:9b7d836c9ed6c6a6",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "992 points, 387 comments. Discussion: https://news.ycombinator.com/item?id=50965083",
+      "content_text": "992 points, 387 comments. Discussion: https://news.ycombinator.com/item?id=50965083",
+      "date_published": "2026-12-19T14:06:24+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:884308fee8a3c555",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary": "267 points, 167 comments. Discussion: https://news.ycombinator.com/item?id=50964854",
+      "content_text": "267 points, 167 comments. Discussion: https://news.ycombinator.com/item?id=50964854",
+      "date_published": "2026-12-19T13:39:22+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:f2d54d11211c18f1",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "title": "Expanding our safeguards on AI research",
@@ -1360,48 +1399,6 @@
       "summary": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
       "content_text": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
       "date_published": "2026-12-09T18:49:45+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:45f39b6efa5eafd2",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.0",
-      "title": "aws-sdk-v1.2.0",
-      "summary": "### Features * support importing package.json from each package",
-      "content_text": "### Features * support importing package.json from each package",
-      "date_published": "2026-12-09T18:49:41+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:63de18d112fa69e7",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0",
-      "title": "foundry-sdk-v1.2.0",
-      "summary": "### Features * support importing package.json from each package",
-      "content_text": "### Features * support importing package.json from each package",
-      "date_published": "2026-12-09T18:49:38+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:e08372d405bdd001",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.0",
-      "title": "bedrock-sdk-v1.3.0",
-      "summary": "### Features * support importing package.json from each package",
-      "content_text": "### Features * support importing package.json from each package",
-      "date_published": "2026-12-09T18:49:34+00:00",
       "tags": [
         "api",
         "feature",
