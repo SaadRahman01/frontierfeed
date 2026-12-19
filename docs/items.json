@@ -1,9 +1,41 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-19T00:36:29.685945+00:00",
+  "generated": "2026-12-19T06:22:23.944470+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "anthropic-news",
+      "published": "2026-12-19T06:22:11.366281+00:00",
+      "body": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "news",
+        "opus"
+      ],
+      "uid": "f2d54d11211c18f1"
+    },
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "hackernews",
+      "published": "2026-12-19T03:07:18+00:00",
+      "body": "133 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50960937",
+      "summary": "133 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50960937",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f2a4d55a45c89986"
+    },
     {
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -4745,39 +4777,6 @@
         "skills"
       ],
       "uid": "8aca54bd6b2fe7c7"
-    },
-    {
-      "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-      "url": "https://arxiv.org/abs/2611.22017v2",
-      "source": "arxiv",
-      "published": "2026-11-17T00:12:40+00:00",
-      "body": "Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the task and the agent starts from a blank slate. Neither holds in deployment, where an agent chooses from whatever library happens to be installed and frequently carries memory from earlier work. We present SkillBuffBench, a benchmark and paired evaluation protocol that treats Skill access as a three-level factor (no Skill, a curated Skill, and automatic invocation from an installed library), crosses it with memory (off and on), with four agent harnesses and with multiple models (the state-of-the-art proprietary models from Anthropic, Google and OpenAI, and the state-of-the-art open-weight models from Chinese providers), every model being run under every harness, and evaluates the result on research tasks contributed by domain experts together with the Skills they use, currently in materials science and biology, with the suite extended on a rolling basis. Every run is marked by a deterministic verifier; uncertainty is reported with a paired, task-level bootstrap; and cost, agent rounds and wall-clock time are reported alongside the score rather than folded into it. This version of the paper describes the design of the benchmark, its evaluation protocol and its current tasks and Skills. The evaluation is in progress: results will be added once the runs are complete, and the task suite, results and analysis will continue to be updated on a rolling basis.",
-      "summary": "Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the\u2026",
-      "version": "",
-      "category": "research",
-      "impact": "info",
-      "tags": [
-        "research",
-        "paper",
-        "skills"
-      ],
-      "uid": "ec58cfc9458fe424"
-    },
-    {
-      "title": "v1.0.278",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.278",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-16T22:14:53+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.278 -->\n\n## What's Changed\n### Other changes\n* Read the run step's script whole and turn off Bun's transpiler cache by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2060\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.277...v1.0.278\n",
-      "summary": "## What's Changed ### Other changes * Read the run step's script whole and turn off Bun's transpiler cache by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2060 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.277...v1.0.278",
-      "version": "1.0.278",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "e3ed5c263b6b5d6c"
     }
   ]
 }

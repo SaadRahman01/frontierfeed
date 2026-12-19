@@ -9,6 +9,34 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:f2d54d11211c18f1",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "content_text": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "date_published": "2026-12-19T06:22:11.366281+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news",
+        "opus"
+      ]
+    },
+    {
+      "id": "frontierfeed:f2a4d55a45c89986",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "summary": "133 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50960937",
+      "content_text": "133 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50960937",
+      "date_published": "2026-12-19T03:07:18+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:02bb27370e098731",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -1379,36 +1407,6 @@
         "feature",
         "release",
         "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:edf534c6ebf0a19e",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
-      "title": "vertex-sdk-v1.2.0",
-      "summary": "### Features * support importing package.json from each package",
-      "content_text": "### Features * support importing package.json from each package",
-      "date_published": "2026-12-09T18:49:29+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:eb99e86a6fa0c2e2",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
-      "title": "sdk-v1.19.0",
-      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
-      "content_text": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.",
-      "date_published": "2026-12-09T18:49:25+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise",
-        "skills"
       ]
     }
   ]
