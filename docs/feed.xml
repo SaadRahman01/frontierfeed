@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:30:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:14:43 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code</title>
+<link>https://news.ycombinator.com/item?id=50968353</link>
+<guid isPermaLink="false">frontierfeed:b612a84abc731882</guid>
+<pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
+<category>note</category>
+<description>764 points, 272 comments. Discussion: https://news.ycombinator.com/item?id=50968353</description>
+</item>
+<item>
+<title>Why Anthropic is in panic now</title>
+<link>https://twitter.com/AryehDubois/status/2134304218479788331</link>
+<guid isPermaLink="false">frontierfeed:ecdb4d0774940b61</guid>
+<pubDate>Sat, 19 Dec 2026 16:39:31 +0000</pubDate>
+<category>note</category>
+<description>45 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50966878</description>
+</item>
 <item>
 <title>Mitnc – MIT for everyone except Anthropic license</title>
 <link>https://github.com/the-shop/mitnc</link>
@@ -798,22 +814,6 @@
 <pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
 <category>note</category>
 <description>Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)</description>
-</item>
-<item>
-<title>Anthropic announces Explore, a Claude artifacts app store</title>
-<link>https://claude.com/resources/articles/explore-artifacts</link>
-<guid isPermaLink="false">frontierfeed:590f974c26584406</guid>
-<pubDate>Wed, 09 Dec 2026 21:50:25 +0000</pubDate>
-<category>note</category>
-<description>88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443</description>
-</item>
-<item>
-<title>google-cloud-sdk-v1.2.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0</link>
-<guid isPermaLink="false">frontierfeed:a17b722f80abbca7</guid>
-<pubDate>Wed, 09 Dec 2026 18:49:45 +0000</pubDate>
-<category>api</category>
-<description>### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint</description>
 </item>
 </channel>
 </rss>

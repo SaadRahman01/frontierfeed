@@ -1,6 +1,37 @@
 {
   "items": [
     {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "hackernews",
+      "published": "2026-12-19T18:29:30+00:00",
+      "body": "764 points, 272 comments. Discussion: https://news.ycombinator.com/item?id=50968353",
+      "summary": "764 points, 272 comments. Discussion: https://news.ycombinator.com/item?id=50968353",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "b612a84abc731882"
+    },
+    {
+      "title": "Why Anthropic is in panic now",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "source": "hackernews",
+      "published": "2026-12-19T16:39:31+00:00",
+      "body": "45 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50966878",
+      "summary": "45 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50966878",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "ecdb4d0774940b61"
+    },
+    {
       "title": "Mitnc \u2013 MIT for everyone except Anthropic license",
       "url": "https://github.com/the-shop/mitnc",
       "source": "hackernews",
@@ -4739,38 +4770,6 @@
         "skills"
       ],
       "uid": "8f4cd422574b63fc"
-    },
-    {
-      "title": "sdk-v1.10.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.10.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-17T18:28:05+00:00",
-      "body": "### Features\n\n* **api:** add beta support for the billing_policy request parameter\n* **api:** add contract_spend_limit_reached error code to messages\n* **api:** add error codes for linked billing refusals\n* **api:** add the user_profile_billing_not_authorized error code\n* **api:** add webhook events for external key failure and recovery\n\n\n### Bug Fixes\n\n* **tools:** keep the session tool runner's maxIdleMs countdown running when a session thread terminates\n\n  If the runner fails to read the session's event history after a reconnect, a termination that then arrives on the event stream still cancels the countdown, until the next idle or successful read.\n\n* **tools:** stop EnvironmentWorker from running tools for a terminated session\n\n  For a terminated session, the worker now force-stops the work item right after it retrieves the session, before it downloads skills or memory stores. It no longer throws `SessionMemoryError` for such a session. The API reports an archived session as `terminated`.\n\n* **tools:** stop the session tool runner from running the tool calls of a terminated session thread\n\n  The runner also stops waiting for a confirmation of these calls and no longer yields them, including a denied call (`confirmation: 'deny'`) and a call to a tool that it does not own. A call that the runner starts before it reads the session thread's `session.thread_status_terminated` event still runs to the end, and the runner yields it with `posted: false` when the API refuses the result.\n\n\n### Chores\n\n* **api:** rename error data models, deprecating the old names\n* **docs:** clarify which AWS KMS keys a workspace can use on Claude Platform on AWS\n* **docs:** clarify which credential work get, update and list accept\n* **docs:** clarify which uploads a plugin pin holds back\n* **docs:** note that a plugin scan's reason also covers errored scans\n\n  `content_scan.reason` on an errored scan now says why there is no verdict. It is not a security finding, so code that treats any `reason` as a concern should also check `status`.",
-      "summary": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes for linked billing refusals * **api:** add the user_profile_billing_not_authorized error code * **api:**\u2026",
-      "version": "sdk-v1.10.0",
-      "category": "deprecation",
-      "impact": "breaking",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
-      ],
-      "uid": "166b912d5d48b8bd"
-    },
-    {
-      "title": "Regulatory Capture by Anthropic Through METR",
-      "url": "https://nitter.cf/kevinnbass/status/2099621874279817638",
-      "source": "hackernews",
-      "published": "2026-11-17T12:21:57+00:00",
-      "body": "123 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50530450",
-      "summary": "123 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50530450",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "b685bce7cd294872"
     }
   ]
 }

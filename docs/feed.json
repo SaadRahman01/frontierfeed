@@ -9,6 +9,33 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:b612a84abc731882",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "summary": "764 points, 272 comments. Discussion: https://news.ycombinator.com/item?id=50968353",
+      "content_text": "764 points, 272 comments. Discussion: https://news.ycombinator.com/item?id=50968353",
+      "date_published": "2026-12-19T18:29:30+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community",
+        "opus"
+      ]
+    },
+    {
+      "id": "frontierfeed:ecdb4d0774940b61",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "title": "Why Anthropic is in panic now",
+      "summary": "45 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50966878",
+      "content_text": "45 points, 54 comments. Discussion: https://news.ycombinator.com/item?id=50966878",
+      "date_published": "2026-12-19T16:39:31+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:6d11e4efc06202f1",
       "url": "https://github.com/the-shop/mitnc",
       "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -1377,33 +1404,6 @@
         "official",
         "product",
         "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:590f974c26584406",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "summary": "88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443",
-      "content_text": "88 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50829443",
-      "date_published": "2026-12-09T21:50:25+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:a17b722f80abbca7",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
-      "title": "google-cloud-sdk-v1.2.0",
-      "summary": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
-      "content_text": "### Features * support importing package.json from each package ### Bug Fixes * **google-cloud:** send compliance routes to the organization endpoint",
-      "date_published": "2026-12-09T18:49:45+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
       ]
     }
   ]
