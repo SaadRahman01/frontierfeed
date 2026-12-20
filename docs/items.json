@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-20T18:31:53.597046+00:00",
+  "generated": "2026-12-20T22:30:23.863778+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Please consider making Rattle private",
+      "url": "https://github.com/anthropics/rattle/issues/1307",
+      "source": "hackernews",
+      "published": "2026-12-20T17:55:52+00:00",
+      "body": "48 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=50979555",
+      "summary": "48 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=50979555",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "e9e92312315728f9"
+    },
     {
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
@@ -4758,21 +4773,6 @@
         "community"
       ],
       "uid": "2d9c8beb818be0d2"
-    },
-    {
-      "title": "Launch HN: StarSling (YC P25) \u2013 Self-improving CI for agent-volume repos",
-      "url": "https://starsling.dev",
-      "source": "hackernews",
-      "published": "2026-11-17T19:01:43+00:00",
-      "body": "62 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=50536468",
-      "summary": "62 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=50536468",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "community"
-      ],
-      "uid": "146247a71f9eb6bb"
     }
   ]
 }

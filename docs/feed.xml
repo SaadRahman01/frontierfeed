@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 18:31:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 22:30:23 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Please consider making Rattle private</title>
+<link>https://github.com/anthropics/rattle/issues/1307</link>
+<guid isPermaLink="false">frontierfeed:e9e92312315728f9</guid>
+<pubDate>Sun, 20 Dec 2026 17:55:52 +0000</pubDate>
+<category>note</category>
+<description>48 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=50979555</description>
+</item>
 <item>
 <title>Block Anthropic traffic from your websites</title>
 <link>https://github.com/LEXUGE/robotic</link>
@@ -806,14 +814,6 @@
 <pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
 <category>api</category>
 <description>Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.</description>
-</item>
-<item>
-<title>Keep agents working while they wait for tools</title>
-<link>https://claude.com/resources/articles/async-tools</link>
-<guid isPermaLink="false">frontierfeed:333d7af88204370a</guid>
-<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
-<category>note</category>
-<description>Keep agents working while they wait for tools</description>
 </item>
 </channel>
 </rss>
