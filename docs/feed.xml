@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:29:38 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:28:14 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Block Anthropic traffic from your websites</title>
+<link>https://github.com/LEXUGE/robotic</link>
+<guid isPermaLink="false">frontierfeed:e8d197309d9507af</guid>
+<pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
+<category>note</category>
+<description>130 points, 49 comments. Discussion: https://news.ycombinator.com/item?id=50976255</description>
+</item>
 <item>
 <title>Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code</title>
 <link>https://news.ycombinator.com/item?id=50968353</link>
@@ -806,14 +814,6 @@
 <pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
 <category>note</category>
 <description>Keep agents working while they wait for tools</description>
-</item>
-<item>
-<title>Find and build on artifacts your coworkers share</title>
-<link>https://claude.com/resources/articles/explore-artifacts</link>
-<guid isPermaLink="false">frontierfeed:de09f730ade49208</guid>
-<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
-<category>note</category>
-<description>A new Explore page helps your team find what coworkers share, plus a public page for ideas</description>
 </item>
 </channel>
 </rss>
