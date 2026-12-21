@@ -2,52 +2,52 @@
   "http://export.arxiv.org/api/query?search_query=all%3A%22Anthropic%22+AND+cat%3Acs.CL&sortBy=submittedDate&sortOrder=descending&max_results=10": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797844174.485014
+    "seen": 1797880021.3591926
   },
   "http://export.arxiv.org/api/query?search_query=all%3A%22constitutional+AI%22&sortBy=submittedDate&sortOrder=descending&max_results=10": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797844177.7533052
+    "seen": 1797880024.6900516
   },
   "https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=10": {
-    "etag": "W/\"36ad493ca7c8406bca1de06426518c74f00de88a5390b6980269bbd786d4ca7c\"",
+    "etag": "W/\"281ce3a1e80b079beffc98a81fcd70a98d0d76e56e30de225fefef8f9726bf87\"",
     "last_modified": null,
-    "seen": 1797844158.5848558
+    "seen": 1797880005.4993713
   },
   "https://api.github.com/repos/anthropics/anthropic-sdk-typescript/releases?per_page=10": {
-    "etag": "W/\"ee7bf86e6b3add69d4737415c9e5b9bc4c4dedddbebaca71e8df1bab7ddcadf5\"",
+    "etag": "W/\"21554d1decc457fd2fc369c237263572a714cd43bfc12fcbbce27b6e67391c87\"",
     "last_modified": null,
-    "seen": 1797844159.9304605
+    "seen": 1797880006.8164608
   },
   "https://api.github.com/repos/anthropics/claude-code-action/releases?per_page=10": {
-    "etag": "W/\"c76dd5d0f7ce4fbbed6eb73dd9651dd62839f32cc140029231a461ecbce34a9d\"",
+    "etag": "W/\"d1fb8af2c09547abb9e91e0d2daf78378ecbeb6358e054266ca82e039c8f4056\"",
     "last_modified": null,
-    "seen": 1797844161.2998338
+    "seen": 1797880008.1248634
   },
   "https://api.github.com/repos/modelcontextprotocol/servers/releases?per_page=10": {
-    "etag": "W/\"d93505aaeb192dbb6a89eec4244784ed68017ca05c161e583d671c732e7c4257\"",
+    "etag": "W/\"75de47fe3ce119e235d6f44ffc5b149a8e400af184fc17907e7d3ef0b8f5acfb\"",
     "last_modified": null,
-    "seen": 1797844162.6847754
+    "seen": 1797880009.4904277
   },
   "https://docs.claude.com/en/release-notes/claude-code.rss": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797844164.0055103
+    "seen": 1797880010.8441925
   },
   "https://hn.algolia.com/api/v1/search_by_date?query=Anthropic&tags=story&numericFilters=points%3E%3D40&hitsPerPage=20": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797844168.3962271
+    "seen": 1797880015.2627695
   },
   "https://hn.algolia.com/api/v1/search_by_date?query=Claude+Code&tags=story&numericFilters=points%3E%3D40&hitsPerPage=20": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797844169.6748598
+    "seen": 1797880016.5942419
   },
   "https://hn.algolia.com/api/v1/search_by_date?query=Claude+Opus&tags=story&numericFilters=points%3E%3D40&hitsPerPage=20": {
     "etag": null,
     "last_modified": null,
-    "seen": 1797844171.0872958
+    "seen": 1797880017.9542944
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml": {
     "etag": "W/\"66b7d5483527e2dcab35e32044b0fc7dd7e2789af78f347bb45328aaaa639cb9\"",
@@ -55,9 +55,9 @@
     "seen": 1795652853.201517
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
-    "etag": "W/\"3611598cd037ea9bd7a43690d9ebb68f5e54c2a72d08a85f51c4ba9b4d4644ce\"",
+    "etag": "W/\"2c3699738bd4d5a4de28405545ebff3c3a38e7ddd454783761291566c55eb82e\"",
     "last_modified": null,
-    "seen": 1797661331.3107479
+    "seen": 1797880011.9033077
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml": {
     "etag": "W/\"eced633dbb17c782256447fce44d730ba5401f6cac6b1f55745cfd50c843ad52\"",
@@ -65,8 +65,8 @@
     "seen": 1797628324.0943434
   },
   "https://registry.npmjs.org/@anthropic-ai%2Fclaude-code": {
-    "etag": "W/\"4bfb35e00adb9bccf4d3fb4611f5cd16\"",
-    "last_modified": "Fri, 18 Dec 2026 20:40:31 GMT",
-    "seen": 1797628314.0575724
+    "etag": "W/\"42e1833da5480c53467dea9a182dd143\"",
+    "last_modified": "Mon, 21 Dec 2026 18:16:38 GMT",
+    "seen": 1797880003.9664853
   }
 }

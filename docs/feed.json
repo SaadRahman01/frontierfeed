@@ -9,6 +9,60 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:fc91d00fde541fa0",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "content_text": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "date_published": "2026-12-21T19:06:51.947372+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:9e0187a3400f72a9",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354",
+      "title": "@anthropic-ai/claude-code 2.1.354 published",
+      "summary": "Version 2.1.354 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.354 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-21T18:16:34.665000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:eafd19938804e28e",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "title": "Ask HN: So, where is all the improvement?",
+      "summary": "109 points, 74 comments. Discussion: https://news.ycombinator.com/item?id=50993690",
+      "content_text": "109 points, 74 comments. Discussion: https://news.ycombinator.com/item?id=50993690",
+      "date_published": "2026-12-21T17:27:26+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:1d8060db48b6e2c3",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "summary": "785 points, 396 comments. Discussion: https://news.ycombinator.com/item?id=50991352",
+      "content_text": "785 points, 396 comments. Discussion: https://news.ycombinator.com/item?id=50991352",
+      "date_published": "2026-12-21T14:47:45+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:b1236d6bbea914ae",
       "url": "https://twitter.com/macintogdev/status/2134722652149358923",
       "title": "Anthropic designed Rattle to prevent ML research",
@@ -1334,64 +1388,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:a0fc28bd1d0cca26",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "title": "The political economy of multi-agent governance",
-      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "content_text": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
-      "date_published": "2026-12-10T19:52:57.632816+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:e9555b20a312ea42",
-      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "title": "Work has a new rhythm with Claude Duet",
-      "summary": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
-      "content_text": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
-      "date_published": "2026-12-10T19:52:57.632775+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:5b8c4c017470c022",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.345",
-      "title": "@anthropic-ai/claude-code 2.1.345 published",
-      "summary": "Version 2.1.345 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.345 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-10T19:01:30.239000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:ec37677ee12573b5",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
-      "title": "sdk-v1.20.0",
-      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…",
-      "content_text": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…",
-      "date_published": "2026-12-10T18:11:12+00:00",
-      "tags": [
-        "pricing",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise",
-        "skills"
       ]
     }
   ]

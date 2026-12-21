@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 09:09:37 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:07:04 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed — Claude Code</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>@anthropic-ai/claude-code 2.1.354 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354</link>
+<guid isPermaLink="false">frontierfeed:9e0187a3400f72a9</guid>
+<pubDate>Mon, 21 Dec 2026 18:16:34 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.354 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.353 published</title>
 <link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353</link>
@@ -438,14 +446,6 @@
 <pubDate>Wed, 18 Nov 2026 16:50:35 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed ### Other changes * Send Bun commands in claude.yml to the safety review by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2096 * Remove the unused prepare entrypoint by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2097 *…</description>
-</item>
-<item>
-<title>v1.0.281</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.281</link>
-<guid isPermaLink="false">frontierfeed:454bb9aac6842e1e</guid>
-<pubDate>Wed, 18 Nov 2026 05:13:31 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Apply the session&#x27;s git settings to the action&#x27;s own commands by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2093 * Skip fork pull requests in claude.yml by @mhegazy in https://github.com/anthropics/claude-code-action/pu…</description>
 </item>
 </channel>
 </rss>
