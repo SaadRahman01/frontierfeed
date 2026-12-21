@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "source": "hackernews",
+      "published": "2026-12-21T03:09:08+00:00",
+      "body": "264 points, 89 comments. Discussion: https://news.ycombinator.com/item?id=50984921",
+      "summary": "264 points, 89 comments. Discussion: https://news.ycombinator.com/item?id=50984921",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "b1236d6bbea914ae"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "hackernews",
+      "published": "2026-12-21T01:30:52+00:00",
+      "body": "543 points, 117 comments. Discussion: https://news.ycombinator.com/item?id=50984048",
+      "summary": "543 points, 117 comments. Discussion: https://news.ycombinator.com/item?id=50984048",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "13058413c10d40e9"
+    },
+    {
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "hackernews",
@@ -14,6 +44,36 @@
         "community"
       ],
       "uid": "9d62e55fd2d5b651"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "hackernews",
+      "published": "2026-12-21T00:41:17+00:00",
+      "body": "556 points, 205 comments. Discussion: https://news.ycombinator.com/item?id=50983657",
+      "summary": "556 points, 205 comments. Discussion: https://news.ycombinator.com/item?id=50983657",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "7cc4d63001ce3321"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "hackernews",
+      "published": "2026-12-20T23:50:36+00:00",
+      "body": "1289 points, 626 comments. Discussion: https://news.ycombinator.com/item?id=50983207",
+      "summary": "1289 points, 626 comments. Discussion: https://news.ycombinator.com/item?id=50983207",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "7146f5648eff212e"
     },
     {
       "title": "Please consider making Rattle private",
@@ -4705,70 +4765,6 @@
         "community"
       ],
       "uid": "bfa51e80b4e651ff"
-    },
-    {
-      "title": "v1.0.280",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.280",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-17T23:20:15+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.280 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.279...v1.0.280\n",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.279...v1.0.280",
-      "version": "1.0.280",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "40a6c25439fc024c"
-    },
-    {
-      "title": "Linked billing on the Claude Platform",
-      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-      "source": "claude-blog",
-      "published": "2026-11-17T22:56:18.937413+00:00",
-      "body": "Linked billing on the Claude Platform",
-      "summary": "Linked billing on the Claude Platform",
-      "version": "",
-      "category": "pricing",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "a0708cd58cb60fa9"
-    },
-    {
-      "title": "v1.0.279",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.279",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-17T20:51:26+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.279 -->\n\n## What's Changed\n### Other changes\n* Use the default branch's config on pull requests from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2088\n* Skip images when a description or comment has been edited by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2091\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.278...v1.0.279\n",
-      "summary": "## What's Changed ### Other changes * Use the default branch's config on pull requests from authors without write access by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2088 * Skip images when a description or comment has been edited by @mhegazy in https://gi\u2026",
-      "version": "1.0.279",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "cccd2ab76b0ea677"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.327 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.327",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-17T20:33:19.976000+00:00",
-      "body": "Version 2.1.327 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.327 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.327",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "149f3c525b0e65b9"
     }
   ]
 }

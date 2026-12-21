@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 02:15:31 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:09:37 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -16,12 +16,44 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
 <item>
+<title>Anthropic designed Rattle to prevent ML research</title>
+<link>https://twitter.com/macintogdev/status/2134722652149358923</link>
+<guid isPermaLink="false">frontierfeed:b1236d6bbea914ae</guid>
+<pubDate>Mon, 21 Dec 2026 03:09:08 +0000</pubDate>
+<category>note</category>
+<description>264 points, 89 comments. Discussion: https://news.ycombinator.com/item?id=50984921</description>
+</item>
+<item>
+<title>Anthropic to block Claude from being used to pretrain new AI models</title>
+<link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+<guid isPermaLink="false">frontierfeed:13058413c10d40e9</guid>
+<pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
+<category>note</category>
+<description>543 points, 117 comments. Discussion: https://news.ycombinator.com/item?id=50984048</description>
+</item>
+<item>
 <title>Anthropic&#x27;s developer backlash has officially broken a GitHub record</title>
 <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
 <guid isPermaLink="false">frontierfeed:9d62e55fd2d5b651</guid>
 <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
 <category>note</category>
 <description>105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734</description>
+</item>
+<item>
+<title>Anthropic&#x27;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
+<link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
+<guid isPermaLink="false">frontierfeed:7cc4d63001ce3321</guid>
+<pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
+<category>note</category>
+<description>556 points, 205 comments. Discussion: https://news.ycombinator.com/item?id=50983657</description>
+</item>
+<item>
+<title>Goodbye, Anthropic</title>
+<link>https://verne.sh/goodbye-anthropic/</link>
+<guid isPermaLink="false">frontierfeed:7146f5648eff212e</guid>
+<pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
+<category>note</category>
+<description>1289 points, 626 comments. Discussion: https://news.ycombinator.com/item?id=50983207</description>
 </item>
 <item>
 <title>Please consider making Rattle private</title>
@@ -782,38 +814,6 @@
 <pubDate>Thu, 10 Dec 2026 18:11:12 +0000</pubDate>
 <category>pricing</category>
 <description>### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…</description>
-</item>
-<item>
-<title>[breaking] v2.20.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0</link>
-<guid isPermaLink="false">frontierfeed:e363d69024aaa0d7</guid>
-<pubDate>Thu, 10 Dec 2026 18:10:09 +0000</pubDate>
-<category>pricing</category>
-<description>### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:** add Project tag filtering and grouping to the usage and cost reports * **api:** add support for Proje…</description>
-</item>
-<item>
-<title>What 490k people told Anthropic they want from AI</title>
-<link>https://institute.anthropic.com/your-thoughts-on-ai/</link>
-<guid isPermaLink="false">frontierfeed:b1e3feb4b7554123</guid>
-<pubDate>Thu, 10 Dec 2026 17:04:23 +0000</pubDate>
-<category>note</category>
-<description>83 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50840859</description>
-</item>
-<item>
-<title>Reliability Must Be A Protocol-Level Requirement of the Agentic Web</title>
-<link>https://arxiv.org/abs/2612.16953v1</link>
-<guid isPermaLink="false">frontierfeed:1d7e7a7e7fce9e47</guid>
-<pubDate>Thu, 10 Dec 2026 15:40:47 +0000</pubDate>
-<category>research</category>
-<description>Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A.</description>
-</item>
-<item>
-<title>Our PRs doubled every 45 days. Here&#x27;s how code review kept up.</title>
-<link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
-<guid isPermaLink="false">frontierfeed:919e1faf96282f2f</guid>
-<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
-<category>claude-code</category>
-<description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
 </item>
 </channel>
 </rss>
