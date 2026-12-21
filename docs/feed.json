@@ -9,6 +9,19 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:9d62e55fd2d5b651",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary": "105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734",
+      "content_text": "105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734",
+      "date_published": "2026-12-21T00:50:08+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:e9e92312315728f9",
       "url": "https://github.com/anthropics/rattle/issues/1307",
       "title": "Please consider making Rattle private",
@@ -1386,21 +1399,6 @@
         "info",
         "official",
         "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:22d57b6371ca194a",
-      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-      "title": "Unhobbling agent harnesses",
-      "summary": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
-      "content_text": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
-      "date_published": "2026-12-10T04:15:14.558893+00:00",
-      "tags": [
-        "api",
-        "info",
-        "official",
-        "product",
-        "skills"
       ]
     }
   ]

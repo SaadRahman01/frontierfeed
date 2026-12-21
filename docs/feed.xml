@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 22:30:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 02:15:31 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Anthropic&#x27;s developer backlash has officially broken a GitHub record</title>
+<link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
+<guid isPermaLink="false">frontierfeed:9d62e55fd2d5b651</guid>
+<pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
+<category>note</category>
+<description>105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734</description>
+</item>
 <item>
 <title>Please consider making Rattle private</title>
 <link>https://github.com/anthropics/rattle/issues/1307</link>
@@ -806,14 +814,6 @@
 <pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
 <category>claude-code</category>
 <description>How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.</description>
-</item>
-<item>
-<title>Unhobbling agent harnesses</title>
-<link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
-<guid isPermaLink="false">frontierfeed:22d57b6371ca194a</guid>
-<pubDate>Thu, 10 Dec 2026 04:15:14 +0000</pubDate>
-<category>api</category>
-<description>Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.</description>
 </item>
 </channel>
 </rss>
