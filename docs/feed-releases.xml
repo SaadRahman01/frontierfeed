@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, model releases only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 19:07:04 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:31:51 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-releases.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed — model releases</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">frontierfeed:6ad312f9a6584893</guid>
+<pubDate>Tue, 22 Dec 2026 01:31:25 +0000</pubDate>
+<category>model-release</category>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+</item>
+<item>
+<title>Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</title>
+<link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link>
+<guid isPermaLink="false">frontierfeed:14db78cfc3060669</guid>
+<pubDate>Mon, 21 Dec 2026 19:20:53 +0000</pubDate>
+<category>model-release</category>
+<description>175 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50995436</description>
+</item>
 <item>
 <title>Introducing Claude Conjectures</title>
 <link>https://www.anthropic.com/conjectures</link>

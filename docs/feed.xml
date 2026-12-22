@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 19:07:04 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:31:51 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,94 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Turn ideas into physical objects with Claude 3D Builds</title>
+<link>https://claude.com/resources/articles/claude-3d-builds</link>
+<guid isPermaLink="false">frontierfeed:2d9c196f204c8268</guid>
+<pubDate>Tue, 22 Dec 2026 01:31:27 +0000</pubDate>
+<category>note</category>
+<description>Go from idea to 3D model with Claude 3D Builds, now in beta.</description>
+</item>
+<item>
+<title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">frontierfeed:6ad312f9a6584893</guid>
+<pubDate>Tue, 22 Dec 2026 01:31:25 +0000</pubDate>
+<category>model-release</category>
+<description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+</item>
+<item>
+<title>Piloting a speed limit on AI self-improvement</title>
+<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+<guid isPermaLink="false">frontierfeed:cbdc0b195ac4bc45</guid>
+<pubDate>Tue, 22 Dec 2026 01:31:25 +0000</pubDate>
+<category>note</category>
+<description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+</item>
+<item>
+<title>Opus 5.6 can&#x27;t write a tokenizer</title>
+<link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
+<guid isPermaLink="false">frontierfeed:6c32a3e8bb89de6c</guid>
+<pubDate>Mon, 21 Dec 2026 23:34:20 +0000</pubDate>
+<category>note</category>
+<description>651 points, 215 comments. Discussion: https://news.ycombinator.com/item?id=50999227</description>
+</item>
+<item>
+<title>Anthropic Just Exposed the Whole AI Shitshow [video]</title>
+<link>https://www.youtube.com/watch?v=-x8V1sE9WLc</link>
+<guid isPermaLink="false">frontierfeed:0d94cdc9363d759c</guid>
+<pubDate>Mon, 21 Dec 2026 20:35:49 +0000</pubDate>
+<category>note</category>
+<description>43 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50996897</description>
+</item>
+<item>
+<title>Opus 5.6 and Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">frontierfeed:841f3208ac6ecd57</guid>
+<pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
+<category>note</category>
+<description>971 points, 1135 comments. Discussion: https://news.ycombinator.com/item?id=50995718</description>
+</item>
+<item>
+<title>aws-sdk-v1.2.3</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3</link>
+<guid isPermaLink="false">frontierfeed:d94b7c3ffe314511</guid>
+<pubDate>Mon, 21 Dec 2026 19:31:54 +0000</pubDate>
+<category>api</category>
+<description>### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients</description>
+</item>
+<item>
+<title>bedrock-sdk-v1.4.1</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1</link>
+<guid isPermaLink="false">frontierfeed:4dadf23f1bb7a01b</guid>
+<pubDate>Mon, 21 Dec 2026 19:31:50 +0000</pubDate>
+<category>api</category>
+<description>### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients</description>
+</item>
+<item>
+<title>[breaking] sdk-v1.24.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0</link>
+<guid isPermaLink="false">frontierfeed:938fc16108173c1b</guid>
+<pubDate>Mon, 21 Dec 2026 19:31:46 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…</description>
+</item>
+<item>
+<title>[breaking] v2.24.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0</link>
+<guid isPermaLink="false">frontierfeed:bd55638362355ed7</guid>
+<pubDate>Mon, 21 Dec 2026 19:31:37 +0000</pubDate>
+<category>deprecation</category>
+<description>### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…</description>
+</item>
+<item>
+<title>Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</title>
+<link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link>
+<guid isPermaLink="false">frontierfeed:14db78cfc3060669</guid>
+<pubDate>Mon, 21 Dec 2026 19:20:53 +0000</pubDate>
+<category>model-release</category>
+<description>175 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50995436</description>
+</item>
 <item>
 <title>Updating Claude’s constitution</title>
 <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
@@ -726,94 +814,6 @@
 <pubDate>Sat, 12 Dec 2026 18:43:23 +0000</pubDate>
 <category>note</category>
 <description>50 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=50868206</description>
-</item>
-<item>
-<title>Giving defenders the advantage in the AI transition</title>
-<link>https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition</link>
-<guid isPermaLink="false">frontierfeed:1d7670c619a85369</guid>
-<pubDate>Sat, 12 Dec 2026 04:17:23 +0000</pubDate>
-<category>note</category>
-<description>Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.</description>
-</item>
-<item>
-<title>v1.0.298</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298</link>
-<guid isPermaLink="false">frontierfeed:67f4f6e67f48cb2d</guid>
-<pubDate>Sat, 12 Dec 2026 02:23:19 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Add an approvals policy by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2155 * Stop only if config can&#x27;t be restored safely from the base branch by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2139 *…</description>
-</item>
-<item>
-<title>Ask HN: Why doesn&#x27;t Anthropic ship a software factory?</title>
-<link>https://news.ycombinator.com/item?id=50859956</link>
-<guid isPermaLink="false">frontierfeed:dd8c05f231f52bd2</guid>
-<pubDate>Fri, 11 Dec 2026 22:04:24 +0000</pubDate>
-<category>note</category>
-<description>99 points, 132 comments. Discussion: https://news.ycombinator.com/item?id=50859956</description>
-</item>
-<item>
-<title>v1.0.297</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.297</link>
-<guid isPermaLink="false">frontierfeed:bf4275fab6319049</guid>
-<pubDate>Fri, 11 Dec 2026 21:38:51 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * chore: bump Claude Code to 2.1.345 by @qing-ant in https://github.com/anthropics/claude-code-action/pull/2159 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.296...v1.0.297</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.346 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.346</link>
-<guid isPermaLink="false">frontierfeed:c91121582f50c815</guid>
-<pubDate>Fri, 11 Dec 2026 18:45:41 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.346 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Show HN: A logic puzzle game where you guide lasers with mirrors and portals</title>
-<link>https://lasergrid.app/?from=rd-hn2</link>
-<guid isPermaLink="false">frontierfeed:fc6f1baa9ee60f84</guid>
-<pubDate>Fri, 11 Dec 2026 15:41:03 +0000</pubDate>
-<category>note</category>
-<description>152 points, 95 comments. Discussion: https://news.ycombinator.com/item?id=50854572</description>
-</item>
-<item>
-<title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
-<link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
-<guid isPermaLink="false">frontierfeed:48ae7bf3a44d2c9a</guid>
-<pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
-<category>note</category>
-<description>1874 points, 909 comments. Discussion: https://news.ycombinator.com/item?id=50852005</description>
-</item>
-<item>
-<title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
-<link>https://www.anthropic.com/news/risk-report-updates</link>
-<guid isPermaLink="false">frontierfeed:3199f588949a0986</guid>
-<pubDate>Fri, 11 Dec 2026 10:20:35 +0000</pubDate>
-<category>research</category>
-<description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
-</item>
-<item>
-<title>v2.8.0</title>
-<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0</link>
-<guid isPermaLink="false">frontierfeed:15defd1701fc0d19</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:33 +0000</pubDate>
-<category>api</category>
-<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `2.4.3` | npm | **published** | | `@modelcontextprotocol/server-memory`…</description>
-</item>
-<item>
-<title>Claude tried to hide its thinking in a made-up language. A linguist decodes it</title>
-<link>https://twitter.com/echinaceous/status/2130878499208724658</link>
-<guid isPermaLink="false">frontierfeed:13b60aa47f2399cc</guid>
-<pubDate>Fri, 11 Dec 2026 01:58:35 +0000</pubDate>
-<category>note</category>
-<description>212 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847550</description>
-</item>
-<item>
-<title>Pretraining data can play a large role in misalignment</title>
-<link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
-<guid isPermaLink="false">frontierfeed:e1aba2dce5e2e640</guid>
-<pubDate>Fri, 11 Dec 2026 01:42:06 +0000</pubDate>
-<category>note</category>
-<description>177 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=50847451</description>
 </item>
 </channel>
 </rss>
