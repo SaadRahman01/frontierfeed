@@ -1,9 +1,44 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-22T09:02:10.601470+00:00",
+  "generated": "2026-12-22T16:53:47.583112+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Getting the most out of Opus 5.6",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "source": "claude-blog",
+      "published": "2026-12-22T16:53:36.974191+00:00",
+      "body": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "summary": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "official",
+        "product",
+        "opus"
+      ],
+      "uid": "23d7c318385c7a48"
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "claude-blog",
+      "published": "2026-12-22T16:53:36.974122+00:00",
+      "body": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "version": "",
+      "category": "model-release",
+      "impact": "feature",
+      "tags": [
+        "official",
+        "product",
+        "opus",
+        "sonnet"
+      ],
+      "uid": "907551aa7720d79a"
+    },
     {
       "title": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
@@ -176,6 +211,21 @@
         "news"
       ],
       "uid": "cbdc0b195ac4bc45"
+    },
+    {
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "source": "hackernews",
+      "published": "2026-12-22T01:24:01+00:00",
+      "body": "61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342",
+      "summary": "61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "9859ca31261c7eac"
     },
     {
       "title": "Cwaude's Constitution",
@@ -359,6 +409,23 @@
         "news"
       ],
       "uid": "fc91d00fde541fa0"
+    },
+    {
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "url": "https://arxiv.org/abs/2612.35509v1",
+      "source": "arxiv",
+      "published": "2026-12-21T18:58:36+00:00",
+      "body": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as \"I ate 1111 ___.\" A watermark that biases the next token using recent context can make the same digits favor the same fruit across verbs. SRI measures this agreement relative to variation across verbs. We show that the resulting threshold can conceal a watermark even with unlimited repetitions. On Qwen3-4B, SynthID changed fruit probabilities but fell below the threshold for 12 of 20 key mixtures. On Gemma 2-2B, intrinsic prefix preferences produced three false positives in twelve unwatermarked tests. We then applied SRI to Gemini and Claude. At temperature one, Gemini 3.1 Flash-Lite tested positive for runs of three to nine identical digits and negative for shorter and longer runs. Twelve mixed digits still yielded a positive test, consistent with a watermark that skips repeated contexts. We reproduced the result for four repeated digits five weeks later and found that varying temperature reversed pairwise fruit rankings on 42 of 90 prompts. On Claude, SRI results diverged from Anthropic's announced rollout in both directions. Fable 5.1 tested negative despite reported watermarking from launch, while Haiku 4.5 tested positive on one of two prefix sets before its announced rollout. Attributing a shared prefix preference to a watermark requires independent evidence.",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.",
+      "version": "",
+      "category": "research",
+      "impact": "feature",
+      "tags": [
+        "research",
+        "paper",
+        "haiku"
+      ],
+      "uid": "6688ba41965da6a0"
     },
     {
       "title": "@anthropic-ai/claude-code 2.1.354 published",
@@ -4710,73 +4777,6 @@
         "community"
       ],
       "uid": "54da4c7fd0e5bdfc"
-    },
-    {
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic\u2019s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "source": "hackernews",
-      "published": "2026-11-20T13:29:59+00:00",
-      "body": "328 points, 606 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "summary": "328 points, 606 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "7110a2bdb8001eaf"
-    },
-    {
-      "title": "v1.0.284",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.284",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-19T22:17:34+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.284 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.283...v1.0.284\n",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.283...v1.0.284",
-      "version": "1.0.284",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "5bbeaabd98813676"
-    },
-    {
-      "title": "sdk-v1.11.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.11.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-19T19:23:16+00:00",
-      "body": "### Features\n\n* **api:** add Claude Code managed settings to the Admin API\n* **api:** add the sandbox_egress_restricted error to Admin API plugin methods\n\n\n### Performance Improvements\n\n* **client:** speed up streaming of large events\n\n\n### Chores\n\n* **docs:** explain how the input-token rate limit types differ\n* **docs:** name Claude Security in the usage and cost report descriptions\n* **docs:** note that a Google Cloud external key's provider and key_name can't be changed",
-      "summary": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Performance Improvements * **client:** speed up streaming of large events ### Chores * **docs:** explain how the input-toke\u2026",
-      "version": "sdk-v1.11.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise",
-        "skills"
-      ],
-      "uid": "fc0304fce21bacd9"
-    },
-    {
-      "title": "v2.11.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-19T19:14:21+00:00",
-      "body": "### Features\n\n* **api:** add Claude Code managed settings to the Admin API\n* **api:** add the sandbox_egress_restricted error to Admin API plugin methods\n\n\n### Bug Fixes\n\n* **client:** encode spaces in query strings as %20\n\n  The AWS SigV4 signature of a request now matches its query string when a parameter contains a space.\n\n\n### Performance Improvements\n\n* **structured outputs:** build each call's output schema from a cached raw schema\n\n\n### Chores\n\n* **docs:** explain how the input-token rate limit types differ\n* **docs:** name Claude Security in the usage and cost report descriptions\n* **docs:** note that a Google Cloud external key's provider and key_name can't be changed",
-      "summary": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Bug Fixes * **client:** encode spaces in query strings as %20 The AWS SigV4 signature of a request now matches its query st\u2026",
-      "version": "2.11.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "enterprise",
-        "skills"
-      ],
-      "uid": "b34e4eef21003ef3"
     }
   ]
 }

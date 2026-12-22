@@ -9,6 +9,37 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:23d7c318385c7a48",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "title": "Getting the most out of Opus 5.6",
+      "summary": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "content_text": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "date_published": "2026-12-22T16:53:36.974191+00:00",
+      "tags": [
+        "note",
+        "info",
+        "official",
+        "product",
+        "opus"
+      ]
+    },
+    {
+      "id": "frontierfeed:907551aa7720d79a",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "content_text": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "date_published": "2026-12-22T16:53:36.974122+00:00",
+      "tags": [
+        "model-release",
+        "feature",
+        "official",
+        "product",
+        "opus",
+        "sonnet"
+      ]
+    },
+    {
       "id": "frontierfeed:9b51f775b1ce5bbc",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "title": "I'm canceling my Anthropic Max subscription",
@@ -157,6 +188,19 @@
         "info",
         "official",
         "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:9859ca31261c7eac",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "summary": "61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342",
+      "content_text": "61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342",
+      "date_published": "2026-12-22T01:24:01+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -318,6 +362,21 @@
         "info",
         "official",
         "news"
+      ]
+    },
+    {
+      "id": "frontierfeed:6688ba41965da6a0",
+      "url": "https://arxiv.org/abs/2612.35509v1",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.",
+      "content_text": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.",
+      "date_published": "2026-12-21T18:58:36+00:00",
+      "tags": [
+        "research",
+        "feature",
+        "research",
+        "paper",
+        "haiku"
       ]
     },
     {
@@ -1339,62 +1398,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:a7f0f8c0f293a347",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
-      "title": "google-cloud-sdk-v1.2.1",
-      "summary": "### Chores * **internal:** tidy tests and tool configs",
-      "content_text": "### Chores * **internal:** tidy tests and tool configs",
-      "date_published": "2026-12-14T20:13:09+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:5a2a3cf0e4a33358",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.1",
-      "title": "aws-sdk-v1.2.1",
-      "summary": "### Chores * **internal:** tidy tests and tool configs",
-      "content_text": "### Chores * **internal:** tidy tests and tool configs",
-      "date_published": "2026-12-14T20:13:05+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:2bae34eebd5ab0d5",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
-      "title": "foundry-sdk-v1.2.1",
-      "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which the client would turn into a base URL that doesn't exist.",
-      "content_text": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which the client would turn into a base URL that doesn't exist.",
-      "date_published": "2026-12-14T20:13:02+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:e078be7322a4064a",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
-      "title": "bedrock-sdk-v1.3.1",
-      "summary": "### Chores * **internal:** tidy tests and tool configs",
-      "content_text": "### Chores * **internal:** tidy tests and tool configs",
-      "date_published": "2026-12-14T20:12:58+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
       ]
     }
   ]

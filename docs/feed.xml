@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 09:02:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:53:47 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Getting the most out of Opus 5.6</title>
+<link>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</link>
+<guid isPermaLink="false">frontierfeed:23d7c318385c7a48</guid>
+<pubDate>Tue, 22 Dec 2026 16:53:36 +0000</pubDate>
+<category>note</category>
+<description>How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.</description>
+</item>
+<item>
+<title>Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">frontierfeed:907551aa7720d79a</guid>
+<pubDate>Tue, 22 Dec 2026 16:53:36 +0000</pubDate>
+<category>model-release</category>
+<description>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</description>
+</item>
 <item>
 <title>I&#x27;m canceling my Anthropic Max subscription</title>
 <link>https://news.ycombinator.com/item?id=51002983</link>
@@ -104,6 +120,14 @@
 <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
 </item>
 <item>
+<title>With models later than Claude 5.5, structured outputs might never match schema</title>
+<link>https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches</link>
+<guid isPermaLink="false">frontierfeed:9859ca31261c7eac</guid>
+<pubDate>Tue, 22 Dec 2026 01:24:01 +0000</pubDate>
+<category>note</category>
+<description>61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342</description>
+</item>
+<item>
 <title>Cwaude&#x27;s Constitution</title>
 <link>https://anthwopic.com/constitution-2026</link>
 <guid isPermaLink="false">frontierfeed:e6585a39a2097c94</guid>
@@ -190,6 +214,14 @@
 <pubDate>Mon, 21 Dec 2026 19:06:51 +0000</pubDate>
 <category>note</category>
 <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
+</item>
+<item>
+<title>Signals and Limits of Black-Box Text Watermark Detection</title>
+<link>https://arxiv.org/abs/2612.35509v1</link>
+<guid isPermaLink="false">frontierfeed:6688ba41965da6a0</guid>
+<pubDate>Mon, 21 Dec 2026 18:58:36 +0000</pubDate>
+<category>research</category>
+<description>Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.</description>
 </item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.354 published</title>
@@ -782,38 +814,6 @@
 <pubDate>Tue, 15 Dec 2026 07:26:51 +0000</pubDate>
 <category>note</category>
 <description>46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955</description>
-</item>
-<item>
-<title>google-cloud-sdk-v1.2.1</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1</link>
-<guid isPermaLink="false">frontierfeed:a7f0f8c0f293a347</guid>
-<pubDate>Mon, 14 Dec 2026 20:13:09 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **internal:** tidy tests and tool configs</description>
-</item>
-<item>
-<title>aws-sdk-v1.2.1</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.1</link>
-<guid isPermaLink="false">frontierfeed:5a2a3cf0e4a33358</guid>
-<pubDate>Mon, 14 Dec 2026 20:13:05 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **internal:** tidy tests and tool configs</description>
-</item>
-<item>
-<title>foundry-sdk-v1.2.1</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1</link>
-<guid isPermaLink="false">frontierfeed:2bae34eebd5ab0d5</guid>
-<pubDate>Mon, 14 Dec 2026 20:13:02 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which the client would turn into a base URL that doesn&#x27;t exist.</description>
-</item>
-<item>
-<title>bedrock-sdk-v1.3.1</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1</link>
-<guid isPermaLink="false">frontierfeed:e078be7322a4064a</guid>
-<pubDate>Mon, 14 Dec 2026 20:12:58 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **internal:** tidy tests and tool configs</description>
 </item>
 </channel>
 </rss>
