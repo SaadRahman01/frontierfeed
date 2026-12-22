@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 01:31:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:02:10 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,30 @@
 <title>frontierfeed — Claude Code</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Ask HN: Where did you move to from Claude Code</title>
+<link>https://news.ycombinator.com/item?id=51002896</link>
+<guid isPermaLink="false">frontierfeed:b0b5c5be296413e0</guid>
+<pubDate>Tue, 22 Dec 2026 07:21:28 +0000</pubDate>
+<category>claude-code</category>
+<description>184 points, 88 comments. Discussion: https://news.ycombinator.com/item?id=51002896</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.355 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.355</link>
+<guid isPermaLink="false">frontierfeed:9556598a4448f680</guid>
+<pubDate>Tue, 22 Dec 2026 05:44:20 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.355 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+<link>https://github.com/day50-dev/unrefuse</link>
+<guid isPermaLink="false">frontierfeed:8828e87bbe31e783</guid>
+<pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+<category>claude-code</category>
+<description>67 points, 5 comments. Discussion: https://news.ycombinator.com/item?id=51001491</description>
+</item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.354 published</title>
 <link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354</link>
@@ -414,14 +438,6 @@
 <pubDate>Thu, 19 Nov 2026 22:17:34 +0000</pubDate>
 <category>claude-code</category>
 <description>**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.283...v1.0.284</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.329 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.329</link>
-<guid isPermaLink="false">frontierfeed:a98ce7ccab0f8114</guid>
-<pubDate>Thu, 19 Nov 2026 18:40:25 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.329 of @anthropic-ai/claude-code was published to the npm registry.</description>
 </item>
 </channel>
 </rss>
