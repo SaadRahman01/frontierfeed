@@ -9,6 +9,163 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:f579b1f254b38828",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "title": "Anthropic's Crypto-Notes",
+      "summary": "79 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=51012335",
+      "content_text": "79 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=51012335",
+      "date_published": "2026-12-22T19:56:29+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:b7a3d9125892092d",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.356",
+      "title": "@anthropic-ai/claude-code 2.1.356 published",
+      "summary": "Version 2.1.356 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.356 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-22T18:39:24.378000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:542f3eb20f9b1acc",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "title": "foundry-sdk-v1.2.3",
+      "summary": "### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples",
+      "content_text": "### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples",
+      "date_published": "2026-12-22T18:33:13+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:8a0010c55929f770",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "title": "bedrock-sdk-v1.4.2",
+      "summary": "### Documentation * use Claude Sonnet 5.6 in examples",
+      "content_text": "### Documentation * use Claude Sonnet 5.6 in examples",
+      "date_published": "2026-12-22T18:33:13+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:15d666ea4c1dddf4",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "title": "vertex-sdk-v1.2.3",
+      "summary": "### Bug Fixes * **vertex:** don't repeat the version in the URL of a raw request ### Chores * **internal:** only remove a repeated version from the URL of raw requests on Vertex ### Documentation * use Claude Sonnet 5.6 in examples",
+      "content_text": "### Bug Fixes * **vertex:** don't repeat the version in the URL of a raw request ### Chores * **internal:** only remove a repeated version from the URL of raw requests on Vertex ### Documentation * use Claude Sonnet 5.6 in examples",
+      "date_published": "2026-12-22T18:33:12+00:00",
+      "tags": [
+        "api",
+        "fix",
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:9a9eafe6fa85ad68",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "title": "sdk-v1.25.0",
+      "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts…",
+      "content_text": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts…",
+      "date_published": "2026-12-22T18:33:12+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-typescript",
+        "opus",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:1936bf2ccc8dba55",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "title": "v2.25.0",
+      "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts…",
+      "content_text": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts…",
+      "date_published": "2026-12-22T18:33:11+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "anthropic-sdk-python",
+        "opus",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:e8efe9da8686e6f1",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "summary": "443 points, 451 comments. Discussion: https://news.ycombinator.com/item?id=51010756",
+      "content_text": "443 points, 451 comments. Discussion: https://news.ycombinator.com/item?id=51010756",
+      "date_published": "2026-12-22T18:13:58+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:984f9325b449ab3a",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "196 points, 101 comments. Discussion: https://news.ycombinator.com/item?id=51010557",
+      "content_text": "196 points, 101 comments. Discussion: https://news.ycombinator.com/item?id=51010557",
+      "date_published": "2026-12-22T18:00:00+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:46396cb24d1367dc",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "summary": "229 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51010508",
+      "content_text": "229 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51010508",
+      "date_published": "2026-12-22T17:56:45+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:19053ff94e18e4b8",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "summary": "572 points, 252 comments. Discussion: https://news.ycombinator.com/item?id=51009951",
+      "content_text": "572 points, 252 comments. Discussion: https://news.ycombinator.com/item?id=51009951",
+      "date_published": "2026-12-22T17:21:32+00:00",
+      "tags": [
+        "model-release",
+        "feature",
+        "community",
+        "opus"
+      ]
+    },
+    {
       "id": "frontierfeed:23d7c318385c7a48",
       "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
       "title": "Getting the most out of Opus 5.6",
@@ -37,6 +194,32 @@
         "product",
         "opus",
         "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:45f422ca04e5d834",
+      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+      "summary": "53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51007925",
+      "content_text": "53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51007925",
+      "date_published": "2026-12-22T15:18:47+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:e35c614fd1c3c06f",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "summary": "40 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=51003559",
+      "content_text": "40 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=51003559",
+      "date_published": "2026-12-22T08:44:37+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
       ]
     },
     {
@@ -452,6 +635,19 @@
       "summary": "105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734",
       "content_text": "105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734",
       "date_published": "2026-12-21T00:50:08+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:6aa789f52eb72f7e",
+      "url": "https://abixb.github.io/hindsight/",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "summary": "44 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50983680",
+      "content_text": "44 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50983680",
+      "date_published": "2026-12-21T00:43:56+00:00",
       "tags": [
         "note",
         "info",
@@ -1203,201 +1399,6 @@
         "fix",
         "release",
         "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:814ea7ecb74b590e",
-      "url": "https://arxiv.org/abs/2612.26012v1",
-      "title": "What the block-level entropy production of language models leaves out: the reversal-symmetric part of arrangement profiles",
-      "summary": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.",
-      "content_text": "Sagawa's block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.",
-      "date_published": "2026-12-16T06:55:27+00:00",
-      "tags": [
-        "research",
-        "info",
-        "research",
-        "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:4ff3aae9f73fd160",
-      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
-      "title": "Making Claude Science easier to use and share",
-      "summary": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
-      "content_text": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
-      "date_published": "2026-12-16T06:37:21.120585+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:aacfdc201afa1180",
-      "url": "https://claude.com/resources/articles/salesforce-in-claude",
-      "title": "Bringing Salesforce into Claude",
-      "summary": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
-      "content_text": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.",
-      "date_published": "2026-12-16T06:37:21.120563+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:e6608e83977b381d",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-      "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-      "content_text": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-      "date_published": "2026-12-16T06:37:18.988135+00:00",
-      "tags": [
-        "model-release",
-        "feature",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:21f1964dd01dfd84",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-      "content_text": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-      "date_published": "2026-12-16T06:37:18.988050+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:f0744f55ed139668",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-      "content_text": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-      "date_published": "2026-12-16T06:37:18.988024+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:4200b58d63c309d7",
-      "url": "https://arxiv.org/abs/2612.25450v1",
-      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
-      "summary": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?",
-      "content_text": "Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?",
-      "date_published": "2026-12-15T20:33:19+00:00",
-      "tags": [
-        "research",
-        "info",
-        "research",
-        "paper"
-      ]
-    },
-    {
-      "id": "frontierfeed:9adcdf1adf860dc1",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-      "summary": "43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50907830",
-      "content_text": "43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50907830",
-      "date_published": "2026-12-15T17:29:55+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:26d7d3a849977596",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.348",
-      "title": "@anthropic-ai/claude-code 2.1.348 published",
-      "summary": "Version 2.1.348 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.348 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-15T17:10:04.356000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:5b77a73a2fcf1b94",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "summary": "196 points, 113 comments. Discussion: https://news.ycombinator.com/item?id=50906767",
-      "content_text": "196 points, 113 comments. Discussion: https://news.ycombinator.com/item?id=50906767",
-      "date_published": "2026-12-15T16:19:24+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:3f98ac93bbb056d6",
-      "url": "https://claude.com/resources/articles/auto-model-router",
-      "title": "Introducing a model router for Claude Enterprise",
-      "summary": "Introducing a model router for Claude Enterprise",
-      "content_text": "Introducing a model router for Claude Enterprise",
-      "date_published": "2026-12-15T12:45:34.879658+00:00",
-      "tags": [
-        "launch",
-        "feature",
-        "official",
-        "product",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:e9f8f58f9377ce80",
-      "url": "https://claude.com/resources/articles/introducing-reseller-program",
-      "title": "Introducing the reseller program for the Claude Partner Network",
-      "summary": "Introducing the reseller program for the Claude Partner Network",
-      "content_text": "Introducing the reseller program for the Claude Partner Network",
-      "date_published": "2026-12-15T12:45:34.879607+00:00",
-      "tags": [
-        "launch",
-        "feature",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:db58e6bc34062d82",
-      "url": "https://claude.com/resources/articles/make-widgets",
-      "title": "Make your own phone widgets with Claude",
-      "summary": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
-      "content_text": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
-      "date_published": "2026-12-15T12:45:34.879563+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:5274d7ea8db4006e",
-      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "summary": "46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955",
-      "content_text": "46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955",
-      "date_published": "2026-12-15T07:26:51+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
       ]
     }
   ]

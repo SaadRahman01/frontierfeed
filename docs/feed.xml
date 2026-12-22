@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:53:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 22:04:46 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,94 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Anthropic&#x27;s Crypto-Notes</title>
+<link>https://github.com/anthropics/crypto-notes</link>
+<guid isPermaLink="false">frontierfeed:f579b1f254b38828</guid>
+<pubDate>Tue, 22 Dec 2026 19:56:29 +0000</pubDate>
+<category>note</category>
+<description>79 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=51012335</description>
+</item>
+<item>
+<title>@anthropic-ai/claude-code 2.1.356 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.356</link>
+<guid isPermaLink="false">frontierfeed:b7a3d9125892092d</guid>
+<pubDate>Tue, 22 Dec 2026 18:39:24 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.356 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
+<title>foundry-sdk-v1.2.3</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3</link>
+<guid isPermaLink="false">frontierfeed:542f3eb20f9b1acc</guid>
+<pubDate>Tue, 22 Dec 2026 18:33:13 +0000</pubDate>
+<category>api</category>
+<description>### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples</description>
+</item>
+<item>
+<title>bedrock-sdk-v1.4.2</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2</link>
+<guid isPermaLink="false">frontierfeed:8a0010c55929f770</guid>
+<pubDate>Tue, 22 Dec 2026 18:33:13 +0000</pubDate>
+<category>api</category>
+<description>### Documentation * use Claude Sonnet 5.6 in examples</description>
+</item>
+<item>
+<title>vertex-sdk-v1.2.3</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3</link>
+<guid isPermaLink="false">frontierfeed:15d666ea4c1dddf4</guid>
+<pubDate>Tue, 22 Dec 2026 18:33:12 +0000</pubDate>
+<category>api</category>
+<description>### Bug Fixes * **vertex:** don&#x27;t repeat the version in the URL of a raw request ### Chores * **internal:** only remove a repeated version from the URL of raw requests on Vertex ### Documentation * use Claude Sonnet 5.6 in examples</description>
+</item>
+<item>
+<title>sdk-v1.25.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0</link>
+<guid isPermaLink="false">frontierfeed:9a9eafe6fa85ad68</guid>
+<pubDate>Tue, 22 Dec 2026 18:33:12 +0000</pubDate>
+<category>api</category>
+<description>### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts…</description>
+</item>
+<item>
+<title>v2.25.0</title>
+<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0</link>
+<guid isPermaLink="false">frontierfeed:1936bf2ccc8dba55</guid>
+<pubDate>Tue, 22 Dec 2026 18:33:11 +0000</pubDate>
+<category>api</category>
+<description>### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts…</description>
+</item>
+<item>
+<title>Ask HN: Are you going to stop using Claude at work?</title>
+<link>https://news.ycombinator.com/item?id=51010756</link>
+<guid isPermaLink="false">frontierfeed:e8efe9da8686e6f1</guid>
+<pubDate>Tue, 22 Dec 2026 18:13:58 +0000</pubDate>
+<category>note</category>
+<description>443 points, 451 comments. Discussion: https://news.ycombinator.com/item?id=51010756</description>
+</item>
+<item>
+<title>Anthropic is speedrunning the &quot;trust&quot; problem</title>
+<link>https://news.ycombinator.com/item?id=51010557</link>
+<guid isPermaLink="false">frontierfeed:984f9325b449ab3a</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+<category>note</category>
+<description>196 points, 101 comments. Discussion: https://news.ycombinator.com/item?id=51010557</description>
+</item>
+<item>
+<title>Rattle, Anthropic&#x27;s new language: 70% from open source, under 6% net-new code?</title>
+<link>https://www.garygitton.com/notes/rattle-lineage-audit</link>
+<guid isPermaLink="false">frontierfeed:46396cb24d1367dc</guid>
+<pubDate>Tue, 22 Dec 2026 17:56:45 +0000</pubDate>
+<category>note</category>
+<description>229 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51010508</description>
+</item>
+<item>
+<title>Claude Opus 5.6 requires data retention by default</title>
+<link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+<guid isPermaLink="false">frontierfeed:19053ff94e18e4b8</guid>
+<pubDate>Tue, 22 Dec 2026 17:21:32 +0000</pubDate>
+<category>model-release</category>
+<description>572 points, 252 comments. Discussion: https://news.ycombinator.com/item?id=51009951</description>
+</item>
 <item>
 <title>Getting the most out of Opus 5.6</title>
 <link>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</link>
@@ -30,6 +118,22 @@
 <pubDate>Tue, 22 Dec 2026 16:53:36 +0000</pubDate>
 <category>model-release</category>
 <description>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</description>
+</item>
+<item>
+<title>Andrej Karpathy has deleted his post announcing he joined Anthropic</title>
+<link>https://twitter.com/alexmichael/status/2135050860703129608</link>
+<guid isPermaLink="false">frontierfeed:45f422ca04e5d834</guid>
+<pubDate>Tue, 22 Dec 2026 15:18:47 +0000</pubDate>
+<category>note</category>
+<description>53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51007925</description>
+</item>
+<item>
+<title>Show HN: Hyvector – a modern SVG editor, released at the worst possible time</title>
+<link>https://news.ycombinator.com/item?id=51003559</link>
+<guid isPermaLink="false">frontierfeed:e35c614fd1c3c06f</guid>
+<pubDate>Tue, 22 Dec 2026 08:44:37 +0000</pubDate>
+<category>note</category>
+<description>40 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=51003559</description>
 </item>
 <item>
 <title>I&#x27;m canceling my Anthropic Max subscription</title>
@@ -270,6 +374,14 @@
 <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
 <category>note</category>
 <description>105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734</description>
+</item>
+<item>
+<title>Show HN: I built an HTML tool that decodes HN comment history</title>
+<link>https://abixb.github.io/hindsight/</link>
+<guid isPermaLink="false">frontierfeed:6aa789f52eb72f7e</guid>
+<pubDate>Mon, 21 Dec 2026 00:43:56 +0000</pubDate>
+<category>note</category>
+<description>44 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50983680</description>
 </item>
 <item>
 <title>Anthropic&#x27;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
@@ -702,118 +814,6 @@
 <pubDate>Wed, 16 Dec 2026 15:17:50 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>What the block-level entropy production of language models leaves out: the reversal-symmetric part of arrangement profiles</title>
-<link>https://arxiv.org/abs/2612.26012v1</link>
-<guid isPermaLink="false">frontierfeed:814ea7ecb74b590e</guid>
-<pubDate>Wed, 16 Dec 2026 06:55:27 +0000</pubDate>
-<category>research</category>
-<description>Sagawa&#x27;s block-level entropy production of a language model reverses the order of the sentences of a text, and it tends to be larger for causal texts than for non-causal texts.</description>
-</item>
-<item>
-<title>Making Claude Science easier to use and share</title>
-<link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
-<guid isPermaLink="false">frontierfeed:4ff3aae9f73fd160</guid>
-<pubDate>Wed, 16 Dec 2026 06:37:21 +0000</pubDate>
-<category>note</category>
-<description>Researchers can now use Claude Science alongside their other projects and tools in Claude.</description>
-</item>
-<item>
-<title>Bringing Salesforce into Claude</title>
-<link>https://claude.com/resources/articles/salesforce-in-claude</link>
-<guid isPermaLink="false">frontierfeed:aacfdc201afa1180</guid>
-<pubDate>Wed, 16 Dec 2026 06:37:21 +0000</pubDate>
-<category>note</category>
-<description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
-</item>
-<item>
-<title>Introducing Claude Fable 5.2 and Claude Mythos 5.2</title>
-<link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
-<guid isPermaLink="false">frontierfeed:e6608e83977b381d</guid>
-<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
-<category>model-release</category>
-<description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
-</item>
-<item>
-<title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
-<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
-<guid isPermaLink="false">frontierfeed:21f1964dd01dfd84</guid>
-<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
-<category>note</category>
-<description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
-</item>
-<item>
-<title>Policy principles for embedding independent evaluators in frontier AI companies</title>
-<link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
-<guid isPermaLink="false">frontierfeed:f0744f55ed139668</guid>
-<pubDate>Wed, 16 Dec 2026 06:37:18 +0000</pubDate>
-<category>note</category>
-<description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
-</item>
-<item>
-<title>When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding</title>
-<link>https://arxiv.org/abs/2612.25450v1</link>
-<guid isPermaLink="false">frontierfeed:4200b58d63c309d7</guid>
-<pubDate>Tue, 15 Dec 2026 20:33:19 +0000</pubDate>
-<category>research</category>
-<description>Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale?</description>
-</item>
-<item>
-<title>Disrupting Claude&#x27;s use in a deceptive recruitment operation for Russia&#x27;s war</title>
-<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
-<guid isPermaLink="false">frontierfeed:9adcdf1adf860dc1</guid>
-<pubDate>Tue, 15 Dec 2026 17:29:55 +0000</pubDate>
-<category>note</category>
-<description>43 points, 8 comments. Discussion: https://news.ycombinator.com/item?id=50907830</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.348 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.348</link>
-<guid isPermaLink="false">frontierfeed:26d7d3a849977596</guid>
-<pubDate>Tue, 15 Dec 2026 17:10:04 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.348 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</title>
-<link>https://jo3-l.dev/posts/chonky-sdk/</link>
-<guid isPermaLink="false">frontierfeed:5b77a73a2fcf1b94</guid>
-<pubDate>Tue, 15 Dec 2026 16:19:24 +0000</pubDate>
-<category>note</category>
-<description>196 points, 113 comments. Discussion: https://news.ycombinator.com/item?id=50906767</description>
-</item>
-<item>
-<title>Introducing a model router for Claude Enterprise</title>
-<link>https://claude.com/resources/articles/auto-model-router</link>
-<guid isPermaLink="false">frontierfeed:3f98ac93bbb056d6</guid>
-<pubDate>Tue, 15 Dec 2026 12:45:34 +0000</pubDate>
-<category>launch</category>
-<description>Introducing a model router for Claude Enterprise</description>
-</item>
-<item>
-<title>Introducing the reseller program for the Claude Partner Network</title>
-<link>https://claude.com/resources/articles/introducing-reseller-program</link>
-<guid isPermaLink="false">frontierfeed:e9f8f58f9377ce80</guid>
-<pubDate>Tue, 15 Dec 2026 12:45:34 +0000</pubDate>
-<category>launch</category>
-<description>Introducing the reseller program for the Claude Partner Network</description>
-</item>
-<item>
-<title>Make your own phone widgets with Claude</title>
-<link>https://claude.com/resources/articles/make-widgets</link>
-<guid isPermaLink="false">frontierfeed:db58e6bc34062d82</guid>
-<pubDate>Tue, 15 Dec 2026 12:45:34 +0000</pubDate>
-<category>note</category>
-<description>You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.</description>
-</item>
-<item>
-<title>TIME&#x27;s CEO Invested in Anthropic Before Amodei Named &quot;Person of the Year&quot;</title>
-<link>https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant</link>
-<guid isPermaLink="false">frontierfeed:5274d7ea8db4006e</guid>
-<pubDate>Tue, 15 Dec 2026 07:26:51 +0000</pubDate>
-<category>note</category>
-<description>46 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=50901955</description>
 </item>
 </channel>
 </rss>

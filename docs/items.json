@@ -1,9 +1,188 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-22T16:53:47.583112+00:00",
+  "generated": "2026-12-22T22:04:46.590968+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "hackernews",
+      "published": "2026-12-22T19:56:29+00:00",
+      "body": "79 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=51012335",
+      "summary": "79 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=51012335",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f579b1f254b38828"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.356 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.356",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-22T18:39:24.378000+00:00",
+      "body": "Version 2.1.356 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.356 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.356",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "b7a3d9125892092d"
+    },
+    {
+      "title": "foundry-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-22T18:33:13+00:00",
+      "body": "### Bug Fixes\n\n* **client:** hide the methods that a cloud platform lacks from its client\n\n\n### Documentation\n\n* use Claude Sonnet 5.6 in examples",
+      "summary": "### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples",
+      "version": "foundry-sdk-v1.2.3",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet"
+      ],
+      "uid": "542f3eb20f9b1acc"
+    },
+    {
+      "title": "bedrock-sdk-v1.4.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-22T18:33:13+00:00",
+      "body": "### Documentation\n\n* use Claude Sonnet 5.6 in examples",
+      "summary": "### Documentation * use Claude Sonnet 5.6 in examples",
+      "version": "bedrock-sdk-v1.4.2",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet"
+      ],
+      "uid": "8a0010c55929f770"
+    },
+    {
+      "title": "vertex-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-22T18:33:12+00:00",
+      "body": "### Bug Fixes\n\n* **vertex:** don't repeat the version in the URL of a raw request\n\n\n### Chores\n\n* **internal:** only remove a repeated version from the URL of raw requests on Vertex\n\n\n### Documentation\n\n* use Claude Sonnet 5.6 in examples",
+      "summary": "### Bug Fixes * **vertex:** don't repeat the version in the URL of a raw request ### Chores * **internal:** only remove a repeated version from the URL of raw requests on Vertex ### Documentation * use Claude Sonnet 5.6 in examples",
+      "version": "ertex-sdk-v1.2.3",
+      "category": "api",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "sonnet"
+      ],
+      "uid": "15d666ea4c1dddf4"
+    },
+    {
+      "title": "sdk-v1.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "source": "github:anthropics/anthropic-sdk-typescript",
+      "published": "2026-12-22T18:33:12+00:00",
+      "body": "### Features\n\n* **api:** add schema_enforcement_failed to the beta stop_details types\n* **api:** add support for Claude Tag Bundle credentials and domains\n* **api:** add support for creating and renaming Claude Tag Bundles\n* **api:** add support for resumption and server timeouts\n\n  Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. In the beta types, `stop_details` is now a union, so check its type before reading a refusal's fields.\n\n* **middleware:** add betaAutoResumeMiddleware, which resumes a turn that stops early\n* **threads:** resume a turn from its token\n\n\n### Bug Fixes\n\n* **tools:** continue a paused turn before a tool runner sends tool changes or a compaction\n\n\n### Performance Improvements\n\n* **threads:** don't serialize every reply on each tool runner turn\n\n\n### Chores\n\n* **docs:** describe how analytics reports round date ranges\n\n\n### Documentation\n\n* **api:** describe who can set Workspace safeguards_storage to none\n* **api:** say when analytics reports withhold a former member's email address\n* use Claude Opus 5.6 and Sonnet 5.6 in examples",
+      "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts\u2026",
+      "version": "sdk-v1.25.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-typescript",
+        "opus",
+        "sonnet"
+      ],
+      "uid": "9a9eafe6fa85ad68"
+    },
+    {
+      "title": "v2.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "source": "github:anthropics/anthropic-sdk-python",
+      "published": "2026-12-22T18:33:11+00:00",
+      "body": "### Features\n\n* **api:** add schema_enforcement_failed to the beta stop_details types\n* **api:** add support for Claude Tag Bundle credentials and domains\n* **api:** add support for creating and renaming Claude Tag Bundles\n* **api:** add support for resumption and server timeouts\n\n  Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. In the beta types, `stop_details` is now a union, so check its type before reading a refusal's fields.\n\n* **middleware:** add BetaAutoResumeMiddleware\n* **streaming:** handle incomplete blocks and replayed output\n\n  The `content_block` of the beta `content_block_stop` event can now also be a `BetaIncompleteContentBlock`, which it is when a block was cut off with `resumption` enabled.\n\n* **threads:** resume a turn from its token\n\n\n### Bug Fixes\n\n* **client:** always send raw requests from the cloud platform clients\n* **client:** correct recent regressions in local file handling\n* **client:** hide the methods that a cloud platform lacks from its client\n* **tools:** continue a paused turn before a new tool runner sends tool changes or a compaction\n* **vertex:** send raw requests for `/v1/` paths to the right URL\n\n\n### Chores\n\n* **docs:** describe how analytics reports round date ranges\n\n\n### Documentation\n\n* **api:** describe who can set Workspace safeguards_storage to none\n* **api:** say when analytics reports withhold a former member's email address\n* **examples:** use Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support for creating and renaming Claude Tag Bundles * **api:** add support for resumption and server timeouts\u2026",
+      "version": "2.25.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "anthropic-sdk-python",
+        "opus",
+        "sonnet"
+      ],
+      "uid": "1936bf2ccc8dba55"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "source": "hackernews",
+      "published": "2026-12-22T18:13:58+00:00",
+      "body": "443 points, 451 comments. Discussion: https://news.ycombinator.com/item?id=51010756",
+      "summary": "443 points, 451 comments. Discussion: https://news.ycombinator.com/item?id=51010756",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "e8efe9da8686e6f1"
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "source": "hackernews",
+      "published": "2026-12-22T18:00:00+00:00",
+      "body": "196 points, 101 comments. Discussion: https://news.ycombinator.com/item?id=51010557",
+      "summary": "196 points, 101 comments. Discussion: https://news.ycombinator.com/item?id=51010557",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "984f9325b449ab3a"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "hackernews",
+      "published": "2026-12-22T17:56:45+00:00",
+      "body": "229 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51010508",
+      "summary": "229 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51010508",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "46396cb24d1367dc"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "hackernews",
+      "published": "2026-12-22T17:21:32+00:00",
+      "body": "572 points, 252 comments. Discussion: https://news.ycombinator.com/item?id=51009951",
+      "summary": "572 points, 252 comments. Discussion: https://news.ycombinator.com/item?id=51009951",
+      "version": "",
+      "category": "model-release",
+      "impact": "feature",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "19053ff94e18e4b8"
+    },
     {
       "title": "Getting the most out of Opus 5.6",
       "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
@@ -38,6 +217,36 @@
         "sonnet"
       ],
       "uid": "907551aa7720d79a"
+    },
+    {
+      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "source": "hackernews",
+      "published": "2026-12-22T15:18:47+00:00",
+      "body": "53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51007925",
+      "summary": "53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51007925",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "45f422ca04e5d834"
+    },
+    {
+      "title": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
+      "url": "https://news.ycombinator.com/item?id=51003559",
+      "source": "hackernews",
+      "published": "2026-12-22T08:44:37+00:00",
+      "body": "40 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=51003559",
+      "summary": "40 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=51003559",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "e35c614fd1c3c06f"
     },
     {
       "title": "I'm canceling my Anthropic Max subscription",
@@ -517,6 +726,21 @@
         "community"
       ],
       "uid": "9d62e55fd2d5b651"
+    },
+    {
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "source": "hackernews",
+      "published": "2026-12-21T00:43:56+00:00",
+      "body": "44 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50983680",
+      "summary": "44 points, 31 comments. Discussion: https://news.ycombinator.com/item?id=50983680",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "6aa789f52eb72f7e"
     },
     {
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -4555,228 +4779,6 @@
         "skills"
       ],
       "uid": "2401efdaa348adb3"
-    },
-    {
-      "title": "v2.13.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-23T18:34:26+00:00",
-      "body": "### Features\n\n* **api:** add an error code to Message Batches creation\n* **api:** add External Storage to the Admin API beta\n* **api:** add webhook events for external storage failure and recovery\n\n\n### Bug Fixes\n\n* **client:** build the right class for tool results with unknown values\n\n\n### Chores\n\n* **api:** mark Claude Opus 4.5 as deprecated (end-of-life January 22, 2027)\n* **client:** read deprecated models from generated data and stop warning on retired ones\n* **docs:** clarify when plugin archive downloads are recorded and who gave a share\n* **docs:** correct organization-type notes in usage and cost reports\n* **docs:** describe the user profile endpoints and link to the guide\n* **docs:** use realistic example values in more request bodies\n\n\n### Documentation\n\n* **api:** shorten the human_review description",
-      "summary": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **client:** build the right class for tool results with unknown valu\u2026",
-      "version": "2.13.0",
-      "category": "deprecation",
-      "impact": "breaking",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "opus",
-        "enterprise",
-        "skills"
-      ],
-      "uid": "e7ae0cfc81589651"
-    },
-    {
-      "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "source": "hackernews",
-      "published": "2026-11-22T08:57:34+00:00",
-      "body": "367 points, 458 comments. Discussion: https://news.ycombinator.com/item?id=50597612",
-      "summary": "367 points, 458 comments. Discussion: https://news.ycombinator.com/item?id=50597612",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "b2049b805fd2e7dd"
-    },
-    {
-      "title": "v1.0.286",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.286",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-20T22:41:08+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.286 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.285...v1.0.286\n",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.285...v1.0.286",
-      "version": "1.0.286",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "0813249cdbef9c04"
-    },
-    {
-      "title": "v1.0.285",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.285",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-20T22:39:22+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.285 -->\n\n## What's Changed\n### Other changes\n* Use the base branch's version of files that the workflow's inputs name by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2099\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.284...v1.0.285\n",
-      "summary": "## What's Changed ### Other changes * Use the base branch's version of files that the workflow's inputs name by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2099 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.284...v1.0.285",
-      "version": "1.0.285",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "bf6a31f1905ec4d2"
-    },
-    {
-      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "source": "hackernews",
-      "published": "2026-11-20T21:18:46+00:00",
-      "body": "43 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50582280",
-      "summary": "43 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50582280",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "d19443e81721c680"
-    },
-    {
-      "title": "Strengthening our defenses against distillation attacks",
-      "url": "https://www.anthropic.com/news/distillation-defenses",
-      "source": "anthropic-news",
-      "published": "2026-11-20T21:12:12.666310+00:00",
-      "body": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we\u2019ve reduced the rate of distillation by more than 90%.",
-      "summary": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we\u2019ve reduced the rate of distillation by more than 90%.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "0b8c1f899aea05bb"
-    },
-    {
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters\u2019 option to purchase additional shares, and closing of concurrent private placement",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "source": "anthropic-news",
-      "published": "2026-11-20T21:12:12.666088+00:00",
-      "body": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional\u2026",
-      "version": "",
-      "category": "pricing",
-      "impact": "info",
-      "tags": [
-        "official",
-        "news"
-      ],
-      "uid": "2bcd14773fb26a1c"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.330 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.330",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-20T19:16:01.070000+00:00",
-      "body": "Version 2.1.330 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.330 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.330",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "dd728fa4be194582"
-    },
-    {
-      "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-      "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-      "source": "hackernews",
-      "published": "2026-11-20T17:44:01+00:00",
-      "body": "162 points, 145 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "summary": "162 points, 145 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "2014a7807a117204"
-    },
-    {
-      "title": "Markets plunge: Nasdaq erases 2026 gains, S&P, Dow in corrections",
-      "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-      "source": "hackernews",
-      "published": "2026-11-20T17:44:01+00:00",
-      "body": "191 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "summary": "191 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50578794",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "d908ad2e7ba342be"
-    },
-    {
-      "title": "bedrock-sdk-v1.1.3",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.3",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-20T16:03:53+00:00",
-      "body": "### Bug Fixes\n\n* **bedrock:** send the user profile ID in the request body\n\n  Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given to `AnthropicBedrock` was not applied. `AnthropicBedrock` now moves it into the body of Messages requests and no longer sends the header. A `user_profile_id` already in the body takes priority over the header.\n\n  Some models on Bedrock do not support user profiles. A request to one of them with a profile ID now fails with a 400 error; before, the ID was ignored. Leave the ID off requests to those models.",
-      "summary": "### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given to `AnthropicBedrock` was not applied.",
-      "version": "bedrock-sdk-v1.1.3",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "84f0086b562d39eb"
-    },
-    {
-      "title": "sdk-v1.12.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.12.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-20T16:03:51+00:00",
-      "body": "### Features\n\n* **api:** add the image_dimensions_too_large error code\n\n\n### Bug Fixes\n\n* **client:** merge ANTHROPIC_CUSTOM_HEADERS with Headers or pairs in defaultHeaders\n\n\n### Chores\n\n* **docs:** clarify billing_policy in batches and two billing errors",
-      "summary": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **client:** merge ANTHROPIC_CUSTOM_HEADERS with Headers or pairs in defaultHeaders ### Chores * **docs:** clarify billing_policy in batches and two billing errors",
-      "version": "sdk-v1.12.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "7c7527338fd2039c"
-    },
-    {
-      "title": "v2.12.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-20T15:56:21+00:00",
-      "body": "### Features\n\n* **api:** add the image_dimensions_too_large error code\n\n\n### Bug Fixes\n\n* **bedrock:** send the user profile ID in the request body\n\n  Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given to `AnthropicBedrock` or `AsyncAnthropicBedrock` was not applied. Both clients now move it into the body of Messages requests and no longer send the header. A `user_profile_id` already in the body takes priority over the header.\n\n  Some models on Bedrock do not support user profiles. A request to one of them with a profile ID now fails with a 400 error; before, the ID was ignored. Leave the ID off requests to those models.\n\n\n### Chores\n\n* **docs:** clarify billing_policy in batches and two billing errors",
-      "summary": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profile_id` from the request body and ignores the `anthropic-user-profile-id` header, so a profile ID given t\u2026",
-      "version": "2.12.0",
-      "category": "pricing",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python"
-      ],
-      "uid": "12bfb6bebdba0d34"
-    },
-    {
-      "title": "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "source": "hackernews",
-      "published": "2026-11-20T13:29:59+00:00",
-      "body": "183 points, 218 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "summary": "183 points, 218 comments. Discussion: https://news.ycombinator.com/item?id=50574383",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "54da4c7fd0e5bdfc"
     }
   ]
 }
