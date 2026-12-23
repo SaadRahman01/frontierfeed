@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "hackernews",
+      "published": "2026-12-23T20:58:30+00:00",
+      "body": "69 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=51028795",
+      "summary": "69 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=51028795",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "ecc12fd799233f57"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "hackernews",
+      "published": "2026-12-23T19:26:21+00:00",
+      "body": "253 points, 111 comments. Discussion: https://news.ycombinator.com/item?id=51027707",
+      "summary": "253 points, 111 comments. Discussion: https://news.ycombinator.com/item?id=51027707",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "9a2c7a522c2f4d8c"
+    },
+    {
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "source": "hackernews",
+      "published": "2026-12-23T19:02:35+00:00",
+      "body": "127 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=51027369",
+      "summary": "127 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=51027369",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "16caf97267f261fe"
+    },
+    {
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "hackernews",
+      "published": "2026-12-23T16:41:44+00:00",
+      "body": "47 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51025439",
+      "summary": "47 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51025439",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "25398cbfa24fda9e"
+    },
+    {
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "source": "hackernews",
+      "published": "2026-12-23T16:13:27+00:00",
+      "body": "232 points, 313 comments. Discussion: https://news.ycombinator.com/item?id=51025030",
+      "summary": "232 points, 313 comments. Discussion: https://news.ycombinator.com/item?id=51025030",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "0e6e7a861914474b"
+    },
+    {
+      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "source": "hackernews",
+      "published": "2026-12-23T14:17:17+00:00",
+      "body": "53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51023360",
+      "summary": "53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51023360",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "a9b6e50ebe4b4605"
+    },
+    {
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "source": "hackernews",
@@ -120,6 +210,21 @@
         "community"
       ],
       "uid": "f579b1f254b38828"
+    },
+    {
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "source": "hackernews",
+      "published": "2026-12-22T18:44:32+00:00",
+      "body": "57 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51011192",
+      "summary": "57 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51011192",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f566ec02a2e1cec8"
     },
     {
       "title": "@anthropic-ai/claude-code 2.1.356 published",
@@ -4659,114 +4764,6 @@
         "community"
       ],
       "uid": "4913f61df55d664b"
-    },
-    {
-      "title": "OpenAI reveals they solved VP \u2260 VNP before Anthropic",
-      "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
-      "source": "hackernews",
-      "published": "2026-11-24T18:55:12+00:00",
-      "body": "81 points, 85 comments. Discussion: https://news.ycombinator.com/item?id=50632756",
-      "summary": "81 points, 85 comments. Discussion: https://news.ycombinator.com/item?id=50632756",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "f9fd709ada19cdef"
-    },
-    {
-      "title": "Anthropic Staff Openly Talk About \u2018Taking Over the World\u2019, Claims Max Tegmark",
-      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-      "source": "hackernews",
-      "published": "2026-11-24T17:10:45+00:00",
-      "body": "182 points, 97 comments. Discussion: https://news.ycombinator.com/item?id=50631210",
-      "summary": "182 points, 97 comments. Discussion: https://news.ycombinator.com/item?id=50631210",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "97a926fabaa135b2"
-    },
-    {
-      "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-      "url": "https://news.ycombinator.com/item?id=50630809",
-      "source": "hackernews",
-      "published": "2026-11-24T16:45:44+00:00",
-      "body": "175 points, 133 comments. Discussion: https://news.ycombinator.com/item?id=50630809",
-      "summary": "175 points, 133 comments. Discussion: https://news.ycombinator.com/item?id=50630809",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "6bdae556686c5fa8"
-    },
-    {
-      "title": "Anthropic is below its IPO price",
-      "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
-      "source": "hackernews",
-      "published": "2026-11-24T14:41:15+00:00",
-      "body": "128 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50628932",
-      "summary": "128 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=50628932",
-      "version": "",
-      "category": "pricing",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "a9b7a78b7470dd31"
-    },
-    {
-      "title": "Anthropic breaks below $83 IPO price",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-      "source": "hackernews",
-      "published": "2026-11-24T13:23:47+00:00",
-      "body": "243 points, 502 comments. Discussion: https://news.ycombinator.com/item?id=50627836",
-      "summary": "243 points, 502 comments. Discussion: https://news.ycombinator.com/item?id=50627836",
-      "version": "",
-      "category": "pricing",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "0e0d05eb4d4e2fe4"
-    },
-    {
-      "title": "The enterprise guide to securing coding agents",
-      "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-      "source": "claude-blog",
-      "published": "2026-11-24T00:58:00.486446+00:00",
-      "body": "How security and technical leaders can understand and bound risk as they scale Claude Code",
-      "summary": "How security and technical leaders can understand and bound risk as they scale Claude Code",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "enterprise"
-      ],
-      "uid": "202967d65324dd59"
-    },
-    {
-      "title": "Introducing Claude Ship",
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "source": "claude-blog",
-      "published": "2026-11-24T00:58:00.486421+00:00",
-      "body": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-      "summary": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-      "version": "",
-      "category": "launch",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "2717f1f7d57918c2"
     }
   ]
 }

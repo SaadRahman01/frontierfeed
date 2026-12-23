@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:27:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:07:02 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,54 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Anthropic&#x27;s &quot;shadow company&quot; of AI agents</title>
+<link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
+<guid isPermaLink="false">frontierfeed:ecc12fd799233f57</guid>
+<pubDate>Wed, 23 Dec 2026 20:58:30 +0000</pubDate>
+<category>note</category>
+<description>69 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=51028795</description>
+</item>
+<item>
+<title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+<link>https://news.ycombinator.com/item?id=51027707</link>
+<guid isPermaLink="false">frontierfeed:9a2c7a522c2f4d8c</guid>
+<pubDate>Wed, 23 Dec 2026 19:26:21 +0000</pubDate>
+<category>note</category>
+<description>253 points, 111 comments. Discussion: https://news.ycombinator.com/item?id=51027707</description>
+</item>
+<item>
+<title>Auditors Got a Peek Inside Anthropic. They Came Away Spooked</title>
+<link>https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/</link>
+<guid isPermaLink="false">frontierfeed:16caf97267f261fe</guid>
+<pubDate>Wed, 23 Dec 2026 19:02:35 +0000</pubDate>
+<category>note</category>
+<description>127 points, 125 comments. Discussion: https://news.ycombinator.com/item?id=51027369</description>
+</item>
+<item>
+<title>OSS Scanner: Early results and updates</title>
+<link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+<guid isPermaLink="false">frontierfeed:25398cbfa24fda9e</guid>
+<pubDate>Wed, 23 Dec 2026 16:41:44 +0000</pubDate>
+<category>note</category>
+<description>47 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51025439</description>
+</item>
+<item>
+<title>Tell HN: Anthropic doesn&#x27;t need you forever</title>
+<link>https://news.ycombinator.com/item?id=51025030</link>
+<guid isPermaLink="false">frontierfeed:0e6e7a861914474b</guid>
+<pubDate>Wed, 23 Dec 2026 16:13:27 +0000</pubDate>
+<category>note</category>
+<description>232 points, 313 comments. Discussion: https://news.ycombinator.com/item?id=51025030</description>
+</item>
+<item>
+<title>Anthropic removed criticism of the company from Claude&#x27;s pretraining data [pdf]</title>
+<link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149</link>
+<guid isPermaLink="false">frontierfeed:a9b6e50ebe4b4605</guid>
+<pubDate>Wed, 23 Dec 2026 14:17:17 +0000</pubDate>
+<category>note</category>
+<description>53 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51023360</description>
+</item>
 <item>
 <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
 <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
@@ -78,6 +126,14 @@
 <pubDate>Tue, 22 Dec 2026 19:56:29 +0000</pubDate>
 <category>note</category>
 <description>79 points, 35 comments. Discussion: https://news.ycombinator.com/item?id=51012335</description>
+</item>
+<item>
+<title>Show HN: Dardo, a super fast open source Rust reimplementation of Skydive</title>
+<link>https://github.com/manurueda/dardo</link>
+<guid isPermaLink="false">frontierfeed:f566ec02a2e1cec8</guid>
+<pubDate>Tue, 22 Dec 2026 18:44:32 +0000</pubDate>
+<category>note</category>
+<description>57 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51011192</description>
 </item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.356 published</title>
@@ -758,62 +814,6 @@
 <pubDate>Wed, 16 Dec 2026 18:13:35 +0000</pubDate>
 <category>note</category>
 <description>46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471</description>
-</item>
-<item>
-<title>Let users sign up and connect to your plugin with their Claude account</title>
-<link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
-<guid isPermaLink="false">frontierfeed:e22503829bee4298</guid>
-<pubDate>Wed, 16 Dec 2026 18:01:40 +0000</pubDate>
-<category>note</category>
-<description>Developers can now add Claude as a sign in option for their plugin. Available today in beta.</description>
-</item>
-<item>
-<title>Introducing the Anthropic Cyber Mission</title>
-<link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
-<guid isPermaLink="false">frontierfeed:f3cce56885ad0f5c</guid>
-<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
-<category>launch</category>
-<description>We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on.</description>
-</item>
-<item>
-<title>Building on our commitment to American scientific discovery</title>
-<link>https://www.anthropic.com/news/genesis-mission-commitment</link>
-<guid isPermaLink="false">frontierfeed:e45ff35d76d66b2e</guid>
-<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
-<category>note</category>
-<description>Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.</description>
-</item>
-<item>
-<title>Anthropic launches roadshow for proposed initial public offering</title>
-<link>https://www.anthropic.com/news/roadshow-launch</link>
-<guid isPermaLink="false">frontierfeed:b86054c135082f11</guid>
-<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
-<category>note</category>
-<description>Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.</description>
-</item>
-<item>
-<title>Advancing the Model Hardware Standard with Arm</title>
-<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
-<guid isPermaLink="false">frontierfeed:d034fefdf8d3d758</guid>
-<pubDate>Wed, 16 Dec 2026 18:01:38 +0000</pubDate>
-<category>note</category>
-<description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
-</item>
-<item>
-<title>I Believe Anthropic Is Not Trustworthy</title>
-<link>https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy</link>
-<guid isPermaLink="false">frontierfeed:5bc0b89cc66e4f6c</guid>
-<pubDate>Wed, 16 Dec 2026 17:29:10 +0000</pubDate>
-<category>note</category>
-<description>49 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=50922761</description>
-</item>
-<item>
-<title>Why I believe Anthropic is not trustworthy</title>
-<link>https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy</link>
-<guid isPermaLink="false">frontierfeed:7bc883b938f83605</guid>
-<pubDate>Wed, 16 Dec 2026 17:29:10 +0000</pubDate>
-<category>note</category>
-<description>122 points, 56 comments. Discussion: https://news.ycombinator.com/item?id=50922761</description>
 </item>
 </channel>
 </rss>

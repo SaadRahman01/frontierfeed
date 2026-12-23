@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:27:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:07:02 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -382,14 +382,6 @@
 <pubDate>Tue, 24 Nov 2026 22:06:38 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>The enterprise guide to securing coding agents</title>
-<link>https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents</link>
-<guid isPermaLink="false">frontierfeed:202967d65324dd59</guid>
-<pubDate>Tue, 24 Nov 2026 00:58:00 +0000</pubDate>
-<category>claude-code</category>
-<description>How security and technical leaders can understand and bound risk as they scale Claude Code</description>
 </item>
 </channel>
 </rss>
