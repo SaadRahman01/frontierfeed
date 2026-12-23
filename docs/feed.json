@@ -9,6 +9,32 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:bbc9a14b91ac131f",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": "353 points, 114 comments. Discussion: https://news.ycombinator.com/item?id=51022703",
+      "content_text": "353 points, 114 comments. Discussion: https://news.ycombinator.com/item?id=51022703",
+      "date_published": "2026-12-23T13:19:20+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:52c0524b35c7f79e",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "title": "Making sense of Anthropic's crypto dump",
+      "summary": "84 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51022452",
+      "content_text": "84 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51022452",
+      "date_published": "2026-12-23T12:58:14+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:05a6ad3a78fa2cb4",
       "url": "https://news.ycombinator.com/item?id=51019938",
       "title": "Tell HN: Claude Is Stopping My Everything",
@@ -1366,34 +1392,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:baeeb3eaa42a96f7",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
-      "title": "google-cloud-sdk-v1.2.2",
-      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
-      "content_text": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
-      "date_published": "2026-12-16T16:44:10+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:41272e5729e99065",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2",
-      "title": "aws-sdk-v1.2.2",
-      "summary": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata…",
-      "content_text": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata…",
-      "date_published": "2026-12-16T16:44:06+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
       ]
     }
   ]

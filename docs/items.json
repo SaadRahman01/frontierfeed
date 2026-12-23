@@ -1,9 +1,39 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-23T10:16:42.021704+00:00",
+  "generated": "2026-12-23T17:27:16.328280+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "hackernews",
+      "published": "2026-12-23T13:19:20+00:00",
+      "body": "353 points, 114 comments. Discussion: https://news.ycombinator.com/item?id=51022703",
+      "summary": "353 points, 114 comments. Discussion: https://news.ycombinator.com/item?id=51022703",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "bbc9a14b91ac131f"
+    },
+    {
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "source": "hackernews",
+      "published": "2026-12-23T12:58:14+00:00",
+      "body": "84 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51022452",
+      "summary": "84 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51022452",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "52c0524b35c7f79e"
+    },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
@@ -4741,39 +4771,6 @@
         "product"
       ],
       "uid": "2717f1f7d57918c2"
-    },
-    {
-      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-      "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-      "source": "claude-blog",
-      "published": "2026-11-24T00:58:00.486393+00:00",
-      "body": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "summary": "Todd Lohr, KPMG US Vice Chair and Head of Client Technology & Innovation, on adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "534b289b50acf676"
-    },
-    {
-      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-      "source": "claude-blog",
-      "published": "2026-11-24T00:58:00.486345+00:00",
-      "body": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "summary": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product",
-        "enterprise"
-      ],
-      "uid": "e77a2924dba1fef7"
     }
   ]
 }
