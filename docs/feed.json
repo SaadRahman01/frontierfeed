@@ -9,6 +9,19 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:628a5a76a0caa5d7",
+      "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+      "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+      "summary": "53 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=51013961",
+      "content_text": "53 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=51013961",
+      "date_published": "2026-12-22T21:31:13+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:f579b1f254b38828",
       "url": "https://github.com/anthropics/crypto-notes",
       "title": "Anthropic's Crypto-Notes",
@@ -425,6 +438,21 @@
         "note",
         "info",
         "community",
+        "opus"
+      ]
+    },
+    {
+      "id": "frontierfeed:c99e0893469fd0dd",
+      "url": "https://arxiv.org/abs/2612.35831v1",
+      "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
+      "summary": "Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circuitous trial-and-error approach.",
+      "content_text": "Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circuitous trial-and-error approach.",
+      "date_published": "2026-12-21T20:42:11+00:00",
+      "tags": [
+        "research",
+        "feature",
+        "research",
+        "paper",
         "opus"
       ]
     },
@@ -1370,35 +1398,6 @@
         "release",
         "anthropic-sdk-typescript",
         "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:9560c7768e501d40",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
-      "title": "v2.22.0",
-      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
-      "content_text": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
-      "date_published": "2026-12-16T16:42:17+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:14d0cf2da361757a",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349",
-      "title": "@anthropic-ai/claude-code 2.1.349 published",
-      "summary": "Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.349 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-16T15:17:50.010000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
       ]
     }
   ]

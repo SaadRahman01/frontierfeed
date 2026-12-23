@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-22T22:04:46.590968+00:00",
+  "generated": "2026-12-23T02:29:51.700643+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+      "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+      "source": "hackernews",
+      "published": "2026-12-22T21:31:13+00:00",
+      "body": "53 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=51013961",
+      "summary": "53 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=51013961",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "628a5a76a0caa5d7"
+    },
     {
       "title": "Anthropic's Crypto-Notes",
       "url": "https://github.com/anthropics/crypto-notes",
@@ -483,6 +498,23 @@
         "opus"
       ],
       "uid": "6c32a3e8bb89de6c"
+    },
+    {
+      "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
+      "url": "https://arxiv.org/abs/2612.35831v1",
+      "source": "arxiv",
+      "published": "2026-12-21T20:42:11+00:00",
+      "body": "Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circuitous trial-and-error approach. We ask how the token efficiency of large reasoning models has changed over time and whether those gains reflect expert-like reasoning. We introduce the minimal human derivation, the shortest published human solution to a problem, as an expert-length milestone against which reasoning can be measured across problems and time. On 40 problems from the 2026 AIME and HMMT competitions, evaluated across 15 frontier models with repeated sampling, mean tokens per correct solution fell 8.5$\\times$ across OpenAI models (o1 to GPT-6-Astra) and 4.8$\\times$ across Anthropic releases (Opus 4.5 to Fable 5.1), while accuracy rose in both families. Open-weight DeepSeek releases show a smaller decline, and the trend replicates on competition physics. Excess length above the human expert solution falls 22.3-32.6% per quarter for OpenAI and 31.7-45.4% for Anthropic. Because proprietary reasoning traces are hidden, we turn to open-weight models to understand sources of efficiency gains. Experiments with matched pairs of models suggest larger models search less, as the expertise literature predicts, while post-training compresses prose rather than reducing search. Decomposing DeepSeek's releases shows both occurring over time. We discuss implications for capability, the token economics of AI, and chain-of-thought monitorability as reasoning approaches the length of the shortest human derivation.",
+      "summary": "Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circuitous trial-and-error approach.",
+      "version": "",
+      "category": "research",
+      "impact": "feature",
+      "tags": [
+        "research",
+        "paper",
+        "opus"
+      ],
+      "uid": "c99e0893469fd0dd"
     },
     {
       "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
@@ -4744,41 +4776,6 @@
         "claude-code-action"
       ],
       "uid": "5e8ae529f0f056f3"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.331 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.331",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-23T18:36:26.468000+00:00",
-      "body": "Version 2.1.331 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.331 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.331",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "667b670a64da3ac8"
-    },
-    {
-      "title": "sdk-v1.13.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-23T18:35:09+00:00",
-      "body": "### Features\n\n* **api:** add an error code to Message Batches creation\n* **api:** add External Storage to the Admin API beta\n* **api:** add webhook events for external storage failure and recovery\n\n\n### Bug Fixes\n\n* **api:** type beta batch request params as message create params\n\n\n### Chores\n\n* **api:** mark Claude Opus 4.5 as deprecated (end-of-life January 22, 2027)\n* **client:** read deprecated models from generated data and warn on claude-mythos-preview again\n* **docs:** clarify when plugin archive downloads are recorded and who gave a share\n* **docs:** correct organization-type notes in usage and cost reports\n* **docs:** describe the user profile endpoints and link to the guide\n* **docs:** use realistic example values in more request bodies\n\n\n### Documentation\n\n* **api:** shorten the human_review description",
-      "summary": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **api:** type beta batch request params as message create params ###\u2026",
-      "version": "sdk-v1.13.0",
-      "category": "deprecation",
-      "impact": "breaking",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "opus",
-        "enterprise",
-        "skills"
-      ],
-      "uid": "2401efdaa348adb3"
     }
   ]
 }

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, breaking changes only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 22:04:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 02:29:51 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-breaking.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -134,14 +134,6 @@
 <pubDate>Fri, 27 Nov 2026 15:33:05 +0000</pubDate>
 <category>research</category>
 <description>Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time.</description>
-</item>
-<item>
-<title>[breaking] sdk-v1.13.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.13.0</link>
-<guid isPermaLink="false">frontierfeed:2401efdaa348adb3</guid>
-<pubDate>Mon, 23 Nov 2026 18:35:09 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage failure and recovery ### Bug Fixes * **api:** type beta batch request params as message create params ###…</description>
 </item>
 </channel>
 </rss>
