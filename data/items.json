@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "hackernews",
+      "published": "2026-12-23T08:07:08+00:00",
+      "body": "99 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=51019938",
+      "summary": "99 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=51019938",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "05a6ad3a78fa2cb4"
+    },
+    {
+      "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "hackernews",
+      "published": "2026-12-23T06:40:37+00:00",
+      "body": "140 points, 99 comments. Discussion: https://news.ycombinator.com/item?id=51019266",
+      "summary": "140 points, 99 comments. Discussion: https://news.ycombinator.com/item?id=51019266",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "59da100b5e2d049f"
+    },
+    {
+      "title": "@anthropic-ai/claude-code 2.1.357 published",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.357",
+      "source": "npm:@anthropic-ai/claude-code",
+      "published": "2026-12-23T02:55:03.622000+00:00",
+      "body": "Version 2.1.357 of @anthropic-ai/claude-code was published to the npm registry.",
+      "summary": "Version 2.1.357 of @anthropic-ai/claude-code was published to the npm registry.",
+      "version": "2.1.357",
+      "category": "claude-code",
+      "impact": "fix",
+      "tags": [
+        "release",
+        "npm"
+      ],
+      "uid": "3ebcbe6ec34882ff"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "source": "hackernews",
+      "published": "2026-12-23T02:26:06+00:00",
+      "body": "79 points, 103 comments. Discussion: https://news.ycombinator.com/item?id=51017485",
+      "summary": "79 points, 103 comments. Discussion: https://news.ycombinator.com/item?id=51017485",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "382e8ade394b9051"
+    },
+    {
       "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
       "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
       "source": "hackernews",
@@ -4709,69 +4770,6 @@
         "enterprise"
       ],
       "uid": "e77a2924dba1fef7"
-    },
-    {
-      "title": "v1.0.289",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.289",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-23T23:54:14+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.289 -->\n\n## What's Changed\n### Other changes\n* Log text as plain text, and post buffered comments in the run step by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2122\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.288...v1.0.289\n",
-      "summary": "## What's Changed ### Other changes * Log text as plain text, and post buffered comments in the run step by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2122 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.288...v1.0.289",
-      "version": "1.0.289",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "757e5d0f05e45c19"
-    },
-    {
-      "title": "v1.0.288 (breaking changes)",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.288",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-23T23:05:51+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.288 -->\n\n## What's Changed\n### \u26a0\ufe0f Breaking changes\n* Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288\n",
-      "summary": "## What's Changed ### \u26a0\ufe0f Breaking changes * Skip pull requests from forks by default by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2114 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.287...v1.0.288",
-      "version": "1.0.288",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "134f7872d61f0588"
-    },
-    {
-      "title": "VP \u2260 VNP over Every Field",
-      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-      "source": "hackernews",
-      "published": "2026-11-23T22:09:10+00:00",
-      "body": "206 points, 175 comments. Discussion: https://news.ycombinator.com/item?id=50620102",
-      "summary": "206 points, 175 comments. Discussion: https://news.ycombinator.com/item?id=50620102",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "9039b5b22ab92ea1"
-    },
-    {
-      "title": "v1.0.287",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.287",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-23T21:37:51+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.287 -->\n\n## What's Changed\n### Other changes\n* Stop the session and revoke the app token when a run is cancelled by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2112\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.286...v1.0.287\n",
-      "summary": "## What's Changed ### Other changes * Stop the session and revoke the app token when a run is cancelled by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2112 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.286...v1.0.287",
-      "version": "1.0.287",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "5e8ae529f0f056f3"
     }
   ]
 }

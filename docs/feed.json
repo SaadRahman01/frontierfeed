@@ -9,6 +9,59 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:05a6ad3a78fa2cb4",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "summary": "99 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=51019938",
+      "content_text": "99 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=51019938",
+      "date_published": "2026-12-23T08:07:08+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:59da100b5e2d049f",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "summary": "140 points, 99 comments. Discussion: https://news.ycombinator.com/item?id=51019266",
+      "content_text": "140 points, 99 comments. Discussion: https://news.ycombinator.com/item?id=51019266",
+      "date_published": "2026-12-23T06:40:37+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:3ebcbe6ec34882ff",
+      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.357",
+      "title": "@anthropic-ai/claude-code 2.1.357 published",
+      "summary": "Version 2.1.357 of @anthropic-ai/claude-code was published to the npm registry.",
+      "content_text": "Version 2.1.357 of @anthropic-ai/claude-code was published to the npm registry.",
+      "date_published": "2026-12-23T02:55:03.622000+00:00",
+      "tags": [
+        "claude-code",
+        "fix",
+        "release",
+        "npm"
+      ]
+    },
+    {
+      "id": "frontierfeed:382e8ade394b9051",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "summary": "79 points, 103 comments. Discussion: https://news.ycombinator.com/item?id=51017485",
+      "content_text": "79 points, 103 comments. Discussion: https://news.ycombinator.com/item?id=51017485",
+      "date_published": "2026-12-23T02:26:06+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:628a5a76a0caa5d7",
       "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
       "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
@@ -1341,63 +1394,6 @@
         "fix",
         "release",
         "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:8eb4c604adabb02b",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
-      "title": "foundry-sdk-v1.2.2",
-      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
-      "content_text": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies",
-      "date_published": "2026-12-16T16:44:02+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:153042cf0e8665a8",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
-      "title": "bedrock-sdk-v1.4.0",
-      "summary": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO,…",
-      "content_text": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO,…",
-      "date_published": "2026-12-16T16:43:59+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:b1a0f67c33705c8a",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
-      "title": "vertex-sdk-v1.2.2",
-      "summary": "### Chores * **internal:** remove unused dev dependencies",
-      "content_text": "### Chores * **internal:** remove unused dev dependencies",
-      "date_published": "2026-12-16T16:43:55+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:5876553c0eefcd7f",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
-      "title": "sdk-v1.22.0",
-      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
-      "content_text": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetry destinations outside beta * **api:** remove deprecated fields from beta telemetry destinations The be…",
-      "date_published": "2026-12-16T16:43:51+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
       ]
     }
   ]
