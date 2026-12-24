@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 03:23:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:37:21 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -16,12 +16,28 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
 <item>
+<title>@anthropic-ai/claude-code 2.1.358 published</title>
+<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.358</link>
+<guid isPermaLink="false">frontierfeed:42d403f2dbf6c7bc</guid>
+<pubDate>Thu, 24 Dec 2026 03:45:46 +0000</pubDate>
+<category>claude-code</category>
+<description>Version 2.1.358 of @anthropic-ai/claude-code was published to the npm registry.</description>
+</item>
+<item>
 <title>Anthropic&#x27;s &quot;shadow company&quot; of AI agents</title>
 <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
 <guid isPermaLink="false">frontierfeed:ecc12fd799233f57</guid>
 <pubDate>Wed, 23 Dec 2026 20:58:30 +0000</pubDate>
 <category>note</category>
 <description>69 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=51028795</description>
+</item>
+<item>
+<title>Tell HN: You can&#x27;t use Claude to improve your SaaS security</title>
+<link>https://news.ycombinator.com/item?id=51028412</link>
+<guid isPermaLink="false">frontierfeed:256c579d26916f42</guid>
+<pubDate>Wed, 23 Dec 2026 20:23:53 +0000</pubDate>
+<category>note</category>
+<description>55 points, 11 comments. Discussion: https://news.ycombinator.com/item?id=51028412</description>
 </item>
 <item>
 <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
@@ -798,22 +814,6 @@
 <pubDate>Wed, 16 Dec 2026 22:48:43 +0000</pubDate>
 <category>claude-code</category>
 <description>Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.350 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.350</link>
-<guid isPermaLink="false">frontierfeed:6bd895b131ed8d11</guid>
-<pubDate>Wed, 16 Dec 2026 19:16:30 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.350 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Anthropic Economic Index report: Undercurrents</title>
-<link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
-<guid isPermaLink="false">frontierfeed:7c7dcd3e185dc74d</guid>
-<pubDate>Wed, 16 Dec 2026 18:13:35 +0000</pubDate>
-<category>note</category>
-<description>46 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=50923471</description>
 </item>
 </channel>
 </rss>
