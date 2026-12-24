@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:51:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:31:49 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]</title>
+<link>https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</link>
+<guid isPermaLink="false">frontierfeed:b22975e2f1e239da</guid>
+<pubDate>Thu, 24 Dec 2026 22:16:21 +0000</pubDate>
+<category>note</category>
+<description>92 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=51043481</description>
+</item>
+<item>
+<title>Show HN: Wikimile: Pokémon Go for Wikipedia</title>
+<link>https://wikimile.com/</link>
+<guid isPermaLink="false">frontierfeed:a8cef578c56f64a9</guid>
+<pubDate>Thu, 24 Dec 2026 07:51:17 +0000</pubDate>
+<category>note</category>
+<description>42 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=51034656</description>
+</item>
 <item>
 <title>@anthropic-ai/claude-code 2.1.358 published</title>
 <link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.358</link>
@@ -798,22 +814,6 @@
 <pubDate>Thu, 17 Dec 2026 00:14:28 +0000</pubDate>
 <category>claude-code</category>
 <description>Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.</description>
-</item>
-<item>
-<title>Show HN: I&#x27;m 80 and built a wisdom playground with AI</title>
-<link>https://wisdomtable.ai/</link>
-<guid isPermaLink="false">frontierfeed:edc7c7c6a55cb7a0</guid>
-<pubDate>Wed, 16 Dec 2026 23:02:25 +0000</pubDate>
-<category>note</category>
-<description>219 points, 46 comments. Discussion: https://news.ycombinator.com/item?id=50927560</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.351 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351</link>
-<guid isPermaLink="false">frontierfeed:9efc453ea2b68a94</guid>
-<pubDate>Wed, 16 Dec 2026 22:48:43 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.351 of @anthropic-ai/claude-code was published to the npm registry.</description>
 </item>
 </channel>
 </rss>

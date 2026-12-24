@@ -1,9 +1,39 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-24T18:51:07.522144+00:00",
+  "generated": "2026-12-24T23:31:49.845688+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "hackernews",
+      "published": "2026-12-24T22:16:21+00:00",
+      "body": "92 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=51043481",
+      "summary": "92 points, 30 comments. Discussion: https://news.ycombinator.com/item?id=51043481",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "b22975e2f1e239da"
+    },
+    {
+      "title": "Show HN: Wikimile: Pok\u00e9mon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "source": "hackernews",
+      "published": "2026-12-24T07:51:17+00:00",
+      "body": "42 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=51034656",
+      "summary": "42 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=51034656",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "a8cef578c56f64a9"
+    },
     {
       "title": "@anthropic-ai/claude-code 2.1.358 published",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.358",
@@ -4736,38 +4766,6 @@
         "community"
       ],
       "uid": "d68ca01781be9187"
-    },
-    {
-      "title": "sdk-v1.14.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.14.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-24T21:01:02+00:00",
-      "body": "### Features\n\n* **api:** add Google-managed data controls for Google Cloud projects\n* **api:** add Google-managed data controls for user profiles\n* **api:** add support for compliance review cases, notices, and items\n\n\n### Chores\n\n* **docs:** name both causes of the tool use limit error\n* **docs:** update example workspace and API key IDs",
-      "summary": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Chores * **docs:** name both causes of the tool use limit er\u2026",
-      "version": "sdk-v1.14.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "f720bd97668c34ec"
-    },
-    {
-      "title": "v2.14.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-11-24T21:00:57+00:00",
-      "body": "### Features\n\n* **api:** add Google-managed data controls for Google Cloud projects\n* **api:** add Google-managed data controls for user profiles\n* **api:** add support for compliance review cases, notices, and items\n\n\n### Bug Fixes\n\n* **client:** honor proxy and trust_env when proxy variables are set\n\n  `DefaultHttpxClient` and `DefaultAsyncHttpxClient` read `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY` and `NO_PROXY` even when the caller passed `proxy=` or `trust_env=False`, and the variables won. Now `proxy=` is used for every request and the variables are not read, and `trust_env=False` ignores them, as in plain `httpx2`.\n\n  What you may notice: with `proxy=` set, a host listed in `NO_PROXY` used to be reached directly and now goes through your proxy. To keep a host off the proxy, pass `mounts={\"all://that.host\": None}`.\n\n\n### Chores\n\n* **docs:** drop the provisional naming note from the Google Cloud client README\n* **docs:** name both causes of the tool use limit error\n* **docs:** update example workspace and API key IDs\n\n\n### Documentation\n\n* show what enum values mean",
-      "summary": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compliance review cases, notices, and items ### Bug Fixes * **client:** honor proxy and trust_env when proxy\u2026",
-      "version": "2.14.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python"
-      ],
-      "uid": "f61597ce8eca778e"
     }
   ]
 }
