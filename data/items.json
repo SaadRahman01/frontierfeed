@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hackernews",
+      "published": "2026-12-25T15:34:21+00:00",
+      "body": "180 points, 124 comments. Discussion: https://news.ycombinator.com/item?id=51050528",
+      "summary": "180 points, 124 comments. Discussion: https://news.ycombinator.com/item?id=51050528",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "86b9551c71b60073"
+    },
+    {
       "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
       "source": "hackernews",
@@ -4744,24 +4759,6 @@
         "product"
       ],
       "uid": "933b5f68450ff617"
-    },
-    {
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "source": "claude-blog",
-      "published": "2026-11-24T21:18:31.150666+00:00",
-      "body": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "summary": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "version": "",
-      "category": "api",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "mcp",
-        "skills"
-      ],
-      "uid": "6d648d256eabe58c"
     }
   ]
 }
