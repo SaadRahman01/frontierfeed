@@ -35,6 +35,19 @@
       ]
     },
     {
+      "id": "frontierfeed:48d9ad449b149e32",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "summary": "40 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=51034514",
+      "content_text": "40 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=51034514",
+      "date_published": "2026-12-24T07:32:26+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:42d403f2dbf6c7bc",
       "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.358",
       "title": "@anthropic-ai/claude-code 2.1.358 published",
@@ -1366,20 +1379,6 @@
       "summary": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
       "content_text": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
       "date_published": "2026-12-17T00:14:28.896743+00:00",
-      "tags": [
-        "claude-code",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:5384dcf6221a2b40",
-      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-      "title": "Rethinking Claude Code best practices",
-      "summary": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
-      "content_text": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
-      "date_published": "2026-12-17T00:14:28.896705+00:00",
       "tags": [
         "claude-code",
         "info",

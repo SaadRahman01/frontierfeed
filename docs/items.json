@@ -1,7 +1,7 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-25T06:16:21.530404+00:00",
+  "generated": "2026-12-25T14:04:19.868318+00:00",
   "count": 300,
   "items": [
     {
@@ -33,6 +33,21 @@
         "community"
       ],
       "uid": "a8cef578c56f64a9"
+    },
+    {
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "source": "hackernews",
+      "published": "2026-12-24T07:32:26+00:00",
+      "body": "40 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=51034514",
+      "summary": "40 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=51034514",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "48d9ad449b149e32"
     },
     {
       "title": "@anthropic-ai/claude-code 2.1.358 published",
@@ -4751,21 +4766,6 @@
         "skills"
       ],
       "uid": "6d648d256eabe58c"
-    },
-    {
-      "title": "Working with AI",
-      "url": "https://www.anthropic.com/research/working-with-ai",
-      "source": "hackernews",
-      "published": "2026-11-24T21:07:38+00:00",
-      "body": "65 points, 66 comments. Discussion: https://news.ycombinator.com/item?id=50634734",
-      "summary": "65 points, 66 comments. Discussion: https://news.ycombinator.com/item?id=50634734",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "d68ca01781be9187"
     }
   ]
 }
