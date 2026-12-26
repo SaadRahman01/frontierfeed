@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 19:55:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:09:13 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -382,14 +382,6 @@
 <pubDate>Wed, 25 Nov 2026 01:35:12 +0000</pubDate>
 <category>claude-code</category>
 <description>## What&#x27;s Changed ### Other changes * Restore GITHUB_OUTPUT when the session ends by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2121 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.289...v1.0.290</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.332 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.332</link>
-<guid isPermaLink="false">frontierfeed:0d47ad7b8edae23b</guid>
-<pubDate>Tue, 24 Nov 2026 22:06:38 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.</description>
 </item>
 </channel>
 </rss>

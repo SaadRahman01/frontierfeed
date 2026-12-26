@@ -9,12 +9,54 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:14e585054811fc5c",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+      "title": "v2.10.0",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.6.0` | npm | **published** | | `@modelcontextprotocol/server-mem…",
+      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.6.0` | npm | **published** | | `@modelcontextprotocol/server-mem…",
+      "date_published": "2026-12-25T23:44:00+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "servers",
+        "mcp"
+      ]
+    },
+    {
+      "id": "frontierfeed:f14950f7a9d2b049",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "summary": "154 points, 98 comments. Discussion: https://news.ycombinator.com/item?id=51053188",
+      "content_text": "154 points, 98 comments. Discussion: https://news.ycombinator.com/item?id=51053188",
+      "date_published": "2026-12-25T19:58:31+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community",
+        "opus"
+      ]
+    },
+    {
       "id": "frontierfeed:86b9551c71b60073",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "summary": "180 points, 124 comments. Discussion: https://news.ycombinator.com/item?id=51050528",
       "content_text": "180 points, 124 comments. Discussion: https://news.ycombinator.com/item?id=51050528",
       "date_published": "2026-12-25T15:34:21+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:173e7d9bfb34c86c",
+      "url": "https://github.com/cl3m/swift-native",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "summary": "40 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51049676",
+      "content_text": "40 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51049676",
+      "date_published": "2026-12-25T14:02:29+00:00",
       "tags": [
         "note",
         "info",
@@ -1343,46 +1385,6 @@
         "fix",
         "release",
         "npm"
-      ]
-    },
-    {
-      "id": "frontierfeed:fbe101353f463af4",
-      "url": "https://openii.gs/",
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "summary": "50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50936289",
-      "content_text": "50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50936289",
-      "date_published": "2026-12-17T14:31:16+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:96caa7d7c9b0885b",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "summary": "88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674",
-      "content_text": "88 points, 52 comments. Discussion: https://news.ycombinator.com/item?id=50930674",
-      "date_published": "2026-12-17T04:20:49+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:3bad440729b24fd3",
-      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-      "title": "Advancing Claude for Microsoft 365",
-      "summary": "Advancing Claude for Microsoft 365",
-      "content_text": "Advancing Claude for Microsoft 365",
-      "date_published": "2026-12-17T00:14:28.896773+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
       ]
     }
   ]

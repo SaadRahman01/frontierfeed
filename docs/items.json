@@ -1,9 +1,42 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-25T19:55:37.706642+00:00",
+  "generated": "2026-12-26T00:09:13.307075+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "v2.10.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+      "source": "github:modelcontextprotocol/servers",
+      "published": "2026-12-25T23:44:00+00:00",
+      "body": "## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.5.1` | npm | **published** |\r\n| `@modelcontextprotocol/server-filesystem` | `2.6.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.2.4` | npm | unchanged |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.2.2` | npm | unchanged |\r\n| `mcp-server-fetch` | `2026.12.25` | PyPI | **published** |\r\n| `mcp-server-git` | `2026.12.25` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.12.25` | PyPI | **published** |\r\n\r\nRelease ledger: [v2/chore/6025-release-v2.10.0](https://claude.ai/artifact/Rh4qdsupZQbB3FSko4w5X2)\r\n\r\n## Security fixes\r\n\r\nv2.10.0 fixes one vulnerability in `mcp-server-git`. Upgrade `mcp-server-git` to 2026.12.25.\r\n\r\n| Package | Affected | Fixed in |\r\n| --- | --- | --- |\r\n| `mcp-server-git` | through 2026.12.18 | 2026.12.25 |\r\n\r\n### `mcp-server-git` 2026.12.25\r\n\r\n* **Error messages no longer return a credential in a remote's URL.** `git_remote` redacted the URLs it returned, but an error from any other tool, or from a prompt, passed Git's own message through as written. When a partial clone failed to fetch a missing object, that message could quote the remote's URL with a token in its username, query or fragment, and the token reached the model. Every error message is now redacted as `git_remote`'s output is. After a URL with a query or a fragment, the rest of the message is withheld too, so some errors no longer show Git's reason ([GHSA-wmqp-mjqx-wrvr](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr))\r\n\r\n## @modelcontextprotocol/server-everything 2.5.1\r\n\r\n### What's Changed\r\n\r\n* fix(everything): bind a 2025-era HTTP session to the principal that initialized it by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5999\r\n* chore(deps): upgrade the MCP TypeScript SDK to 2.6.0 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6009\r\n* chore(deps): upgrade TypeScript to 7 across the TypeScript workspaces by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6007\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6003\r\n* Release v2.10.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6032\r\n\r\n## @modelcontextprotocol/server-filesystem 2.6.0\r\n\r\n### What's Changed\r\n\r\n* fix(filesystem): bound whole-file text reads at 4 MiB by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6006\r\n* feat(filesystem): add --compact-tree for compact directory_tree JSON by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5995\r\n* fix(filesystem): stop edit_file multiplying indentation when an edit mixes tabs and spaces by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5998\r\n* fix(filesystem): refuse a move_file source that is itself a symlink by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5997\r\n* fix(filesystem): refuse an empty oldText in edit_file by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/5996\r\n* fix(filesystem): work under Node's permission model by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6000\r\n* chore(deps): upgrade TypeScript to 7 across the TypeScript workspaces by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6007\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6003\r\n* Release v2.10.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6032\r\n\r\n## mcp-server-fetch 2026.12.25\r\n\r\n### What's Changed\r\n\r\n* chore(python): upgrade the MCP Python SDK to 2.4.0 and raise the floor to 3.11 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6008\r\n* chore(python): upgrade the MCP Python SDK to 2.4.1 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6029\r\n* chore: stamp Python CalVer versions for 2026.12.25 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6031\r\n* Release v2.10.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6032\r\n\r\n## mcp-server-git 2026.12.25\r\n\r\n### What's Changed\r\n\r\n* fix(git): git_checkout never takes the name as a path by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6005\r\n* fix(git): end a merge, cherry-pick or revert in progress in git_reset by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6002\r\n* fix(git): refuse branch names git refuses in git_create_branch by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6001\r\n* chore(python): upgrade the MCP Python SDK to 2.4.0 and raise the floor to 3.11 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6008\r\n* test(git): the string \"null\" reaches base_branch, contains and not_contains by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6004\r\n* fix(git): GHSA-wmqp-mjqx-wrvr by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6027\r\n* chore(python): upgrade the MCP Python SDK to 2.4.1 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6029\r\n* chore: stamp Python CalVer versions for 2026.12.25 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6031\r\n* fix(git): GHSA-wmqp-mjqx-wrvr by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6033\r\n* Release v2.10.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6032\r\n\r\n## mcp-server-time 2026.12.25\r\n\r\n### What's Changed\r\n\r\n* chore(python): upgrade the MCP Python SDK to 2.4.0 and raise the floor to 3.11 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6008\r\n* chore(python): upgrade the MCP Python SDK to 2.4.1 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6029\r\n* chore: stamp Python CalVer versions for 2026.12.25 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6031\r\n* Release v2.10.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6032\r\n\r\n## Repository\r\n\r\n### What's Changed\r\n\r\n* chore(deps): upgrade the MCP TypeScript SDK Node.js adapter to 2.1.3 by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6010\r\n* ci(interface-diff): post PR comments with mcp-server-diff's comment action by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6028\r\n* chore(deps): override hono to ^4.13.26 (GHSA-fchq-xxfc-3c5m) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6030\r\n\r\n**Full Changelog**: https://github.com/modelcontextprotocol/servers/compare/v2.9.0...v2.10.0\r\n\r\n## Known issue\r\n\r\n**`mcp-server-git` and `mcp-server-time` now need Python 3.11 or later** (#5989), because the MCP Python SDK 2.4 supports no older version. On Python 3.10, `pip` keeps installing the previous versions, which do not have this release's fixes. Upgrade Python, or run the server with `uvx`, which can fetch a suitable Python itself.\r\n\r\n## Thanks for helping us improve\r\n\r\nThis release addresses issues and vulnerabilities reported by these community members. Thank you for taking the time to report them:\r\n\r\n* @MicroMilo (#5972, #5973, #5974, #5975, #5976)\r\n* @a-aron (#5990)\r\n* @jaguar41k (#5970)\r\n* @MrNirmata (#5968)\r\n* @SamMorrowDrums (#6015)\r\n* @vali-mohammadi (#5977)\r\n* @wirsbf (GHSA-wmqp-mjqx-wrvr)\r\n",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.6.0` | npm | **published** | | `@modelcontextprotocol/server-mem\u2026",
+      "version": "2.10.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "servers",
+        "mcp"
+      ],
+      "uid": "14e585054811fc5c"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "hackernews",
+      "published": "2026-12-25T19:58:31+00:00",
+      "body": "154 points, 98 comments. Discussion: https://news.ycombinator.com/item?id=51053188",
+      "summary": "154 points, 98 comments. Discussion: https://news.ycombinator.com/item?id=51053188",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "f14950f7a9d2b049"
+    },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
@@ -18,6 +51,21 @@
         "community"
       ],
       "uid": "86b9551c71b60073"
+    },
+    {
+      "title": "Show HN: Swift Native \u2013 iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "source": "hackernews",
+      "published": "2026-12-25T14:02:29+00:00",
+      "body": "40 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51049676",
+      "summary": "40 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51049676",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "173e7d9bfb34c86c"
     },
     {
       "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
@@ -4716,53 +4764,6 @@
         "claude-code-action"
       ],
       "uid": "cd2405991f4100a3"
-    },
-    {
-      "title": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M in Stock During IPO",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
-      "source": "hackernews",
-      "published": "2026-11-24T22:27:19+00:00",
-      "body": "50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50635706",
-      "summary": "50 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50635706",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "73d27686d22db9ef"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.332 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.332",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-24T22:06:38.097000+00:00",
-      "body": "Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.332 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.332",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "0d47ad7b8edae23b"
-    },
-    {
-      "title": "Turn artifacts into Mac and Windows apps",
-      "url": "https://claude.com/resources/articles/install-as-app",
-      "source": "claude-blog",
-      "published": "2026-11-24T21:18:31.150724+00:00",
-      "body": "Open the artifacts you use every day like any other app, and let them do more on your computer",
-      "summary": "Open the artifacts you use every day like any other app, and let them do more on your computer",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product"
-      ],
-      "uid": "933b5f68450ff617"
     }
   ]
 }
