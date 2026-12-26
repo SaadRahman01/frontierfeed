@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, Claude Code only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:09:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:04:35 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-claude-code.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -374,14 +374,6 @@
 <pubDate>Thu, 26 Nov 2026 00:27:33 +0000</pubDate>
 <category>claude-code</category>
 <description>As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai, Claude Code, and Cowork.</description>
-</item>
-<item>
-<title>v1.0.290</title>
-<link>https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290</link>
-<guid isPermaLink="false">frontierfeed:cd2405991f4100a3</guid>
-<pubDate>Wed, 25 Nov 2026 01:35:12 +0000</pubDate>
-<category>claude-code</category>
-<description>## What&#x27;s Changed ### Other changes * Restore GITHUB_OUTPUT when the session ends by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2121 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.289...v1.0.290</description>
 </item>
 </channel>
 </rss>

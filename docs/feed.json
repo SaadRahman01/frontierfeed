@@ -9,6 +9,20 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:ab01a785ba221f82",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "summary": "78 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51056347",
+      "content_text": "78 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51056347",
+      "date_published": "2026-12-26T01:55:21+00:00",
+      "tags": [
+        "model-release",
+        "feature",
+        "community",
+        "opus"
+      ]
+    },
+    {
       "id": "frontierfeed:14e585054811fc5c",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
       "title": "v2.10.0",
@@ -1371,20 +1385,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:b6537ca90d6f739f",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352",
-      "title": "@anthropic-ai/claude-code 2.1.352 published",
-      "summary": "Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.352 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-17T15:32:57.374000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
       ]
     }
   ]

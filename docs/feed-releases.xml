@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude, model releases only. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:09:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:04:35 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed-releases.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed — model releases</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
+<link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">frontierfeed:ab01a785ba221f82</guid>
+<pubDate>Sat, 26 Dec 2026 01:55:21 +0000</pubDate>
+<category>model-release</category>
+<description>78 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51056347</description>
+</item>
 <item>
 <title>Claude Opus 5.6 requires data retention by default</title>
 <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>

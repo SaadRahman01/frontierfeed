@@ -1,9 +1,25 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-26T00:09:13.307075+00:00",
+  "generated": "2026-12-26T06:04:35.044549+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "published": "2026-12-26T01:55:21+00:00",
+      "body": "78 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51056347",
+      "summary": "78 points, 92 comments. Discussion: https://news.ycombinator.com/item?id=51056347",
+      "version": "",
+      "category": "model-release",
+      "impact": "feature",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "ab01a785ba221f82"
+    },
     {
       "title": "v2.10.0",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
@@ -4748,22 +4764,6 @@
         "community"
       ],
       "uid": "4378de8773648f25"
-    },
-    {
-      "title": "v1.0.290",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-25T01:35:12+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.290 -->\n\n## What's Changed\n### Other changes\n* Restore GITHUB_OUTPUT when the session ends by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2121\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.289...v1.0.290\n",
-      "summary": "## What's Changed ### Other changes * Restore GITHUB_OUTPUT when the session ends by @mhegazy in https://github.com/anthropics/claude-code-action/pull/2121 **Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.289...v1.0.290",
-      "version": "1.0.290",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "cd2405991f4100a3"
     }
   ]
 }
