@@ -1,9 +1,26 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-26T13:18:24.462766+00:00",
+  "generated": "2026-12-26T18:55:17.872951+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "hackernews",
+      "published": "2026-12-26T15:33:02+00:00",
+      "body": "318 points, 119 comments. Discussion: https://news.ycombinator.com/item?id=51062162",
+      "summary": "318 points, 119 comments. Discussion: https://news.ycombinator.com/item?id=51062162",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus",
+        "skills"
+      ],
+      "uid": "37eebd48298aec96"
+    },
     {
       "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
@@ -4749,21 +4766,6 @@
         "community"
       ],
       "uid": "9c87a7d1d8cf930c"
-    },
-    {
-      "title": "Rumors swirling that labs might have cracked Factoring in P",
-      "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
-      "source": "hackernews",
-      "published": "2026-11-25T15:08:44+00:00",
-      "body": "45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065",
-      "summary": "45 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50643065",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "4378de8773648f25"
     }
   ]
 }
