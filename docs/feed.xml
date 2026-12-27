@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 02:38:48 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 10:26:11 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Ask HN: What skills do you want to develop or improve in 2027?</title>
+<link>https://news.ycombinator.com/item?id=51067587</link>
+<guid isPermaLink="false">frontierfeed:20147a254357fa75</guid>
+<pubDate>Sat, 26 Dec 2026 22:31:58 +0000</pubDate>
+<category>note</category>
+<description>43 points, 63 comments. Discussion: https://news.ycombinator.com/item?id=51067587</description>
+</item>
 <item>
 <title>If using Opus 5.6, check your projects and skills with a different provider</title>
 <link>https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</link>
@@ -806,14 +814,6 @@
 <pubDate>Thu, 17 Dec 2026 19:04:30 +0000</pubDate>
 <category>note</category>
 <description>The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.</description>
-</item>
-<item>
-<title>Introducing Claude Conjectures</title>
-<link>https://www.anthropic.com/conjectures</link>
-<guid isPermaLink="false">frontierfeed:6b449efe1965ceb7</guid>
-<pubDate>Thu, 17 Dec 2026 19:04:27 +0000</pubDate>
-<category>launch</category>
-<description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.</description>
 </item>
 </channel>
 </rss>
