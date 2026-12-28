@@ -1,9 +1,69 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-27T22:23:31.710550+00:00",
+  "generated": "2026-12-28T02:53:28.258828+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "hackernews",
+      "published": "2026-12-28T02:37:09+00:00",
+      "body": "88 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51080871",
+      "summary": "88 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51080871",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "4a42df80c76ca661"
+    },
+    {
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "source": "hackernews",
+      "published": "2026-12-28T01:04:18+00:00",
+      "body": "94 points, 70 comments. Discussion: https://news.ycombinator.com/item?id=51080089",
+      "summary": "94 points, 70 comments. Discussion: https://news.ycombinator.com/item?id=51080089",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f02628258999cb49"
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "source": "hackernews",
+      "published": "2026-12-28T00:07:54+00:00",
+      "body": "80 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=51079731",
+      "summary": "80 points, 19 comments. Discussion: https://news.ycombinator.com/item?id=51079731",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "623adf632c8e9b24"
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "hackernews",
+      "published": "2026-12-27T23:05:55+00:00",
+      "body": "96 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=51079241",
+      "summary": "96 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=51079241",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "afd9b2ed1aa22550"
+    },
     {
       "title": "Ask HN: What skills do you want to develop or improve in 2027?",
       "url": "https://news.ycombinator.com/item?id=51067587",
@@ -4703,70 +4763,6 @@
         "engineering"
       ],
       "uid": "e0578653f5c4fca4"
-    },
-    {
-      "title": "An update on recent Claude Code quality reports",
-      "url": "https://www.anthropic.com/research/april-23-postmortem",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210876+00:00",
-      "body": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened and what we're changing.",
-      "summary": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened and what we're changing.",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "7cd855a9dc93a047"
-    },
-    {
-      "title": "How we contain Claude across products",
-      "url": "https://www.anthropic.com/research/how-we-contain-claude",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210859+00:00",
-      "body": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here\u2019s what we\u2019ve learned building containment for claude.ai, Claude Code, and Cowork.",
-      "summary": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here\u2019s what we\u2019ve learned building containment for claude.ai, Claude Code, and Cowork.",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "8a655ad8eac3c2fd"
-    },
-    {
-      "title": "Redesigning source control at Anthropic",
-      "url": "https://www.anthropic.com/research/redesigning-source-control",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210840+00:00",
-      "body": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
-      "summary": "As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "9a18ada52b37c221"
-    },
-    {
-      "title": "Migrating our Messages API to Rust",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210758+00:00",
-      "body": "How we migrated our Messages API from Python to Rust.",
-      "summary": "How we migrated our Messages API from Python to Rust.",
-      "version": "",
-      "category": "api",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "2ad8404cf5491f75"
     }
   ]
 }
