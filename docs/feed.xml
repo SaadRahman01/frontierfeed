@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 11:43:15 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:35:51 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,30 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Fraude – Anthropic Wall of Shame</title>
+<link>https://edison-land.github.io/fraude/?lang=en</link>
+<guid isPermaLink="false">frontierfeed:109f513aed2f7425</guid>
+<pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
+<category>note</category>
+<description>51 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=51093899</description>
+</item>
+<item>
+<title>Ask HN: What&#x27;s your optimistic take on software engineering going forward?</title>
+<link>https://news.ycombinator.com/item?id=51088098</link>
+<guid isPermaLink="false">frontierfeed:ff145645963dd8b0</guid>
+<pubDate>Mon, 28 Dec 2026 14:30:45 +0000</pubDate>
+<category>note</category>
+<description>49 points, 128 comments. Discussion: https://news.ycombinator.com/item?id=51088098</description>
+</item>
+<item>
+<title>Anthropic is stealing researchers&#x27; work and banning their accounts?</title>
+<link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+<guid isPermaLink="false">frontierfeed:b891c8ae46c60db5</guid>
+<pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
+<category>note</category>
+<description>1660 points, 504 comments. Discussion: https://news.ycombinator.com/item?id=51086611</description>
+</item>
 <item>
 <title>Time for Anthropic to Build the Tower</title>
 <link>https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/</link>
@@ -790,30 +814,6 @@
 <pubDate>Fri, 18 Dec 2026 18:43:12 +0000</pubDate>
 <category>deprecation</category>
 <description>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user&#x27;s tagged request count to the analytics users report * **api:** add images in MCP too…</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.353 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353</link>
-<guid isPermaLink="false">frontierfeed:2b0f8bfd3695cdbb</guid>
-<pubDate>Fri, 18 Dec 2026 17:37:34 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.353 of @anthropic-ai/claude-code was published to the npm registry.</description>
-</item>
-<item>
-<title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
-<link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
-<guid isPermaLink="false">frontierfeed:818198b0aab2f9ee</guid>
-<pubDate>Fri, 18 Dec 2026 16:19:11 +0000</pubDate>
-<category>note</category>
-<description>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</description>
-</item>
-<item>
-<title>Anthropic&#x27;s Rattle Language</title>
-<link>https://github.com/anthropics/rattle</link>
-<guid isPermaLink="false">frontierfeed:abf6fac8b0d346d9</guid>
-<pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
-<category>note</category>
-<description>429 points, 305 comments. Discussion: https://news.ycombinator.com/item?id=50953345</description>
 </item>
 </channel>
 </rss>

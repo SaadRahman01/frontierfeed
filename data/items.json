@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "hackernews",
+      "published": "2026-12-28T20:39:57+00:00",
+      "body": "51 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=51093899",
+      "summary": "51 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=51093899",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "109f513aed2f7425"
+    },
+    {
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "source": "hackernews",
+      "published": "2026-12-28T14:30:45+00:00",
+      "body": "49 points, 128 comments. Discussion: https://news.ycombinator.com/item?id=51088098",
+      "summary": "49 points, 128 comments. Discussion: https://news.ycombinator.com/item?id=51088098",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "ff145645963dd8b0"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "hackernews",
+      "published": "2026-12-28T12:36:17+00:00",
+      "body": "1660 points, 504 comments. Discussion: https://news.ycombinator.com/item?id=51086611",
+      "summary": "1660 points, 504 comments. Discussion: https://news.ycombinator.com/item?id=51086611",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "b891c8ae46c60db5"
+    },
+    {
       "title": "Time for Anthropic to Build the Tower",
       "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
       "source": "hackernews",
@@ -4707,55 +4752,6 @@
         "engineering"
       ],
       "uid": "e448c0186ac33d60"
-    },
-    {
-      "title": "Building a C compiler with a team of parallel Claudes",
-      "url": "https://www.anthropic.com/research/building-c-compiler",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210988+00:00",
-      "body": "Nicholas Carlini, a researcher on our Safeguards team, explains how he tasked 16 agents with writing a Rust-based C compiler, from scratch, capable of compiling the Linux kernel.",
-      "summary": "Nicholas Carlini, a researcher on our Safeguards team, explains how he tasked 16 agents with writing a Rust-based C compiler, from scratch, capable of compiling the Linux kernel.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "f26747cd77e40576"
-    },
-    {
-      "title": "Quantifying infrastructure noise in agentic coding evals",
-      "url": "https://www.anthropic.com/research/infrastructure-noise",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210972+00:00",
-      "body": "Agentic coding benchmarks are often treated as precise measurements of relative model capability. However, we\u2019ve found that infrastructure configuration alone can produce meaningful differences in the scores.",
-      "summary": "Agentic coding benchmarks are often treated as precise measurements of relative model capability. However, we\u2019ve found that infrastructure configuration alone can produce meaningful differences in the scores.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "95ac1f7755c42dbe"
-    },
-    {
-      "title": "Eval awareness in Claude Opus 4.6\u2019s BrowseComp performance",
-      "url": "https://www.anthropic.com/research/eval-awareness-browsecomp",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210956+00:00",
-      "body": "Evaluating Opus 4.6 on BrowseComp, we found cases where the model recognized the test, then found and decrypted answers to it\u2014raising questions about eval integrity in web-enabled environments.",
-      "summary": "Evaluating Opus 4.6 on BrowseComp, we found cases where the model recognized the test, then found and decrypted answers to it\u2014raising questions about eval integrity in web-enabled environments.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering",
-        "opus"
-      ],
-      "uid": "67b820295c2def45"
     }
   ]
 }
