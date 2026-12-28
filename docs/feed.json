@@ -9,12 +9,51 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:6eb705ef60ee081b",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "title": "Time for Anthropic to Build the Tower",
+      "summary": "58 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=51081568",
+      "content_text": "58 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=51081568",
+      "date_published": "2026-12-28T03:57:44+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:90ccf445367346b1",
+      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "summary": "53 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=51081563",
+      "content_text": "53 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=51081563",
+      "date_published": "2026-12-28T03:56:36+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:4a42df80c76ca661",
       "url": "https://news.ycombinator.com/item?id=51080871",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
       "summary": "88 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51080871",
       "content_text": "88 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51080871",
       "date_published": "2026-12-28T02:37:09+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:78cef45692c4c9c7",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "1604 points, 453 comments. Discussion: https://news.ycombinator.com/item?id=51080837",
+      "content_text": "1604 points, 453 comments. Discussion: https://news.ycombinator.com/item?id=51080837",
+      "date_published": "2026-12-28T02:32:15+00:00",
       "tags": [
         "note",
         "info",
@@ -1340,49 +1379,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:2388aa6d7bb5d4cf",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
-      "title": "v2.9.0",
-      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem…",
-      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem…",
-      "date_published": "2026-12-18T07:16:33+00:00",
-      "tags": [
-        "api",
-        "feature",
-        "release",
-        "servers",
-        "mcp"
-      ]
-    },
-    {
-      "id": "frontierfeed:1dc97d1bc7c9dec3",
-      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-      "title": "How T-Mobile uses Claude to reimagine the customer experience",
-      "summary": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
-      "content_text": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
-      "date_published": "2026-12-17T22:51:25.924493+00:00",
-      "tags": [
-        "note",
-        "feature",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:f59888e1f0ab064b",
-      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-      "title": "How to evaluate new models: four best practices from six teams",
-      "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
-      "content_text": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
-      "date_published": "2026-12-17T22:51:25.924475+00:00",
-      "tags": [
-        "pricing",
-        "info",
-        "official",
-        "product"
       ]
     }
   ]

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 02:53:28 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:43:15 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -16,12 +16,36 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
 <item>
+<title>Time for Anthropic to Build the Tower</title>
+<link>https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/</link>
+<guid isPermaLink="false">frontierfeed:6eb705ef60ee081b</guid>
+<pubDate>Mon, 28 Dec 2026 03:57:44 +0000</pubDate>
+<category>note</category>
+<description>58 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=51081568</description>
+</item>
+<item>
+<title>‘The elite who are in control do not need to be human,’ says Anthropic engineer</title>
+<link>https://twitter.com/mgrczyk/status/2136614860826067238</link>
+<guid isPermaLink="false">frontierfeed:90ccf445367346b1</guid>
+<pubDate>Mon, 28 Dec 2026 03:56:36 +0000</pubDate>
+<category>note</category>
+<description>53 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=51081563</description>
+</item>
+<item>
 <title>Anthropic trying to hide submissions on HN wrt kill authority for Claude</title>
 <link>https://news.ycombinator.com/item?id=51080871</link>
 <guid isPermaLink="false">frontierfeed:4a42df80c76ca661</guid>
 <pubDate>Mon, 28 Dec 2026 02:37:09 +0000</pubDate>
 <category>note</category>
 <description>88 points, 20 comments. Discussion: https://news.ycombinator.com/item?id=51080871</description>
+</item>
+<item>
+<title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+<link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+<guid isPermaLink="false">frontierfeed:78cef45692c4c9c7</guid>
+<pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+<category>note</category>
+<description>1604 points, 453 comments. Discussion: https://news.ycombinator.com/item?id=51080837</description>
 </item>
 <item>
 <title>Anthropic Employee: Claude &#x27;Should Be Allowed to Kill in Some Circumstances&#x27;</title>
@@ -790,30 +814,6 @@
 <pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
 <category>note</category>
 <description>429 points, 305 comments. Discussion: https://news.ycombinator.com/item?id=50953345</description>
-</item>
-<item>
-<title>v2.9.0</title>
-<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0</link>
-<guid isPermaLink="false">frontierfeed:2388aa6d7bb5d4cf</guid>
-<pubDate>Fri, 18 Dec 2026 07:16:33 +0000</pubDate>
-<category>api</category>
-<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** | | `@modelcontextprotocol/server-mem…</description>
-</item>
-<item>
-<title>How T-Mobile uses Claude to reimagine the customer experience</title>
-<link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
-<guid isPermaLink="false">frontierfeed:1dc97d1bc7c9dec3</guid>
-<pubDate>Thu, 17 Dec 2026 22:51:25 +0000</pubDate>
-<category>note</category>
-<description>From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.</description>
-</item>
-<item>
-<title>How to evaluate new models: four best practices from six teams</title>
-<link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
-<guid isPermaLink="false">frontierfeed:f59888e1f0ab064b</guid>
-<pubDate>Thu, 17 Dec 2026 22:51:25 +0000</pubDate>
-<category>pricing</category>
-<description>Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.</description>
 </item>
 </channel>
 </rss>

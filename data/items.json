@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "source": "hackernews",
+      "published": "2026-12-28T03:57:44+00:00",
+      "body": "58 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=51081568",
+      "summary": "58 points, 50 comments. Discussion: https://news.ycombinator.com/item?id=51081568",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "6eb705ef60ee081b"
+    },
+    {
+      "title": "\u2018The elite who are in control do not need to be human,\u2019 says Anthropic engineer",
+      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "source": "hackernews",
+      "published": "2026-12-28T03:56:36+00:00",
+      "body": "53 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=51081563",
+      "summary": "53 points, 33 comments. Discussion: https://news.ycombinator.com/item?id=51081563",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "90ccf445367346b1"
+    },
+    {
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
       "url": "https://news.ycombinator.com/item?id=51080871",
       "source": "hackernews",
@@ -14,6 +44,21 @@
         "community"
       ],
       "uid": "4a42df80c76ca661"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "hackernews",
+      "published": "2026-12-28T02:32:15+00:00",
+      "body": "1604 points, 453 comments. Discussion: https://news.ycombinator.com/item?id=51080837",
+      "summary": "1604 points, 453 comments. Discussion: https://news.ycombinator.com/item?id=51080837",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "78cef45692c4c9c7"
     },
     {
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
@@ -4711,54 +4756,6 @@
         "opus"
       ],
       "uid": "67b820295c2def45"
-    },
-    {
-      "title": "Harness design for long-running application development",
-      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210940+00:00",
-      "body": "Harness design is key to performance at the frontier of agentic coding. Here's how we pushed Claude further in frontend design and long-running autonomous software engineering.",
-      "summary": "Harness design is key to performance at the frontier of agentic coding. Here's how we pushed Claude further in frontend design and long-running autonomous software engineering.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "d7af4282c26b2995"
-    },
-    {
-      "title": "How we built Claude Code auto mode: a safer way to skip permissions",
-      "url": "https://www.anthropic.com/research/claude-code-auto-mode",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210922+00:00",
-      "body": "Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here's what it catches, and what it misses.",
-      "summary": "Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here's what it catches, and what it misses.",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "e8109e646553a5b7"
-    },
-    {
-      "title": "Scaling Managed Agents: Decoupling the brain from the hands",
-      "url": "https://www.anthropic.com/research/managed-agents",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.210892+00:00",
-      "body": "Harnesses encode assumptions that go stale as models improve. Managed Agents\u2014our hosted service for long-horizon agent work\u2014is built around interfaces that stay stable as harnesses change.",
-      "summary": "Harnesses encode assumptions that go stale as models improve. Managed Agents\u2014our hosted service for long-horizon agent work\u2014is built around interfaces that stay stable as harnesses change.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "e0578653f5c4fca4"
     }
   ]
 }
