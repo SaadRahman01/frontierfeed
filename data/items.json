@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "hackernews",
+      "published": "2026-12-29T11:12:53+00:00",
+      "body": "170 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=51101985",
+      "summary": "170 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=51101985",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "26b9d575c90852f2"
+    },
+    {
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "source": "hackernews",
+      "published": "2026-12-29T07:17:37+00:00",
+      "body": "60 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=51100230",
+      "summary": "60 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=51100230",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f1e96b3d1b650edf"
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "hackernews",
+      "published": "2026-12-29T05:03:20+00:00",
+      "body": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=51099141",
+      "summary": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=51099141",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "975fe654c88e49fd"
+    },
+    {
       "title": "Fraude \u2013 Anthropic Wall of Shame",
       "url": "https://edison-land.github.io/fraude/?lang=en",
       "source": "hackernews",
@@ -149,6 +194,42 @@
         "community"
       ],
       "uid": "afd9b2ed1aa22550"
+    },
+    {
+      "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+      "url": "https://arxiv.org/abs/2612.43663v1",
+      "source": "arxiv",
+      "published": "2026-12-27T14:58:26+00:00",
+      "body": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost. Our reference comprises 55 voice conversations between adults seeking support and Amanda, a GPT-4o chatbot. We compare 22 model configurations from Google, Anthropic and OpenAI playing the patient in 88 scenarios, with GPT-4o following an equivalent therapist prompt. Because the human studies excluded participants who screened positive for active risk, we selected scenarios without assigned active risk. We compare language at two levels, using 802 individual human replies and the participants' words across all 55 conversations. We ask both how closely simulated replies resemble human examples and how well each model reproduces the range of human language. Claude Opus 4.6 ranks first at 1.85-1.97 times GPT-4o's patient cost per conversation. Claude Sonnet 5 ranks second and leads within our 1.5-times cost limit (0.87-0.92 times GPT-4o's cost). GPT-5.4 ranks third at a similar cost to GPT-4o (1.00-1.08 times), and GPT-6.1 Terra ranks fourth at about a quarter of the cost (0.23-0.25 times). GPT-4o itself produces the closest matches to individual human replies. Whether the same models can reproduce patient behaviour in high-risk conversations remains an open question.",
+      "summary": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost.",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "research",
+        "paper",
+        "opus",
+        "sonnet"
+      ],
+      "uid": "41896a7834e11d1b"
+    },
+    {
+      "title": "Tool Marks: Tracing Distilled Models Through Their Tool Calls",
+      "url": "https://arxiv.org/abs/2612.43650v1",
+      "source": "arxiv",
+      "published": "2026-12-27T14:45:40+00:00",
+      "body": "Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks. However, existing allegations rely on proprietary API traffic while closed models hide their chains of thought, making it difficult for third parties to verify such claims. We show that independent stylistic attribution is possible given released weights and public agentic tool calls, which stay visible and leave many equivalent ways to write a command. To isolate teachers' stylistic choices, we fine-tune students on tool calls of Anthropic and OpenAI teachers and upweight characters each student predicts better than other students. Adjusting for overall predictive skill, we call a suspect Claude-like or GPT-like if it predicts that company's weighted characters better than unrelated models do. Our test identifies the company of all 158 unseen students across four base models, flagging only one of 36 unrelated-model tests. Applied to open-weight models released after Claude Opus 4.7, it calls 60% of those from China-based labs Claude-like (18/30), against 13% from other labs (2/15). We find that many recent models from China-based labs are unusually good at specifically predicting Claude's stylistic choices in tool calls, beyond what their general skill would suggest. More broadly, our toolkit gives outsiders a reproducible starting point for auditing distillation claims.",
+      "summary": "Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks.",
+      "version": "",
+      "category": "research",
+      "impact": "info",
+      "tags": [
+        "research",
+        "paper",
+        "opus",
+        "skills"
+      ],
+      "uid": "b305f2fee0a3be31"
     },
     {
       "title": "Ask HN: What skills do you want to develop or improve in 2027?",
@@ -4673,85 +4754,6 @@
         "mcp"
       ],
       "uid": "2f7251dae7b40143"
-    },
-    {
-      "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-      "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-      "source": "hackernews",
-      "published": "2026-11-26T16:55:15+00:00",
-      "body": "53 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50657110",
-      "summary": "53 points, 44 comments. Discussion: https://news.ycombinator.com/item?id=50657110",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "6a309ed25e82e6c1"
-    },
-    {
-      "title": "Testers think they're hitting Claude Opus 5.6 through an Opus 5.5 Extra route",
-      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
-      "source": "hackernews",
-      "published": "2026-11-26T14:38:57+00:00",
-      "body": "43 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50655798",
-      "summary": "43 points, 15 comments. Discussion: https://news.ycombinator.com/item?id=50655798",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community",
-        "opus"
-      ],
-      "uid": "db8727a0b5e6ea11"
-    },
-    {
-      "title": "Effective harnesses for long-running agents",
-      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.211036+00:00",
-      "body": "We developed a two-fold solution to enable the Claude Agent SDK to work effectively across many context windows: an initializer agent that sets up the environment on the first run, and a coding agent that is tasked with making incremental progress in every session while leaving clear artifacts for the next session.",
-      "summary": "We developed a two-fold solution to enable the Claude Agent SDK to work effectively across many context windows: an initializer agent that sets up the environment on the first run, and a coding agent that is tasked with making incremental progress in every session while leaving c\u2026",
-      "version": "",
-      "category": "api",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "b5f900c211bf24ba"
-    },
-    {
-      "title": "Demystifying evals for AI agents",
-      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.211020+00:00",
-      "body": "Guidance on how to design more rigorous and useful evals for agents across a range of agent architectures and use cases in real-world deployment.",
-      "summary": "Guidance on how to design more rigorous and useful evals for agents across a range of agent architectures and use cases in real-world deployment.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "c43ad2d66b220c71"
-    },
-    {
-      "title": "Designing AI-resistant technical evaluations",
-      "url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
-      "source": "anthropic-engineering",
-      "published": "2026-11-26T00:27:33.211004+00:00",
-      "body": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
-      "summary": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "engineering"
-      ],
-      "uid": "e448c0186ac33d60"
     }
   ]
 }

@@ -9,6 +9,45 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:26b9d575c90852f2",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "170 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=51101985",
+      "content_text": "170 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=51101985",
+      "date_published": "2026-12-29T11:12:53+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:f1e96b3d1b650edf",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "summary": "60 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=51100230",
+      "content_text": "60 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=51100230",
+      "date_published": "2026-12-29T07:17:37+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:975fe654c88e49fd",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "summary": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=51099141",
+      "content_text": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=51099141",
+      "date_published": "2026-12-29T05:03:20+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:109f513aed2f7425",
       "url": "https://edison-land.github.io/fraude/?lang=en",
       "title": "Fraude – Anthropic Wall of Shame",
@@ -136,6 +175,38 @@
         "note",
         "info",
         "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:41896a7834e11d1b",
+      "url": "https://arxiv.org/abs/2612.43663v1",
+      "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+      "summary": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost.",
+      "content_text": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost.",
+      "date_published": "2026-12-27T14:58:26+00:00",
+      "tags": [
+        "research",
+        "info",
+        "research",
+        "paper",
+        "opus",
+        "sonnet"
+      ]
+    },
+    {
+      "id": "frontierfeed:b305f2fee0a3be31",
+      "url": "https://arxiv.org/abs/2612.43650v1",
+      "title": "Tool Marks: Tracing Distilled Models Through Their Tool Calls",
+      "summary": "Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks.",
+      "content_text": "Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks.",
+      "date_published": "2026-12-27T14:45:40+00:00",
+      "tags": [
+        "research",
+        "info",
+        "research",
+        "paper",
+        "opus",
+        "skills"
       ]
     },
     {
@@ -1304,79 +1375,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:02bb27370e098731",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822",
-      "content_text": "126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822",
-      "date_published": "2026-12-18T23:17:24+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:65443defcc729611",
-      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
-      "summary": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
-      "content_text": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
-      "date_published": "2026-12-18T21:12:04.159010+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:037f585dc9180b10",
-      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-      "title": "Seven security projects for defenders to start now",
-      "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
-      "content_text": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
-      "date_published": "2026-12-18T21:12:04.158965+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "product"
-      ]
-    },
-    {
-      "id": "frontierfeed:8c0ee5fb9839a53e",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
-      "title": "sdk-v1.23.0",
-      "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
-      "content_text": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
-      "date_published": "2026-12-18T18:43:18+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "mcp",
-        "skills"
-      ]
-    },
-    {
-      "id": "frontierfeed:3712752574848dda",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
-      "title": "v2.23.0",
-      "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
-      "content_text": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user's tagged request count to the analytics users report * **api:** add images in MCP too…",
-      "date_published": "2026-12-18T18:43:12+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
-        "mcp",
-        "skills"
       ]
     }
   ]

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 04:40:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 13:37:56 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,30 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Anthropic removes Claude feature that silently scanned your devices</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+<guid isPermaLink="false">frontierfeed:26b9d575c90852f2</guid>
+<pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
+<category>note</category>
+<description>170 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=51101985</description>
+</item>
+<item>
+<title>Ask HN: Did Anthropic succeed in their quest to become the most hated company?</title>
+<link>https://news.ycombinator.com/item?id=51100230</link>
+<guid isPermaLink="false">frontierfeed:f1e96b3d1b650edf</guid>
+<pubDate>Tue, 29 Dec 2026 07:17:37 +0000</pubDate>
+<category>note</category>
+<description>60 points, 34 comments. Discussion: https://news.ycombinator.com/item?id=51100230</description>
+</item>
+<item>
+<title>Anthropic under fire for hoovering up metadata on Claude users</title>
+<link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
+<guid isPermaLink="false">frontierfeed:975fe654c88e49fd</guid>
+<pubDate>Tue, 29 Dec 2026 05:03:20 +0000</pubDate>
+<category>note</category>
+<description>53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=51099141</description>
+</item>
 <item>
 <title>Fraude – Anthropic Wall of Shame</title>
 <link>https://edison-land.github.io/fraude/?lang=en</link>
@@ -94,6 +118,22 @@
 <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
 <category>note</category>
 <description>96 points, 62 comments. Discussion: https://news.ycombinator.com/item?id=51079241</description>
+</item>
+<item>
+<title>Who Plays the Patient? Benchmarking LLMs for Patient Simulation</title>
+<link>https://arxiv.org/abs/2612.43663v1</link>
+<guid isPermaLink="false">frontierfeed:41896a7834e11d1b</guid>
+<pubDate>Sun, 27 Dec 2026 14:58:26 +0000</pubDate>
+<category>research</category>
+<description>Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost.</description>
+</item>
+<item>
+<title>Tool Marks: Tracing Distilled Models Through Their Tool Calls</title>
+<link>https://arxiv.org/abs/2612.43650v1</link>
+<guid isPermaLink="false">frontierfeed:b305f2fee0a3be31</guid>
+<pubDate>Sun, 27 Dec 2026 14:45:40 +0000</pubDate>
+<category>research</category>
+<description>Policymakers and frontier labs are increasingly working to prevent illicit distillation, citing missing safeguards, intellectual property, and geopolitical risks.</description>
 </item>
 <item>
 <title>Ask HN: What skills do you want to develop or improve in 2027?</title>
@@ -774,46 +814,6 @@
 <pubDate>Sat, 19 Dec 2026 03:07:18 +0000</pubDate>
 <category>note</category>
 <description>133 points, 37 comments. Discussion: https://news.ycombinator.com/item?id=50960937</description>
-</item>
-<item>
-<title>Three bugs in Anthropic&#x27;s verified Rattle parser</title>
-<link>https://modulovalue.com/blog/bugs-in-a-verified-parser/</link>
-<guid isPermaLink="false">frontierfeed:02bb27370e098731</guid>
-<pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
-<category>note</category>
-<description>126 points, 17 comments. Discussion: https://news.ycombinator.com/item?id=50958822</description>
-</item>
-<item>
-<title>Salesforce’s Meir Amiel on why safeguards belong in architecture</title>
-<link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
-<guid isPermaLink="false">frontierfeed:65443defcc729611</guid>
-<pubDate>Fri, 18 Dec 2026 21:12:04 +0000</pubDate>
-<category>note</category>
-<description>Salesforce&#x27;s Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.</description>
-</item>
-<item>
-<title>Seven security projects for defenders to start now</title>
-<link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
-<guid isPermaLink="false">frontierfeed:037f585dc9180b10</guid>
-<pubDate>Fri, 18 Dec 2026 21:12:04 +0000</pubDate>
-<category>note</category>
-<description>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.</description>
-</item>
-<item>
-<title>[breaking] sdk-v1.23.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0</link>
-<guid isPermaLink="false">frontierfeed:8c0ee5fb9839a53e</guid>
-<pubDate>Fri, 18 Dec 2026 18:43:18 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user&#x27;s tagged request count to the analytics users report * **api:** add images in MCP too…</description>
-</item>
-<item>
-<title>[breaking] v2.23.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0</link>
-<guid isPermaLink="false">frontierfeed:3712752574848dda</guid>
-<pubDate>Fri, 18 Dec 2026 18:43:12 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api:** add each user&#x27;s tagged request count to the analytics users report * **api:** add images in MCP too…</description>
 </item>
 </channel>
 </rss>
