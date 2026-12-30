@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-30T17:43:19.665405+00:00",
+  "generated": "2026-12-30T23:41:51.814249+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hackernews",
+      "published": "2026-12-30T18:09:34+00:00",
+      "body": "409 points, 352 comments. Discussion: https://news.ycombinator.com/item?id=51121955",
+      "summary": "409 points, 352 comments. Discussion: https://news.ycombinator.com/item?id=51121955",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "6dfa558b0455e60b"
+    },
     {
       "title": "Anthropic is building a program to get right wing medias on board",
       "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
@@ -18,6 +33,21 @@
         "community"
       ],
       "uid": "fe643d5721e9d5df"
+    },
+    {
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "source": "hackernews",
+      "published": "2026-12-30T05:54:05+00:00",
+      "body": "41 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=51114987",
+      "summary": "41 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=51114987",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "ff9467d2a6ff247c"
     },
     {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -4725,37 +4755,6 @@
         "community"
       ],
       "uid": "5312215ba1631717"
-    },
-    {
-      "title": "@anthropic-ai/claude-code 2.1.333 published",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.333",
-      "source": "npm:@anthropic-ai/claude-code",
-      "published": "2026-11-30T19:04:51.467000+00:00",
-      "body": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
-      "summary": "Version 2.1.333 of @anthropic-ai/claude-code was published to the npm registry.",
-      "version": "2.1.333",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "npm"
-      ],
-      "uid": "c57efd2e60a2f16a"
-    },
-    {
-      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "source": "hackernews",
-      "published": "2026-11-30T18:46:45+00:00",
-      "body": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
-      "summary": "53 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50704044",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "2df80141eaf9e206"
     }
   ]
 }

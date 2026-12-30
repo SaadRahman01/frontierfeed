@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:43:19 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:41:51 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -16,12 +16,28 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
 <item>
+<title>SpaceX used Anthropic AI to train Grok</title>
+<link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+<guid isPermaLink="false">frontierfeed:6dfa558b0455e60b</guid>
+<pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
+<category>note</category>
+<description>409 points, 352 comments. Discussion: https://news.ycombinator.com/item?id=51121955</description>
+</item>
+<item>
 <title>Anthropic is building a program to get right wing medias on board</title>
 <link>https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/</link>
 <guid isPermaLink="false">frontierfeed:fe643d5721e9d5df</guid>
 <pubDate>Wed, 30 Dec 2026 15:05:26 +0000</pubDate>
 <category>note</category>
 <description>48 points, 23 comments. Discussion: https://news.ycombinator.com/item?id=51119693</description>
+</item>
+<item>
+<title>Anthropic refused $100k refund to AI researcher</title>
+<link>https://twitter.com/VictorTaelin/status/2138069426578805175</link>
+<guid isPermaLink="false">frontierfeed:ff9467d2a6ff247c</guid>
+<pubDate>Wed, 30 Dec 2026 05:54:05 +0000</pubDate>
+<category>note</category>
+<description>41 points, 3 comments. Discussion: https://news.ycombinator.com/item?id=51114987</description>
 </item>
 <item>
 <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
@@ -798,22 +814,6 @@
 <pubDate>Mon, 21 Dec 2026 03:09:08 +0000</pubDate>
 <category>note</category>
 <description>264 points, 89 comments. Discussion: https://news.ycombinator.com/item?id=50984921</description>
-</item>
-<item>
-<title>Anthropic to block Claude from being used to pretrain new AI models</title>
-<link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-<guid isPermaLink="false">frontierfeed:13058413c10d40e9</guid>
-<pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
-<category>note</category>
-<description>543 points, 117 comments. Discussion: https://news.ycombinator.com/item?id=50984048</description>
-</item>
-<item>
-<title>Anthropic&#x27;s developer backlash has officially broken a GitHub record</title>
-<link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
-<guid isPermaLink="false">frontierfeed:9d62e55fd2d5b651</guid>
-<pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
-<category>note</category>
-<description>105 points, 61 comments. Discussion: https://news.ycombinator.com/item?id=50983734</description>
 </item>
 </channel>
 </rss>
