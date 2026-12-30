@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 01:57:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:26:39 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
+<link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
+<guid isPermaLink="false">frontierfeed:0c4dcc5d4be4864f</guid>
+<pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
+<category>model-release</category>
+<description>418 points, 182 comments. Discussion: https://news.ycombinator.com/item?id=51114459</description>
+</item>
+<item>
+<title>Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit</title>
+<link>https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/</link>
+<guid isPermaLink="false">frontierfeed:34d73718260875cd</guid>
+<pubDate>Tue, 29 Dec 2026 22:54:00 +0000</pubDate>
+<category>note</category>
+<description>44 points, 7 comments. Discussion: https://news.ycombinator.com/item?id=51111464</description>
+</item>
 <item>
 <title>AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic</title>
 <link>https://news.ycombinator.com/item?id=51109643</link>
@@ -798,22 +814,6 @@
 <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
 <category>note</category>
 <description>556 points, 205 comments. Discussion: https://news.ycombinator.com/item?id=50983657</description>
-</item>
-<item>
-<title>Goodbye, Anthropic</title>
-<link>https://verne.sh/goodbye-anthropic/</link>
-<guid isPermaLink="false">frontierfeed:7146f5648eff212e</guid>
-<pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
-<category>note</category>
-<description>1289 points, 626 comments. Discussion: https://news.ycombinator.com/item?id=50983207</description>
-</item>
-<item>
-<title>Please consider making Rattle private</title>
-<link>https://github.com/anthropics/rattle/issues/1307</link>
-<guid isPermaLink="false">frontierfeed:e9e92312315728f9</guid>
-<pubDate>Sun, 20 Dec 2026 17:55:52 +0000</pubDate>
-<category>note</category>
-<description>48 points, 10 comments. Discussion: https://news.ycombinator.com/item?id=50979555</description>
 </item>
 </channel>
 </rss>
