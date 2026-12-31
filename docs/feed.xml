@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 15:22:14 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:54:04 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Every new Democrat in the House has campaign money from people at Anthropic</title>
+<link>https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</link>
+<guid isPermaLink="false">frontierfeed:1347bc8e35a7ad66</guid>
+<pubDate>Thu, 31 Dec 2026 19:00:34 +0000</pubDate>
+<category>note</category>
+<description>281 points, 163 comments. Discussion: https://news.ycombinator.com/item?id=51137223</description>
+</item>
+<item>
+<title>OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
+<link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</link>
+<guid isPermaLink="false">frontierfeed:4836330d65120883</guid>
+<pubDate>Thu, 31 Dec 2026 15:09:24 +0000</pubDate>
+<category>note</category>
+<description>242 points, 241 comments. Discussion: https://news.ycombinator.com/item?id=51133791</description>
+</item>
 <item>
 <title>Anthropic Claude Desktop Privacy Class Action</title>
 <link>https://www.hallattorneys.com/anthropic</link>
@@ -798,22 +814,6 @@
 <pubDate>Mon, 21 Dec 2026 19:06:51 +0000</pubDate>
 <category>note</category>
 <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
-</item>
-<item>
-<title>Signals and Limits of Black-Box Text Watermark Detection</title>
-<link>https://arxiv.org/abs/2612.35509v1</link>
-<guid isPermaLink="false">frontierfeed:6688ba41965da6a0</guid>
-<pubDate>Mon, 21 Dec 2026 18:58:36 +0000</pubDate>
-<category>research</category>
-<description>Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.</description>
-</item>
-<item>
-<title>@anthropic-ai/claude-code 2.1.354 published</title>
-<link>https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354</link>
-<guid isPermaLink="false">frontierfeed:9e0187a3400f72a9</guid>
-<pubDate>Mon, 21 Dec 2026 18:16:34 +0000</pubDate>
-<category>claude-code</category>
-<description>Version 2.1.354 of @anthropic-ai/claude-code was published to the npm registry.</description>
 </item>
 </channel>
 </rss>

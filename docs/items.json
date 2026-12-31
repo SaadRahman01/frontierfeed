@@ -1,9 +1,39 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-31T15:22:14.642758+00:00",
+  "generated": "2026-12-31T21:54:04.842193+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "source": "hackernews",
+      "published": "2026-12-31T19:00:34+00:00",
+      "body": "281 points, 163 comments. Discussion: https://news.ycombinator.com/item?id=51137223",
+      "summary": "281 points, 163 comments. Discussion: https://news.ycombinator.com/item?id=51137223",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "1347bc8e35a7ad66"
+    },
+    {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "hackernews",
+      "published": "2026-12-31T15:09:24+00:00",
+      "body": "242 points, 241 comments. Discussion: https://news.ycombinator.com/item?id=51133791",
+      "summary": "242 points, 241 comments. Discussion: https://news.ycombinator.com/item?id=51133791",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "4836330d65120883"
+    },
     {
       "title": "Anthropic Claude Desktop Privacy Class Action",
       "url": "https://www.hallattorneys.com/anthropic",
@@ -4715,40 +4745,6 @@
         "claude-code-action"
       ],
       "uid": "4f0feaf1d138035a"
-    },
-    {
-      "title": "bedrock-sdk-v1.1.4",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-30T19:30:42+00:00",
-      "body": "### Bug Fixes\n\n* **bedrock:** refuse the Admin API with a clear error\n\n  `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
-      "summary": "### Bug Fixes * **bedrock:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
-      "version": "bedrock-sdk-v1.1.4",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise"
-      ],
-      "uid": "e3672b50fc3f0f9a"
-    },
-    {
-      "title": "vertex-sdk-v1.1.4",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-30T19:30:38+00:00",
-      "body": "### Bug Fixes\n\n* **vertex:** refuse the Admin API with a clear error\n\n  `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
-      "summary": "### Bug Fixes * **vertex:** refuse the Admin API with a clear error `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
-      "version": "ertex-sdk-v1.1.4",
-      "category": "api",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "enterprise"
-      ],
-      "uid": "31644a260bbc1e10"
     }
   ]
 }

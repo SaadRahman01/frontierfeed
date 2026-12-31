@@ -9,6 +9,32 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:1347bc8e35a7ad66",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "summary": "281 points, 163 comments. Discussion: https://news.ycombinator.com/item?id=51137223",
+      "content_text": "281 points, 163 comments. Discussion: https://news.ycombinator.com/item?id=51137223",
+      "date_published": "2026-12-31T19:00:34+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:4836330d65120883",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "summary": "242 points, 241 comments. Discussion: https://news.ycombinator.com/item?id=51133791",
+      "content_text": "242 points, 241 comments. Discussion: https://news.ycombinator.com/item?id=51133791",
+      "date_published": "2026-12-31T15:09:24+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:8c99e1658be3c874",
       "url": "https://www.hallattorneys.com/anthropic",
       "title": "Anthropic Claude Desktop Privacy Class Action",
@@ -1344,35 +1370,6 @@
         "info",
         "official",
         "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:6688ba41965da6a0",
-      "url": "https://arxiv.org/abs/2612.35509v1",
-      "title": "Signals and Limits of Black-Box Text Watermark Detection",
-      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.",
-      "content_text": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone.",
-      "date_published": "2026-12-21T18:58:36+00:00",
-      "tags": [
-        "research",
-        "feature",
-        "research",
-        "paper",
-        "haiku"
-      ]
-    },
-    {
-      "id": "frontierfeed:9e0187a3400f72a9",
-      "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354",
-      "title": "@anthropic-ai/claude-code 2.1.354 published",
-      "summary": "Version 2.1.354 of @anthropic-ai/claude-code was published to the npm registry.",
-      "content_text": "Version 2.1.354 of @anthropic-ai/claude-code was published to the npm registry.",
-      "date_published": "2026-12-21T18:16:34.665000+00:00",
-      "tags": [
-        "claude-code",
-        "fix",
-        "release",
-        "npm"
       ]
     }
   ]
