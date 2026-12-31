@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2026-12-31T06:37:12.287853+00:00",
+  "generated": "2026-12-31T15:22:14.642758+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "source": "hackernews",
+      "published": "2026-12-31T06:05:19+00:00",
+      "body": "60 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=51129192",
+      "summary": "60 points, 4 comments. Discussion: https://news.ycombinator.com/item?id=51129192",
+      "version": "",
+      "category": "policy",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "8c99e1658be3c874"
+    },
     {
       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
       "url": "https://www.hallattorneys.com/dockets/anthropic",
@@ -4734,24 +4749,6 @@
         "enterprise"
       ],
       "uid": "31644a260bbc1e10"
-    },
-    {
-      "title": "sdk-v1.15.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-11-30T19:30:35+00:00",
-      "body": "### Features\n\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n\n\n### Chores\n\n* **api:** remove retired Claude Sonnet 4.5 models\n* **docs:** clarify which speed needs the fast mode beta header\n* **docs:** explain the compliance review policy category values",
-      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_cleared error code to workspace updates ### Chores * **api:** remove retired Claude Sonnet 4.5 models * **d\u2026",
-      "version": "sdk-v1.15.0",
-      "category": "deprecation",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "sonnet",
-        "enterprise"
-      ],
-      "uid": "b98d0e2c324bc6fc"
     }
   ]
 }
