@@ -1,6 +1,68 @@
 {
   "items": [
     {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "hackernews",
+      "published": "2026-12-31T23:58:38+00:00",
+      "body": "76 points, 91 comments. Discussion: https://news.ycombinator.com/item?id=51140488",
+      "summary": "76 points, 91 comments. Discussion: https://news.ycombinator.com/item?id=51140488",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "dfc424fa9edaac4b"
+    },
+    {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "hackernews",
+      "published": "2026-12-31T22:33:02+00:00",
+      "body": "302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "summary": "302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "1e3702d3f84c0a1c"
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "hackernews",
+      "published": "2026-12-31T22:05:00+00:00",
+      "body": "160 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=51139409",
+      "summary": "160 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=51139409",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "f80a3871b45a9f62"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "hackernews",
+      "published": "2026-12-31T21:12:35+00:00",
+      "body": "351 points, 137 comments. Discussion: https://news.ycombinator.com/item?id=51138850",
+      "summary": "351 points, 137 comments. Discussion: https://news.ycombinator.com/item?id=51138850",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "b4152a7bfae8cde2"
+    },
+    {
       "title": "Every new Democrat in the House has campaign money from people at Anthropic",
       "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "source": "hackernews",
@@ -4680,67 +4742,6 @@
         "enterprise"
       ],
       "uid": "8140025b6e496e42"
-    },
-    {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "source": "hackernews",
-      "published": "2026-11-30T23:00:42+00:00",
-      "body": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
-      "summary": "172 points, 69 comments. Discussion: https://news.ycombinator.com/item?id=50707904",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "44a1e6748a4f52d7"
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "source": "hackernews",
-      "published": "2026-11-30T22:55:32+00:00",
-      "body": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "summary": "323 points, 211 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "fbd6d36568c4708e"
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "source": "hackernews",
-      "published": "2026-11-30T22:55:32+00:00",
-      "body": "793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "summary": "793 points, 435 comments. Discussion: https://news.ycombinator.com/item?id=50707834",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "f229180f3d80a9b1"
-    },
-    {
-      "title": "v1.0.291",
-      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291",
-      "source": "github:anthropics/claude-code-action",
-      "published": "2026-11-30T22:33:25+00:00",
-      "body": "<!-- Release notes generated using configuration in .github/release.yml at v1.0.291 -->\n\n\n\n**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291\n",
-      "summary": "**Full Changelog**: https://github.com/anthropics/claude-code-action/compare/v1.0.290...v1.0.291",
-      "version": "1.0.291",
-      "category": "claude-code",
-      "impact": "fix",
-      "tags": [
-        "release",
-        "claude-code-action"
-      ],
-      "uid": "4f0feaf1d138035a"
     }
   ]
 }

@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 21:54:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 02:47:47 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,38 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Ask HN: What explains Anthropic&#x27;s recent string of unpopular decisions?</title>
+<link>https://news.ycombinator.com/item?id=51140488</link>
+<guid isPermaLink="false">frontierfeed:dfc424fa9edaac4b</guid>
+<pubDate>Thu, 31 Dec 2026 23:58:38 +0000</pubDate>
+<category>note</category>
+<description>76 points, 91 comments. Discussion: https://news.ycombinator.com/item?id=51140488</description>
+</item>
+<item>
+<title>Tattle HN: Opus 5.5 is aggressivly checking licenses</title>
+<link>https://news.ycombinator.com/item?id=51139671</link>
+<guid isPermaLink="false">frontierfeed:1e3702d3f84c0a1c</guid>
+<pubDate>Thu, 31 Dec 2026 22:33:02 +0000</pubDate>
+<category>note</category>
+<description>302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671</description>
+</item>
+<item>
+<title>Ask HN: Good Alternatives to Claude?</title>
+<link>https://news.ycombinator.com/item?id=51139409</link>
+<guid isPermaLink="false">frontierfeed:f80a3871b45a9f62</guid>
+<pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
+<category>note</category>
+<description>160 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=51139409</description>
+</item>
+<item>
+<title>Opus 5.6 refuses to engage in jokes about Anthropic or Dario</title>
+<link>https://twitter.com/thdxr/status/2138493207973376212</link>
+<guid isPermaLink="false">frontierfeed:b4152a7bfae8cde2</guid>
+<pubDate>Thu, 31 Dec 2026 21:12:35 +0000</pubDate>
+<category>note</category>
+<description>351 points, 137 comments. Discussion: https://news.ycombinator.com/item?id=51138850</description>
+</item>
 <item>
 <title>Every new Democrat in the House has campaign money from people at Anthropic</title>
 <link>https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</link>
@@ -782,38 +814,6 @@
 <pubDate>Mon, 21 Dec 2026 19:31:50 +0000</pubDate>
 <category>api</category>
 <description>### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients</description>
-</item>
-<item>
-<title>[breaking] sdk-v1.24.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0</link>
-<guid isPermaLink="false">frontierfeed:938fc16108173c1b</guid>
-<pubDate>Mon, 21 Dec 2026 19:31:46 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…</description>
-</item>
-<item>
-<title>[breaking] v2.24.0</title>
-<link>https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0</link>
-<guid isPermaLink="false">frontierfeed:bd55638362355ed7</guid>
-<pubDate>Mon, 21 Dec 2026 19:31:37 +0000</pubDate>
-<category>deprecation</category>
-<description>### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…</description>
-</item>
-<item>
-<title>Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</title>
-<link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link>
-<guid isPermaLink="false">frontierfeed:14db78cfc3060669</guid>
-<pubDate>Mon, 21 Dec 2026 19:20:53 +0000</pubDate>
-<category>model-release</category>
-<description>175 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50995436</description>
-</item>
-<item>
-<title>Updating Claude’s constitution</title>
-<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-<guid isPermaLink="false">frontierfeed:fc91d00fde541fa0</guid>
-<pubDate>Mon, 21 Dec 2026 19:06:51 +0000</pubDate>
-<category>note</category>
-<description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
 </item>
 </channel>
 </rss>

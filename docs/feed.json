@@ -9,6 +9,60 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:dfc424fa9edaac4b",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "summary": "76 points, 91 comments. Discussion: https://news.ycombinator.com/item?id=51140488",
+      "content_text": "76 points, 91 comments. Discussion: https://news.ycombinator.com/item?id=51140488",
+      "date_published": "2026-12-31T23:58:38+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:1e3702d3f84c0a1c",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "summary": "302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "content_text": "302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "date_published": "2026-12-31T22:33:02+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community",
+        "opus"
+      ]
+    },
+    {
+      "id": "frontierfeed:f80a3871b45a9f62",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "summary": "160 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=51139409",
+      "content_text": "160 points, 116 comments. Discussion: https://news.ycombinator.com/item?id=51139409",
+      "date_published": "2026-12-31T22:05:00+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:b4152a7bfae8cde2",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "summary": "351 points, 137 comments. Discussion: https://news.ycombinator.com/item?id=51138850",
+      "content_text": "351 points, 137 comments. Discussion: https://news.ycombinator.com/item?id=51138850",
+      "date_published": "2026-12-31T21:12:35+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community",
+        "opus"
+      ]
+    },
+    {
       "id": "frontierfeed:1347bc8e35a7ad66",
       "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "title": "Every new Democrat in the House has campaign money from people at Anthropic",
@@ -1307,69 +1361,6 @@
         "fix",
         "release",
         "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:938fc16108173c1b",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
-      "title": "sdk-v1.24.0",
-      "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…",
-      "content_text": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…",
-      "date_published": "2026-12-21T19:31:46+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-typescript",
-        "opus",
-        "sonnet",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:bd55638362355ed7",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
-      "title": "v2.24.0",
-      "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…",
-      "content_text": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to more delete responses and deprecate `id` * **api:** add support for Academy enrollments * **api:** add…",
-      "date_published": "2026-12-21T19:31:37+00:00",
-      "tags": [
-        "deprecation",
-        "breaking",
-        "release",
-        "anthropic-sdk-python",
-        "opus",
-        "sonnet",
-        "enterprise"
-      ]
-    },
-    {
-      "id": "frontierfeed:14db78cfc3060669",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "summary": "175 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50995436",
-      "content_text": "175 points, 1 comments. Discussion: https://news.ycombinator.com/item?id=50995436",
-      "date_published": "2026-12-21T19:20:53+00:00",
-      "tags": [
-        "model-release",
-        "feature",
-        "community",
-        "opus",
-        "sonnet"
-      ]
-    },
-    {
-      "id": "frontierfeed:fc91d00fde541fa0",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "title": "Updating Claude’s constitution",
-      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "content_text": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "date_published": "2026-12-21T19:06:51.947372+00:00",
-      "tags": [
-        "note",
-        "info",
-        "official",
-        "news"
       ]
     }
   ]
