@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 02:47:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:16:24 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,22 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Tell HN: Today I have some hope about programming</title>
+<link>https://news.ycombinator.com/item?id=51142125</link>
+<guid isPermaLink="false">frontierfeed:c5ed99d24b6b7455</guid>
+<pubDate>Fri, 01 Jan 2027 02:45:08 +0000</pubDate>
+<category>note</category>
+<description>131 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51142125</description>
+</item>
+<item>
+<title>Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks</title>
+<link>https://pathguided.com/reports/workhorses</link>
+<guid isPermaLink="false">frontierfeed:f9239083328c2c03</guid>
+<pubDate>Fri, 01 Jan 2027 02:27:19 +0000</pubDate>
+<category>pricing</category>
+<description>63 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=51141956</description>
+</item>
 <item>
 <title>Ask HN: What explains Anthropic&#x27;s recent string of unpopular decisions?</title>
 <link>https://news.ycombinator.com/item?id=51140488</link>
@@ -30,6 +46,14 @@
 <pubDate>Thu, 31 Dec 2026 22:33:02 +0000</pubDate>
 <category>note</category>
 <description>302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671</description>
+</item>
+<item>
+<title>Tell HN: Opus 5.5 is aggressively checking licenses</title>
+<link>https://news.ycombinator.com/item?id=51139671</link>
+<guid isPermaLink="false">frontierfeed:0a2631e3dcbca8a2</guid>
+<pubDate>Thu, 31 Dec 2026 22:33:02 +0000</pubDate>
+<category>note</category>
+<description>657 points, 472 comments. Discussion: https://news.ycombinator.com/item?id=51139671</description>
 </item>
 <item>
 <title>Ask HN: Good Alternatives to Claude?</title>
@@ -790,30 +814,6 @@
 <pubDate>Mon, 21 Dec 2026 20:35:49 +0000</pubDate>
 <category>note</category>
 <description>43 points, 2 comments. Discussion: https://news.ycombinator.com/item?id=50996897</description>
-</item>
-<item>
-<title>Opus 5.6 and Sonnet 5.6</title>
-<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-<guid isPermaLink="false">frontierfeed:841f3208ac6ecd57</guid>
-<pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
-<category>note</category>
-<description>971 points, 1135 comments. Discussion: https://news.ycombinator.com/item?id=50995718</description>
-</item>
-<item>
-<title>aws-sdk-v1.2.3</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3</link>
-<guid isPermaLink="false">frontierfeed:d94b7c3ffe314511</guid>
-<pubDate>Mon, 21 Dec 2026 19:31:54 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients</description>
-</item>
-<item>
-<title>bedrock-sdk-v1.4.1</title>
-<link>https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1</link>
-<guid isPermaLink="false">frontierfeed:4dadf23f1bb7a01b</guid>
-<pubDate>Mon, 21 Dec 2026 19:31:50 +0000</pubDate>
-<category>api</category>
-<description>### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients</description>
 </item>
 </channel>
 </rss>

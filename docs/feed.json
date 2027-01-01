@@ -9,6 +9,33 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:c5ed99d24b6b7455",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "title": "Tell HN: Today I have some hope about programming",
+      "summary": "131 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51142125",
+      "content_text": "131 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51142125",
+      "date_published": "2027-01-01T02:45:08+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:f9239083328c2c03",
+      "url": "https://pathguided.com/reports/workhorses",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "summary": "63 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=51141956",
+      "content_text": "63 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=51141956",
+      "date_published": "2027-01-01T02:27:19+00:00",
+      "tags": [
+        "pricing",
+        "info",
+        "community",
+        "opus"
+      ]
+    },
+    {
       "id": "frontierfeed:dfc424fa9edaac4b",
       "url": "https://news.ycombinator.com/item?id=51140488",
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
@@ -27,6 +54,20 @@
       "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
       "summary": "302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
       "content_text": "302 points, 217 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "date_published": "2026-12-31T22:33:02+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community",
+        "opus"
+      ]
+    },
+    {
+      "id": "frontierfeed:0a2631e3dcbca8a2",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "summary": "657 points, 472 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "content_text": "657 points, 472 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
       "date_published": "2026-12-31T22:33:02+00:00",
       "tags": [
         "note",
@@ -1318,49 +1359,6 @@
         "note",
         "info",
         "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:841f3208ac6ecd57",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "summary": "971 points, 1135 comments. Discussion: https://news.ycombinator.com/item?id=50995718",
-      "content_text": "971 points, 1135 comments. Discussion: https://news.ycombinator.com/item?id=50995718",
-      "date_published": "2026-12-21T19:36:02+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community",
-        "opus",
-        "sonnet"
-      ]
-    },
-    {
-      "id": "frontierfeed:d94b7c3ffe314511",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
-      "title": "aws-sdk-v1.2.3",
-      "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients",
-      "content_text": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients",
-      "date_published": "2026-12-21T19:31:54+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
-      ]
-    },
-    {
-      "id": "frontierfeed:4dadf23f1bb7a01b",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
-      "title": "bedrock-sdk-v1.4.1",
-      "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients",
-      "content_text": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients",
-      "date_published": "2026-12-21T19:31:50+00:00",
-      "tags": [
-        "api",
-        "fix",
-        "release",
-        "anthropic-sdk-typescript"
       ]
     }
   ]

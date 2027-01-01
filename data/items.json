@@ -1,6 +1,37 @@
 {
   "items": [
     {
+      "title": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "source": "hackernews",
+      "published": "2027-01-01T02:45:08+00:00",
+      "body": "131 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51142125",
+      "summary": "131 points, 59 comments. Discussion: https://news.ycombinator.com/item?id=51142125",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "c5ed99d24b6b7455"
+    },
+    {
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "source": "hackernews",
+      "published": "2027-01-01T02:27:19+00:00",
+      "body": "63 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=51141956",
+      "summary": "63 points, 6 comments. Discussion: https://news.ycombinator.com/item?id=51141956",
+      "version": "",
+      "category": "pricing",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "f9239083328c2c03"
+    },
+    {
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
       "url": "https://news.ycombinator.com/item?id=51140488",
       "source": "hackernews",
@@ -30,6 +61,22 @@
         "opus"
       ],
       "uid": "1e3702d3f84c0a1c"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "hackernews",
+      "published": "2026-12-31T22:33:02+00:00",
+      "body": "657 points, 472 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "summary": "657 points, 472 comments. Discussion: https://news.ycombinator.com/item?id=51139671",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community",
+        "opus"
+      ],
+      "uid": "0a2631e3dcbca8a2"
     },
     {
       "title": "Ask HN: Good Alternatives to Claude?",
@@ -4692,56 +4739,6 @@
         "community"
       ],
       "uid": "e1c995752ef476d9"
-    },
-    {
-      "title": "From one Claude Code session to a team of agents",
-      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
-      "source": "hackernews",
-      "published": "2026-12-01T02:30:07+00:00",
-      "body": "59 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=50710011",
-      "summary": "59 points, 22 comments. Discussion: https://news.ycombinator.com/item?id=50710011",
-      "version": "",
-      "category": "claude-code",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "97ae3fe3242b884e"
-    },
-    {
-      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "source": "claude-blog",
-      "published": "2026-12-01T02:22:56.006203+00:00",
-      "body": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "official",
-        "product",
-        "opus",
-        "sonnet"
-      ],
-      "uid": "29f3838dda7bf28d"
-    },
-    {
-      "title": "Claude projects are now in beta on Team and Enterprise plans",
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-      "source": "claude-blog",
-      "published": "2026-12-01T02:22:56.006169+00:00",
-      "body": "Start one conversation, and Claude runs the work in parallel threads.",
-      "summary": "Start one conversation, and Claude runs the work in parallel threads.",
-      "version": "",
-      "category": "note",
-      "impact": "feature",
-      "tags": [
-        "official",
-        "product",
-        "enterprise"
-      ],
-      "uid": "8140025b6e496e42"
     }
   ]
 }
