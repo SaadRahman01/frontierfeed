@@ -1,9 +1,42 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2027-01-01T18:55:39.391248+00:00",
+  "generated": "2027-01-02T00:46:24.765410+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "v2.11.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+      "source": "github:modelcontextprotocol/servers",
+      "published": "2027-01-01T21:21:39+00:00",
+      "body": "## Packages\r\n\r\n| Package | Version | Registry | In this release |\r\n| --- | --- | --- | --- |\r\n| `@modelcontextprotocol/server-everything` | `2.5.1` | npm | unchanged |\r\n| `@modelcontextprotocol/server-filesystem` | `3.0.0` | npm | **published** |\r\n| `@modelcontextprotocol/server-memory` | `2.2.5` | npm | **published** |\r\n| `@modelcontextprotocol/server-sequential-thinking` | `2.2.2` | npm | unchanged |\r\n| `mcp-server-fetch` | `2027.1.1` | PyPI | **published** |\r\n| `mcp-server-git` | `2027.1.1` | PyPI | **published** |\r\n| `mcp-server-time` | `2026.12.25` | PyPI | unchanged |\r\n\r\nRelease ledger: [v2/chore/6080-release-v2.11.0](https://claude.ai/artifact/XcQYPgE5J4KsSpkVMNjM2W)\r\n\r\n## Security fixes\r\n\r\nv2.11.0 fixes one vulnerability in `mcp-server-git` and one in `mcp-server-fetch`. Upgrade both to 2027.1.1.\r\n\r\n| Package | Affected | Fixed in |\r\n| --- | --- | --- |\r\n| `mcp-server-git` | through 2026.12.25 | 2027.1.1 |\r\n| `mcp-server-fetch` | through 2026.12.25 | 2027.1.1 |\r\n\r\n### `mcp-server-git` 2027.1.1\r\n\r\n* **Error messages no longer return a credential in a remote-helper address that Git puts together itself.** This completes [GHSA-wmqp-mjqx-wrvr](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr) from v2.10.0. An error from a failed fetch in a partial clone could still quote a token when an `insteadOf` rule built the remote's `http::\u2026` address, or when the remote was defined in a `.git/remotes` or `.git/branches` file. The server now looks up every address a remote can resolve to, and withholds each one that could hold a credential ([GHSA-767g-jfjh-q6cm](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-767g-jfjh-q6cm))\r\n\r\n### `mcp-server-fetch` 2027.1.1\r\n\r\n* **A Windows spelling of a path no longer gets past `robots.txt`.** A site on Windows can serve a disallowed page under another spelling, such as `/private./page` or `/private.txt::$DATA`, and the check did not recognize it. Trailing dots and spaces and the default NTFS stream suffix are now dropped before the rules are matched, and short names such as `/PRIVAT~1` are checked against the names they could stand for. Rules are also matched ignoring case, so `Disallow: /private` now refuses `/Private` too. The check can therefore refuse some pages that the rules allow. It applies only to fetches the model starts ([GHSA-787h-3pcj-2q7j](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-787h-3pcj-2q7j))\r\n\r\n## @modelcontextprotocol/server-filesystem 3.0.0\r\n\r\n### Breaking changes\r\n\r\n* **Every tool refuses an argument it does not declare** (#6045). Such an argument used to be ignored, so `edit_file` with `dry_run: true` in place of `dryRun: true` really edited the file. A client that sends extra arguments must stop sending them.\r\n* **The server does not start with an option it does not know** (#6068). A mistyped `--readonly` used to be skipped with a warning, and the server started writable. To allow a directory whose name starts with a dash, give it after `--` or as a path, such as `./--name`.\r\n\r\n### What's Changed\r\n\r\n* docs(security): filesystem promises where it works, not what it costs by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6039\r\n* fix(filesystem): bound read_media_file and file resources by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6036\r\n* fix(filesystem): match an excludePatterns name with no '*' literally by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6057\r\n* fix(filesystem): match a search_files pattern starting with # or ! as a name by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6063\r\n* fix(filesystem)!: refuse an argument a tool does not declare by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6058\r\n* feat(filesystem): compute one line diff per edit_file call by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6055\r\n* fix(filesystem): refuse to start on an unknown option by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6069\r\n* chore(deps): require minimatch 11.0.25 or later (three advisories) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6077\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6046\r\n* Release v2.11.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6086\r\n\r\n## @modelcontextprotocol/server-memory 2.2.5\r\n\r\n### What's Changed\r\n\r\n* fix(memory): search_nodes matches sigma whatever its form by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6053\r\n* chore: version packages by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6046\r\n* Release v2.11.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6086\r\n\r\n## mcp-server-fetch 2027.1.1\r\n\r\n### What's Changed\r\n\r\n* fix(fetch): refuse a URL that is not http or https up front by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6054\r\n* chore(deps): monthly dependency refresh (January) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6078\r\n* fix(fetch): GHSA-787h-3pcj-2q7j by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6082\r\n* chore: stamp Python CalVer versions for 2027.1.1 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6085\r\n* Release v2.11.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6086\r\n\r\n## mcp-server-git 2027.1.1\r\n\r\n### What's Changed\r\n\r\n* fix(git): git_show shows a merge commit as a merge by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6059\r\n* fix(git): git_show names a submodule path and lists its directory by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6064\r\n* fix(git): commit from an index that holds a non-UTF-8 path by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6061\r\n* fix(git): git_log reads a plain date as the whole day by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6060\r\n* feat(git): limit git_diff to paths by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6062\r\n* fix(git): refuse refs/heads/<existing> in git_create_branch by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6056\r\n* chore(deps): monthly dependency refresh (January) by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6078\r\n* fix(git): GHSA-767g-jfjh-q6cm by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6084\r\n* chore: stamp Python CalVer versions for 2027.1.1 by @github-actions[bot] in https://github.com/modelcontextprotocol/servers/pull/6085\r\n* Release v2.11.0: merge v2/main into main by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6086\r\n\r\n## Repository\r\n\r\n### What's Changed\r\n\r\n* chore(skills): check for open advisory cards before a release by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6037\r\n* docs(skills): add the work-milestone skill by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6051\r\n* fix(gate): keep each image smoke run's image under a tag of its own by @cliffhall in https://github.com/modelcontextprotocol/servers/pull/6067\r\n\r\n**Full Changelog**: https://github.com/modelcontextprotocol/servers/compare/v2.10.0...v2.11.0\r\n\r\n## Thanks for helping us improve\r\n\r\nThis release addresses issues and vulnerabilities reported by these community members. Thank you for taking the time to report them:\r\n\r\n* @MicroMilo (#6012, #6013, #6014)\r\n* @jkosturko (#6045, #6068)\r\n* @Arnav66692 (#6011)\r\n* @ifen1 (#6023)\r\n* @inanna-malick (GHSA-767g-jfjh-q6cm)\r\n* @Joal0816 (#6022)\r\n* @raghav103 (#6026)\r\n* @Tenguu0 (GHSA-787h-3pcj-2q7j)\r\n* @tryu-ai (#6042)\r\n* @vivekyarra (#6041)\r\n* @weiks (#6068)\r\n* @Wilshercky (#6052)\r\n* @xiaoyuzhou21 (#6043)\r\n",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `3.0.0` | npm | **published** | | `@modelcontextprotocol/server-memory`\u2026",
+      "version": "2.11.0",
+      "category": "api",
+      "impact": "feature",
+      "tags": [
+        "release",
+        "servers",
+        "mcp",
+        "skills"
+      ],
+      "uid": "66ef824a3d09ae45"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "hackernews",
+      "published": "2027-01-01T17:20:37+00:00",
+      "body": "59 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=51149095",
+      "summary": "59 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=51149095",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "e603cd04c7bcb07d"
+    },
     {
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
@@ -18,6 +51,21 @@
         "community"
       ],
       "uid": "fa2ed37b4e80a54e"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "hackernews",
+      "published": "2027-01-01T14:12:19+00:00",
+      "body": "189 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=51147014",
+      "summary": "189 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=51147014",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "a925e3492a7e320e"
     },
     {
       "title": "Tell HN: You can't ever change your Anthropic email",
@@ -4694,55 +4742,6 @@
         "anthropic-sdk-typescript"
       ],
       "uid": "b842021eeeb95a0f"
-    },
-    {
-      "title": "sdk-v1.16.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-12-01T16:39:20+00:00",
-      "body": "### Features\n\n* **api:** add support for Claude Managed Agents on Amazon Bedrock\n* **api:** add the storage_not_ready error code\n* **tools:** add `maxConcurrentCalls` to the session tool runner and the environment worker\n\n  With a value above 1, or `null` for no limit, the calls of different session threads run concurrently. Calls still run one at a time by default.\n\n\n### Bug Fixes\n\n* **environments:** claim a work item before serving it and do not stop items whose lease was lost\n\n  - The poller's `autoStop` now sends a force stop.\n  - `handleItem()` logs a failure instead of throwing it if the lease was lost. `run()` resolves when its signal was aborted.\n  - Memory files are also uploaded when the session goes idle, and the skills of subagents are downloaded too. Of two skills with one name, the first is kept (was the last).\n\n* **tools:** kill what the `bash` tool's shell started, and save long output to a file\n\n  - A timeout or an abort kills the shell and its background jobs. Once a shell has ended, `bash` refuses calls until one passes `restart`.\n  - A command may run for 295 seconds (was 120). Output is stdout and then stderr (stderr first for a failed command), cut after 30,000 characters (was the last 100 KiB), with the path of a file that has the rest.\n  - `read` asks for a `view_range` above 110,000 bytes (was 256 KiB).\n  - `new BashSession()` throws if the shell cannot start.\n\n* **tools:** run only the session tool calls that the session is waiting on\n\n  - The `signal` of a running tool is aborted when the session no longer accepts its result or the runner stops. The tool timeout is 325 seconds (was 120).\n  - `bash` keeps one shell for each session thread.\n  - A permanent API error from reading the session, such as the 404 for a deleted session, is thrown.\n\n* **tools:** wait at most 150 seconds for a cancelled tool when the session tool runner stops",
-      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `maxConcurrentCalls` to the session tool runner and the environment worker With a value above 1, or `null` for no limit, the calls of d\u2026",
-      "version": "sdk-v1.16.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript",
-        "skills"
-      ],
-      "uid": "e8353cffdcfbb05c"
-    },
-    {
-      "title": "v2.16.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "source": "github:anthropics/anthropic-sdk-python",
-      "published": "2026-12-01T16:38:55+00:00",
-      "body": "### Features\n\n* **api:** add support for Claude Managed Agents on Amazon Bedrock\n* **api:** add the storage_not_ready error code\n* **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker\n\n  With a value above 1, or `None` for no limit, the calls of different session threads run concurrently. Calls still run one at a time by default.\n\n\n### Bug Fixes\n\n* **environments:** claim a work item before serving it and do not stop items whose lease was lost\n\n  - The poller's `auto_stop` now sends a force stop.\n  - `handle_item()` logs a failure instead of raising it if the lease was lost. It raises errors as they are, not in an `ExceptionGroup`.\n  - Memory files are also uploaded when the session goes idle, and the skills of subagents are downloaded too. Of two skills with one name, the first is kept (was the last).\n\n* **tools:** kill what the `bash` tool's shell started, and save long output to a file\n\n  - A timeout or a cancellation kills the shell and its background jobs. Once a shell has ended, `bash` refuses calls until one passes `restart`.\n  - A command may run for 295 seconds (was 120). Output is stdout and then stderr (stderr first for a failed command), cut after 30,000 characters (was the last 100 KiB), with the path of a file that has the rest.\n  - `read` asks for a `view_range` above 110,000 bytes (was 256 KiB).\n  - Use `BashSession.start()`, because `BashSession()` takes other arguments.\n\n* **tools:** run only the session tool calls that the session is waiting on\n\n  - A running async tool is cancelled when the session no longer accepts its result or the runner stops. The tool timeout is 325 seconds (was 150).\n  - `bash` keeps one shell for each session thread.\n  - A permanent API error from reading the session, such as the 404 for a deleted session, is raised.\n  - Async tools must shield what they await to clean up (`anyio.CancelScope(shield=True)`), and run blocking work with `anyio.to_thread.run_sync`, which is awaited on a cancel.\n\n* **tools:** wait at most 150 seconds for a cancelled tool when the session tool runner stops\n\n\n### Performance Improvements\n\n* **streaming:** construct stream events directly instead of reflectively\n* **structured outputs:** generate a model's JSON schema once in `transform_schema()`\n\n  A model whose JSON schema changes after it is first passed to `transform_schema()` keeps its first schema, as it already does with `parse()` and `stream()`. Pass `Model.model_json_schema()` instead to generate the schema on every call.",
-      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the session tool runner and the environment worker With a value above 1, or `None` for no limit, the calls of\u2026",
-      "version": "2.16.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-python",
-        "skills"
-      ],
-      "uid": "10f7fb0a68f5394e"
-    },
-    {
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "source": "hackernews",
-      "published": "2026-12-01T15:41:50+00:00",
-      "body": "399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345",
-      "summary": "399 points, 288 comments. Discussion: https://news.ycombinator.com/item?id=50716345",
-      "version": "",
-      "category": "note",
-      "impact": "info",
-      "tags": [
-        "community"
-      ],
-      "uid": "fee4f0b1cc08e3e3"
     }
   ]
 }

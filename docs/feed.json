@@ -9,12 +9,54 @@
   "language": "en",
   "items": [
     {
+      "id": "frontierfeed:66ef824a3d09ae45",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+      "title": "v2.11.0",
+      "summary": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `3.0.0` | npm | **published** | | `@modelcontextprotocol/server-memory`…",
+      "content_text": "## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `3.0.0` | npm | **published** | | `@modelcontextprotocol/server-memory`…",
+      "date_published": "2027-01-01T21:21:39+00:00",
+      "tags": [
+        "api",
+        "feature",
+        "release",
+        "servers",
+        "mcp",
+        "skills"
+      ]
+    },
+    {
+      "id": "frontierfeed:e603cd04c7bcb07d",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "summary": "59 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=51149095",
+      "content_text": "59 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=51149095",
+      "date_published": "2027-01-01T17:20:37+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
       "id": "frontierfeed:fa2ed37b4e80a54e",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "title": "Newer Claude seems more willing to implement user tracking",
       "summary": "92 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51148557",
       "content_text": "92 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51148557",
       "date_published": "2027-01-01T16:38:30+00:00",
+      "tags": [
+        "note",
+        "info",
+        "community"
+      ]
+    },
+    {
+      "id": "frontierfeed:a925e3492a7e320e",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "189 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=51147014",
+      "content_text": "189 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=51147014",
+      "date_published": "2027-01-01T14:12:19+00:00",
       "tags": [
         "note",
         "info",
@@ -1315,47 +1357,6 @@
         "info",
         "official",
         "news"
-      ]
-    },
-    {
-      "id": "frontierfeed:9859ca31261c7eac",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "title": "With models later than Claude 5.5, structured outputs might never match schema",
-      "summary": "61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342",
-      "content_text": "61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342",
-      "date_published": "2026-12-22T01:24:01+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:e6585a39a2097c94",
-      "url": "https://anthwopic.com/constitution-2026",
-      "title": "Cwaude's Constitution",
-      "summary": "90 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51000311",
-      "content_text": "90 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51000311",
-      "date_published": "2026-12-22T01:20:32+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community"
-      ]
-    },
-    {
-      "id": "frontierfeed:3df0266a34dfa4c0",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "410 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=50999634",
-      "content_text": "410 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=50999634",
-      "date_published": "2026-12-22T00:09:39+00:00",
-      "tags": [
-        "note",
-        "info",
-        "community",
-        "opus",
-        "sonnet"
       ]
     }
   ]

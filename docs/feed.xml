@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 18:55:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:46:24 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -16,12 +16,36 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
 <item>
+<title>v2.11.0</title>
+<link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0</link>
+<guid isPermaLink="false">frontierfeed:66ef824a3d09ae45</guid>
+<pubDate>Fri, 01 Jan 2027 21:21:39 +0000</pubDate>
+<category>api</category>
+<description>## Packages | Package | Version | Registry | In this release | | --- | --- | --- | --- | | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | unchanged | | `@modelcontextprotocol/server-filesystem` | `3.0.0` | npm | **published** | | `@modelcontextprotocol/server-memory`…</description>
+</item>
+<item>
+<title>Anthropic says it &#x27;unintentionally&#x27; sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid isPermaLink="false">frontierfeed:e603cd04c7bcb07d</guid>
+<pubDate>Fri, 01 Jan 2027 17:20:37 +0000</pubDate>
+<category>note</category>
+<description>59 points, 12 comments. Discussion: https://news.ycombinator.com/item?id=51149095</description>
+</item>
+<item>
 <title>Newer Claude seems more willing to implement user tracking</title>
 <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
 <guid isPermaLink="false">frontierfeed:fa2ed37b4e80a54e</guid>
 <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
 <category>note</category>
 <description>92 points, 25 comments. Discussion: https://news.ycombinator.com/item?id=51148557</description>
+</item>
+<item>
+<title>Ask HN: What tools are you using to avoid AI lock in?</title>
+<link>https://news.ycombinator.com/item?id=51147014</link>
+<guid isPermaLink="false">frontierfeed:a925e3492a7e320e</guid>
+<pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
+<category>note</category>
+<description>189 points, 199 comments. Discussion: https://news.ycombinator.com/item?id=51147014</description>
 </item>
 <item>
 <title>Tell HN: You can&#x27;t ever change your Anthropic email</title>
@@ -790,30 +814,6 @@
 <pubDate>Tue, 22 Dec 2026 01:31:25 +0000</pubDate>
 <category>note</category>
 <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
-</item>
-<item>
-<title>With models later than Claude 5.5, structured outputs might never match schema</title>
-<link>https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches</link>
-<guid isPermaLink="false">frontierfeed:9859ca31261c7eac</guid>
-<pubDate>Tue, 22 Dec 2026 01:24:01 +0000</pubDate>
-<category>note</category>
-<description>61 points, 13 comments. Discussion: https://news.ycombinator.com/item?id=51000342</description>
-</item>
-<item>
-<title>Cwaude&#x27;s Constitution</title>
-<link>https://anthwopic.com/constitution-2026</link>
-<guid isPermaLink="false">frontierfeed:e6585a39a2097c94</guid>
-<pubDate>Tue, 22 Dec 2026 01:20:32 +0000</pubDate>
-<category>note</category>
-<description>90 points, 26 comments. Discussion: https://news.ycombinator.com/item?id=51000311</description>
-</item>
-<item>
-<title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-<link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-<guid isPermaLink="false">frontierfeed:3df0266a34dfa4c0</guid>
-<pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
-<category>note</category>
-<description>410 points, 67 comments. Discussion: https://news.ycombinator.com/item?id=50999634</description>
 </item>
 </channel>
 </rss>
