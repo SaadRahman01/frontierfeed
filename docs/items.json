@@ -1,9 +1,24 @@
 {
   "title": "frontierfeed",
   "description": "Release and news tracker for Anthropic's Claude",
-  "generated": "2027-01-02T07:48:19.651127+00:00",
+  "generated": "2027-01-02T15:25:21.585186+00:00",
   "count": 300,
   "items": [
+    {
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "source": "hackernews",
+      "published": "2027-01-01T22:47:43+00:00",
+      "body": "44 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51153304",
+      "summary": "44 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51153304",
+      "version": "",
+      "category": "note",
+      "impact": "info",
+      "tags": [
+        "community"
+      ],
+      "uid": "99d372e14e82b957"
+    },
     {
       "title": "v2.11.0",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
@@ -4726,22 +4741,6 @@
         "npm"
       ],
       "uid": "b26e018e0a8f8383"
-    },
-    {
-      "title": "bedrock-sdk-v1.2.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.0",
-      "source": "github:anthropics/anthropic-sdk-typescript",
-      "published": "2026-12-01T16:39:23+00:00",
-      "body": "### Features\n\n* **api:** add support for Claude Managed Agents on Amazon Bedrock",
-      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock",
-      "version": "bedrock-sdk-v1.2.0",
-      "category": "api",
-      "impact": "feature",
-      "tags": [
-        "release",
-        "anthropic-sdk-typescript"
-      ],
-      "uid": "b842021eeeb95a0f"
     }
   ]
 }

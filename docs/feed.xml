@@ -5,7 +5,7 @@
 <link>https://saadrahman01.github.io/frontierfeed</link>
 <description>Release and news tracker for Anthropic&#x27;s Claude. Unofficial; not affiliated with Anthropic.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 07:48:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 15:25:21 +0000</lastBuildDate>
 <atom:link href="https://saadrahman01.github.io/frontierfeed/feed.xml" rel="self" type="application/rss+xml"/>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <generator>frontierfeed</generator>
@@ -15,6 +15,14 @@
 <title>frontierfeed</title>
 <link>https://saadrahman01.github.io/frontierfeed</link>
 </image>
+<item>
+<title>Claude fraud modules use prompt injection to deter agents from doing writeups</title>
+<link>https://news.ycombinator.com/item?id=51153304</link>
+<guid isPermaLink="false">frontierfeed:99d372e14e82b957</guid>
+<pubDate>Fri, 01 Jan 2027 22:47:43 +0000</pubDate>
+<category>note</category>
+<description>44 points, 9 comments. Discussion: https://news.ycombinator.com/item?id=51153304</description>
+</item>
 <item>
 <title>v2.11.0</title>
 <link>https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0</link>
@@ -806,14 +814,6 @@
 <pubDate>Tue, 22 Dec 2026 01:31:25 +0000</pubDate>
 <category>model-release</category>
 <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
-</item>
-<item>
-<title>Piloting a speed limit on AI self-improvement</title>
-<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-<guid isPermaLink="false">frontierfeed:cbdc0b195ac4bc45</guid>
-<pubDate>Tue, 22 Dec 2026 01:31:25 +0000</pubDate>
-<category>note</category>
-<description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
 </item>
 </channel>
 </rss>
